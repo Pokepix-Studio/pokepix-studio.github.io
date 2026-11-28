@@ -160,13 +160,13 @@
       position: fixed; inset: 0; background: rgba(4, 7, 13, 0.78);
       backdrop-filter: blur(8px);
       display: none; align-items: center; justify-content: center;
-      padding: 18px; z-index: 1000;
+      padding: 16px; z-index: 1000;
     }
     .modal-backdrop.open { display: flex; }
     .modal {
-      width: 100%; max-width: 720px; max-height: 92vh; overflow-y: auto;
+      width: 100%; max-width: min(760px, calc(100vw - 32px)); max-height: 92vh; overflow-y: auto; overflow-x: hidden;
       background: #131924; border: 1px solid rgba(255,255,255,0.16);
-      border-radius: 26px; padding: 26px;
+      border-radius: 24px; padding: 24px;
       box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65);
       animation: popIn 0.18s ease-out;
     }
@@ -174,7 +174,7 @@
       from { opacity: 0; transform: scale(0.96) translateY(8px); }
       to { opacity: 1; transform: scale(1) translateY(0); }
     }
-    .modal-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 16px; }
+    .modal-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 16px; }
     .close-btn {
       appearance: none; border: 1px solid var(--border); background: rgba(255,255,255,0.07);
       color: #FFFFFF; width: 38px; height: 38px; border-radius: 999px;
@@ -182,27 +182,35 @@
     }
     .close-btn:hover { background: rgba(255,255,255,0.16); }
     .modal-body {
-      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 22px; align-items: start;
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 20px;
+      align-items: start;
+      width: 100%;
     }
+    .modal-body > * { min-width: 0; }
     @media (max-width: 680px) {
-      .modal-body { grid-template-columns: 1fr; }
+      .modal { padding: 18px; border-radius: 20px; }
+      .modal-body { grid-template-columns: minmax(0, 1fr); gap: 16px; }
     }
     .bundle-chip {
-      display: inline-block; font-family: ui-monospace, monospace; font-size: 0.78rem;
+      display: inline-block; max-width: 100%; overflow-wrap: anywhere;
+      font-family: ui-monospace, monospace; font-size: 0.78rem;
       background: rgba(255,255,255,0.06); border: 1px solid var(--border);
       padding: 3px 10px; border-radius: 999px; color: var(--gold); margin-bottom: 10px;
     }
-    .link-list { display: flex; flex-direction: column; gap: 9px; margin-top: 14px; }
+    .link-list { display: flex; flex-direction: column; gap: 9px; margin-top: 14px; width: 100%; min-width: 0; }
     .link-row {
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      width: 100%; min-width: 0;
       background: #1A2230; border: 1px solid var(--border); border-radius: 14px; padding: 10px 12px;
     }
     .link-row.selected { border-color: var(--border-hi); background: #1D2B35; }
-    .link-meta { min-width: 0; flex: 1; cursor: pointer; }
+    .link-meta { min-width: 0; flex: 1 1 0%; cursor: pointer; overflow: hidden; }
     .link-label { font-size: 0.86rem; font-weight: 700; color: #FFFFFF; }
     .link-url {
       font-size: 0.74rem; color: var(--muted); white-space: nowrap;
-      overflow: hidden; text-overflow: ellipsis;
+      overflow: hidden; text-overflow: ellipsis; max-width: 100%;
     }
     .row-actions { display: flex; gap: 6px; flex-shrink: 0; }
     .sm-btn {
@@ -215,12 +223,13 @@
     .sm-btn:hover { border-color: var(--accent); }
 
     .qr-panel {
+      width: 100%; min-width: 0;
       background: #FFFFFF; color: #111827; border-radius: 20px; padding: 18px;
       text-align: center;
     }
-    .qr-panel svg { width: 100%; max-width: 216px; height: auto; display: block; margin: 0 auto; }
-    .qr-caption { font-weight: 700; font-size: 0.88rem; margin: 10px 0 4px; color: #145341; }
-    .qr-sub { font-size: 0.73rem; color: #4B5563; word-break: break-all; margin-bottom: 10px; }
+    .qr-panel svg { width: 100%; max-width: 204px; height: auto; display: block; margin: 0 auto; }
+    .qr-caption { font-weight: 700; font-size: 0.88rem; margin: 10px 0 4px; color: #145341; overflow-wrap: anywhere; }
+    .qr-sub { font-size: 0.73rem; color: #4B5563; overflow-wrap: anywhere; word-break: break-word; margin-bottom: 10px; }
     .qr-dl-btn {
       appearance: none; width: 100%; border: none; border-radius: 12px;
       background: #145341; color: #FFFFFF; padding: 9px 14px;
@@ -392,7 +401,7 @@
 
     function selectQrLink(lnk, idx) {
       activeUrl = lnk.url;
-      document.getElementById("mQrSvg").innerHTML = renderQrSvg(lnk.url, 210);
+      document.getElementById("mQrSvg").innerHTML = renderQrSvg(lnk.url, 0);
       document.getElementById("mQrLabel").textContent = `${activeApp.name} • ${lnk.label}`;
       document.getElementById("mQrUrl").textContent = lnk.url;
       document.querySelectorAll(".link-row").forEach((el, i) => {
