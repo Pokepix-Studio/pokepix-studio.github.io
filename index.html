@@ -3,193 +3,303 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>StoneLens: Rock &amp; Crystal ID — 100% Offline AI Field Lab</title>
-  <meta name="description" content="Identify 617+ rocks, crystals, gemstones, meteorites, and fossils 100% offline on iPhone and Android. Includes Mohs & Water Specific Gravity (SG) Lab, 10x Loupe Cut Gauge, and Collector Passport." />
+  <title>Pokepix Studio — Independent Mobile Apps &amp; Utilities</title>
+  <meta name="description" content="Official home of Pokepix Studio: crafted iOS and Android apps including StoneLens, Luneva, AmberBaro, PatchFlow, StepLock, and Pokepix." />
   <style>
     :root {
-      --bg: #F6F3EC;
-      --card: #FFFFFF;
-      --ink: #1C1917;
-      --muted: #6B645B;
-      --malachite: #145341;
-      --malachite-wash: #E6F0EC;
-      --terracotta: #B65C3E;
-      --border: #E3DDD2;
+      --bg: #0D1117;
+      --surface: #151B24;
+      --surface-hover: #1B2330;
+      --border: rgba(255, 255, 255, 0.10);
+      --border-accent: rgba(125, 211, 184, 0.35);
+      --ink: #F3F5F8;
+      --muted: #9BA6B8;
+      --accent: #7DD3B8;
+      --gold: #DFCFA6;
+      --pill-bg: rgba(125, 211, 184, 0.12);
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
+      background:
+        radial-gradient(900px 480px at 15% -10%, rgba(20, 83, 65, 0.28), transparent 65%),
+        radial-gradient(760px 440px at 90% 0%, rgba(223, 207, 166, 0.12), transparent 65%),
+        var(--bg);
       color: var(--ink);
       line-height: 1.6;
     }
     .wrap {
-      max-width: 920px;
+      max-width: 1040px;
       margin: 0 auto;
-      padding: 40px 20px 64px;
+      padding: 48px 20px 64px;
     }
     .hero {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 26px;
       padding: 36px 32px;
-      display: flex;
-      gap: 28px;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-    .icon {
-      width: 112px;
-      height: 112px;
-      border-radius: 24px;
+      border-radius: 26px;
+      background: linear-gradient(145deg, rgba(255,255,255,0.04), rgba(255,255,255,0.015));
       border: 1px solid var(--border);
-      flex-shrink: 0;
+      margin-bottom: 32px;
     }
-    .badge {
+    .eyebrow {
       display: inline-block;
-      background: var(--malachite-wash);
-      color: var(--malachite);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
+      color: var(--accent);
+      background: var(--pill-bg);
       padding: 5px 12px;
       border-radius: 999px;
-      margin-bottom: 10px;
-    }
-    h1, h2, h3 {
-      font-family: Georgia, serif;
-      margin-top: 0;
+      margin-bottom: 12px;
     }
     h1 {
-      font-size: 2rem;
-      line-height: 1.2;
-      margin-bottom: 10px;
-    }
-    .lead {
-      color: var(--muted);
-      margin: 0 0 18px;
-      max-width: 600px;
-    }
-    .links-row {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    .btn {
-      display: inline-block;
-      padding: 10px 18px;
-      border-radius: 999px;
-      font-weight: 600;
-      font-size: 0.92rem;
-      text-decoration: none;
-      border: 1px solid var(--border);
-      color: var(--ink);
-      background: #FAF8F4;
-    }
-    .btn-primary {
-      background: var(--malachite);
-      border-color: var(--malachite);
+      font-family: Georgia, serif;
+      font-size: clamp(1.9rem, 3.6vw, 2.7rem);
+      line-height: 1.15;
+      margin: 0 0 12px;
       color: #FFFFFF;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      max-width: 680px;
+      font-size: 1.02rem;
+    }
+    .section-title {
+      font-family: Georgia, serif;
+      font-size: 1.35rem;
+      margin: 0 0 18px;
+      color: var(--gold);
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 16px;
-      margin-top: 24px;
+      grid-template-columns: repeat(auto-fit, minmax(295px, 1fr));
+      gap: 18px;
     }
-    .card {
-      background: var(--card);
+    .app-card {
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 22px 24px;
+      border-radius: 22px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
     }
-    .card h3 {
-      color: var(--malachite);
-      font-size: 1.12rem;
-      margin-bottom: 8px;
+    .app-card:hover {
+      border-color: var(--border-accent);
+      background: var(--surface-hover);
+      transform: translateY(-2px);
     }
-    .card p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-    .support {
-      margin-top: 24px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 28px;
-    }
-    .support h2 {
-      color: var(--malachite);
+    .app-head {
+      display: flex;
+      gap: 14px;
+      align-items: center;
       margin-bottom: 12px;
     }
-    footer {
-      margin-top: 32px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.88rem;
+    .app-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 15px;
+      object-fit: cover;
+      border: 1px solid rgba(255,255,255,0.12);
+      flex-shrink: 0;
+      background: #0B0E14;
     }
-    footer a {
-      color: var(--malachite);
+    .app-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .app-name {
+      margin: 2px 0 0;
+      font-family: Georgia, serif;
+      font-size: 1.18rem;
+      color: #FFFFFF;
+    }
+    .app-desc {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      text-decoration: none;
+      color: var(--ink);
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+    .btn-primary {
+      background: #145341;
+      border-color: #1E755C;
+      color: #FFFFFF;
+    }
+    .btn:hover {
+      border-color: var(--accent);
+    }
+    .footer-card {
+      margin-top: 32px;
+      padding: 24px 28px;
+      border-radius: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .footer-card a {
+      color: var(--gold);
       text-decoration: none;
       font-weight: 600;
-      margin: 0 10px;
     }
+    .footer-card a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <section class="hero">
-      <img src="./app-icon.png" alt="StoneLens App Icon" class="icon" />
-      <div style="flex:1; min-width: 240px;">
-        <span class="badge">100% On-Device AI &bull; iOS &amp; Android</span>
-        <h1>StoneLens: Rock &amp; Crystal ID</h1>
-        <p class="lead">Pocket geology &amp; gemology field lab for 617+ rocks, crystals, gemstones, meteorites, and fossils. Works 100% offline with zero internet required.</p>
-        <div class="links-row">
-          <a class="btn btn-primary" href="#support">App Support &amp; FAQ</a>
-          <a class="btn" href="./privacy-policy.html">Privacy Policy</a>
-          <a class="btn" href="./terms.html">Terms of Use</a>
-        </div>
-      </div>
-    </section>
+    <header class="hero">
+      <span class="eyebrow">Pokepix Studio &bull; iOS &amp; Android Portfolio</span>
+      <h1>Independent Mobile Apps Built with Care &amp; Precision</h1>
+      <p class="subtitle">Explore our suite of offline-ready field utilities, health &amp; productivity trackers, astronomy tools, and creative studios—designed with privacy-first on-device architecture.</p>
+    </header>
 
+    <h2 class="section-title">Featured Applications</h2>
     <section class="grid">
-      <article class="card">
-        <h3>Offline AI &amp; 1:1 Cropper</h3>
-        <p>Instant visual recognition powered by on-device CoreML (iOS) and TFLite (Android), plus 2-tap scratch/luster verification and side-by-side lookalike comparison.</p>
+      <article class="app-card">
+        <div>
+          <div class="app-head">
+            <img class="app-icon" src="./stonelens/app-icon.png" alt="StoneLens Icon" />
+            <div>
+              <div class="app-tag">Geology &amp; Gemology &bull; Offline AI</div>
+              <h3 class="app-name">StoneLens: Rock &amp; Crystal ID</h3>
+            </div>
+          </div>
+          <p class="app-desc">100% on-device AI identifier for 617+ rocks, minerals, gems, meteorites &amp; fossils—complete with Mohs/Water SG density lab, 10x macro cut gauge, and collector GPS passport.</p>
+        </div>
+        <div class="links">
+          <a class="btn btn-primary" href="./stonelens/">App Page</a>
+          <a class="btn" href="./stonelens/privacy-policy.html">Privacy</a>
+          <a class="btn" href="./stonelens/terms.html">Terms</a>
+        </div>
       </article>
-      <article class="card">
-        <h3>Mohs &amp; Water SG Lab</h3>
-        <p>Filter 617+ species by household scratch tools or measure hydrostatic Specific Gravity (SG) with a gram scale and cup of water—without damaging your stone.</p>
+
+      <article class="app-card">
+        <div>
+          <div class="app-head">
+            <img class="app-icon" src="./luneva/icon.png" alt="Luneva Icon" />
+            <div>
+              <div class="app-tag">Astronomy &bull; 3D Sky</div>
+              <h3 class="app-name">Luneva — 3D Moon Observatory</h3>
+            </div>
+          </div>
+          <p class="app-desc">Real-time 3D interactive lunar observatory, selenographic explorer, eclipse path forecaster, AR skyfinder, and East Asian Lunar Almanac.</p>
+        </div>
+        <div class="links">
+          <a class="btn btn-primary" href="./luneva/">App Page</a>
+          <a class="btn" href="./luneva/privacy.html">Privacy</a>
+          <a class="btn" href="./luneva/terms.html">Terms</a>
+        </div>
       </article>
-      <article class="card">
-        <h3>10x Loupe &amp; Cut Gauge</h3>
-        <p>Torchlit 10x macro zoom for spotting glass bubbles and fracture dye, paired with Round, Oval, Emerald, and Cabochon mm/carat size overlays.</p>
+
+      <article class="app-card">
+        <div>
+          <div class="app-head">
+            <img class="app-icon" src="./amberbaro/icon.png" alt="AmberBaro Icon" />
+            <div>
+              <div class="app-tag">Weather &amp; Wellness</div>
+              <h3 class="app-name">AmberBaro — Pressure &amp; Migraine</h3>
+            </div>
+          </div>
+          <p class="app-desc">On-device barometric pressure monitor and migraine correlation journal helping track rapid weather pressure shifts and symptom patterns.</p>
+        </div>
+        <div class="links">
+          <a class="btn btn-primary" href="./amberbaro/">App Page</a>
+          <a class="btn" href="./amberbaro/privacy.html">Privacy &amp; Terms</a>
+        </div>
       </article>
-      <article class="card">
-        <h3>Collector Passport &amp; GPS</h3>
-        <p>Earn achievement badges, tag specimen locations privately on your device map, export museum share cards, and explore in 7 languages.</p>
+
+      <article class="app-card">
+        <div>
+          <div class="app-head">
+            <img class="app-icon" src="./patchflow/icon.png" alt="PatchFlow Icon" />
+            <div>
+              <div class="app-tag">Health &amp; Routine</div>
+              <h3 class="app-name">PatchFlow — HRT Patch Tracker</h3>
+            </div>
+          </div>
+          <p class="app-desc">3.5-day anchored HRT patch rotation countdown dial, 8-zone skin rotation body map, symptom log, and private offline reminders.</p>
+        </div>
+        <div class="links">
+          <a class="btn btn-primary" href="./patchflow/">App Page</a>
+          <a class="btn" href="./patchflow/privacy.html">Privacy</a>
+          <a class="btn" href="./patchflow/terms.html">Terms</a>
+        </div>
+      </article>
+
+      <article class="app-card">
+        <div>
+          <div class="app-head">
+            <img class="app-icon" src="./steplock/app-icon.png" alt="StepLock Icon" />
+            <div>
+              <div class="app-tag">Digital Wellbeing &bull; Focus</div>
+              <h3 class="app-name">StepLock — Earn Screen Time</h3>
+            </div>
+          </div>
+          <p class="app-desc">Walk, squat, or complete deep-focus study blocks to unlock social apps—dual-ring control cockpit with focus soundscapes.</p>
+        </div>
+        <div class="links">
+          <a class="btn btn-primary" href="./steplock/">App Page</a>
+          <a class="btn" href="./steplock/privacy-policy.html">Privacy</a>
+          <a class="btn" href="./steplock/terms-of-use.html">Terms</a>
+        </div>
+      </article>
+
+      <article class="app-card">
+        <div>
+          <div class="app-head">
+            <img class="app-icon" src="./pokepix-privacy/icon.png" onerror="this.style.display='none'" alt="" />
+            <div>
+              <div class="app-tag">Creative &bull; Pixel Art</div>
+              <h3 class="app-name">Pokepix: Pixel Art &amp; Studio</h3>
+            </div>
+          </div>
+          <p class="app-desc">Relaxing pixel-art coloring book &amp; creative studio with hundreds of hand-crafted pixel illustrations for iOS and Android.</p>
+        </div>
+        <div class="links">
+          <a class="btn btn-primary" href="./pokepix-privacy/">Privacy &amp; Info</a>
+        </div>
       </article>
     </section>
 
-    <section class="support" id="support">
-      <h2>Support &amp; Store Compliance</h2>
-      <p><strong>Does StoneLens work without Wi-Fi or cellular data?</strong><br/>
-      Yes. Camera scanning, the 617+ species guide, Mohs/SG Lab, Magnetometer, 10x Loupe, Quiz, and your Specimen Cabinet operate 100% locally on your device.</p>
-      <p><strong>How do I restore my Pro subscription or Lifetime Pass?</strong><br/>
-      Open StoneLens &rarr; tap <em>Pro Pass</em> &rarr; scroll to the footer and tap <em>Restore Purchases</em> using the same Apple ID or Google Play account.</p>
-      <p><strong>Contact &amp; Data Inquiries:</strong><br/>
-      Email: <a href="mailto:phamngoch474@gmail.com">phamngoch474@gmail.com</a> &bull; Bundle ID: <code>com.vibe.rockid</code></p>
-    </section>
-
-    <footer>
-      <a href="./privacy-policy.html">Privacy Policy</a>
-      <a href="./terms.html">Terms of Use</a>
-      <a href="./app-ads.txt">app-ads.txt</a>
-      <p style="margin-top:10px;">&copy; 2026 StoneLens. Educational &amp; geological field reference.</p>
+    <footer class="footer-card">
+      <div>
+        <strong style="color:#FFFFFF;">Pokepix Studio</strong>
+        <p>Support &amp; Store Inquiries: <a href="mailto:phamngoch474@gmail.com">phamngoch474@gmail.com</a></p>
+      </div>
+      <div class="links">
+        <a class="btn" href="./app-ads.txt">AdMob app-ads.txt</a>
+        <a class="btn" href="./stonelens/">StoneLens Docs</a>
+      </div>
     </footer>
   </div>
 </body>
