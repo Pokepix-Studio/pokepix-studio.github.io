@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luneva — 3D Moon Observatory & Lunar Almanac</title>
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <style>
+    :root { --bg: #04060C; --card: #0B1222; --gold: #DFCFA6; --text: #F2F5FA; --muted: #8E9BB3; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: radial-gradient(circle at top, #0D162C 0%, var(--bg) 70%); color: var(--text); line-height: 1.65; padding: 48px 20px; }
+    .wrap { max-width: 820px; margin: 0 auto; }
+    .eyebrow { color: var(--gold); font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; }
+    h1 { font-size: 38px; font-weight: 600; margin: 10px 0 14px; }
+    p.lead { color: var(--muted); font-size: 17px; max-width: 640px; margin-bottom: 32px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 36px; }
+    .card { background: rgba(13, 20, 38, 0.8); border: 1px solid rgba(223, 207, 166, 0.22); border-radius: 18px; padding: 20px; }
+    .card h3 { color: var(--gold); font-size: 15px; margin-bottom: 6px; }
+    .card p { color: var(--muted); font-size: 14px; }
+    footer { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 24px; color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <img src="./icon.png" alt="Luneva" style="width:64px;height:64px;border-radius:16px;margin-bottom:14px;box-shadow:0 8px 24px rgba(0,0,0,0.55);border:1px solid rgba(223,207,166,0.3);" />
+    <div class="eyebrow">Luneva · iOS &amp; Android</div>
+    <h1>Đài Quan Sát Mặt Trăng 3D &amp; Lịch Âm Đông Á</h1>
+    <p class="lead">Trải nghiệm Mặt Trăng 3D thời gian thực 60/120fps, bản đồ tàu đổ bộ Apollo, La bàn &amp; AR Ngắm Trăng, Đài Thiên Thực 2026–2035 và Lịch Âm Việt Nam hoàn toàn ngoại tuyến.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Bản Đồ Mặt Trăng 3D</h3>
+        <p>Đổ bóng địa hình hố va chạm Tycho &amp; Copernicus, Lắc lư Quang học (Libration) và 10 mốc đổ bộ tàu vũ trụ lịch sử.</p>
+      </div>
+      <div class="card">
+        <h3>Lịch Âm &amp; 12 Trực</h3>
+        <p>Đổi ngày Âm ↔ Dương (1900–2100), 24 Tiết khí, Giờ Hoàng Đạo / Hắc Đạo, Nhị Thập Bát Tú và Nhắc lịch Rằm, Giỗ, Sinh nhật.</p>
+      </div>
+      <div class="card">
+        <h3>Thiên Thực &amp; Nhiếp Ảnh Pro</h3>
+        <p>26 kỳ Nhật thực &amp; Trăng Máu (2026–2035), 10 Mưa sao băng, 4 Hành tinh và Trợ lý Chụp Trăng tiêu cự 24–600mm.</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom: 32px;">
+      <h3>Hỗ Trợ Khách Hàng / Customer Support</h3>
+      <p>Mọi câu hỏi, góp ý hoặc yêu cầu hỗ trợ khôi phục gói <strong>Luneva Pro</strong>, vui lòng liên hệ trực tiếp qua email hỗ trợ nhà phát triển: <a href="mailto:phamngoch474@gmail.com">phamngoch474@gmail.com</a>.</p>
+    </div>
+
+    <footer>
+      <span>© 2026 Luneva Observatory (<code>com.luneva.tracker</code>)</span>
+      <span>
+        <a href="./privacy.html">Chính sách Bảo mật (Privacy Policy)</a> &nbsp;·&nbsp;
+        <a href="./terms.html">Điều khoản Sử dụng (Terms / EULA)</a> &nbsp;·&nbsp;
+        <a href="./app-ads.txt">app-ads.txt</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
