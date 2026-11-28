@@ -3,235 +3,115 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pokepix: Pixel Art &amp; Studio — Official Page &amp; Support</title>
-  <meta name="description" content="Relaxing color-by-number pixel art, 3x3 Grand Murals, Photo-to-Pixel converter, custom Pixel Studio, and MP4 time-lapse export for iOS and Android." />
-  <style>
-    :root {
-      --bg: #0B1020;
-      --card: #141B30;
-      --ink: #F5F7FF;
-      --muted: #A9B5D6;
-      --accent: #F9D976;
-      --blue: #3B82F6;
-      --border: rgba(255, 255, 255, 0.12);
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background:
-        radial-gradient(880px 460px at 15% -10%, rgba(59, 130, 246, 0.25), transparent 65%),
-        radial-gradient(760px 440px at 88% 0%, rgba(249, 217, 118, 0.16), transparent 65%),
-        var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-    }
-    .wrap { max-width: 920px; margin: 0 auto; padding: 36px 20px 64px; }
-    .top-bar {
-      display: flex; justify-content: space-between; align-items: center;
-      gap: 12px; margin-bottom: 16px; font-size: 0.9rem;
-    }
-    .lang-switch {
-      display: inline-flex; background: var(--card); border: 1px solid var(--border);
-      border-radius: 999px; padding: 3px; gap: 3px;
-    }
-    .lang-btn {
-      appearance: none; border: none; background: transparent; color: var(--muted);
-      padding: 5px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; cursor: pointer;
-    }
-    .lang-btn.active { background: var(--blue); color: #FFFFFF; }
-    .hero {
-      background: var(--card); border: 1px solid var(--border); border-radius: 26px;
-      padding: 36px 32px; display: flex; gap: 28px; align-items: center; flex-wrap: wrap;
-    }
-    .icon {
-      width: 112px; height: 112px; border-radius: 26px;
-      border: 1px solid var(--border); flex-shrink: 0;
-    }
-    .badge {
-      display: inline-block; background: rgba(59, 130, 246, 0.16); color: #93C5FD;
-      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
-      padding: 5px 12px; border-radius: 999px; margin-bottom: 10px;
-    }
-    h1, h2, h3 { font-family: Georgia, serif; margin-top: 0; }
-    h1 { font-size: 2rem; line-height: 1.2; margin-bottom: 10px; color: #FFFFFF; }
-    .lead { color: var(--muted); margin: 0 0 18px; max-width: 600px; }
-    .links-row { display: flex; gap: 10px; flex-wrap: wrap; }
-    .btn {
-      display: inline-block; padding: 10px 18px; border-radius: 999px;
-      font-weight: 600; font-size: 0.92rem; text-decoration: none;
-      border: 1px solid var(--border); color: #FFFFFF; background: rgba(255,255,255,0.06);
-    }
-    .btn-primary { background: var(--blue); border-color: #60A5FA; color: #FFFFFF; }
-    .grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 16px; margin-top: 24px;
-    }
-    .card {
-      background: var(--card); border: 1px solid var(--border);
-      border-radius: 20px; padding: 22px 24px;
-    }
-    .card h3 { color: var(--accent); font-size: 1.12rem; margin-bottom: 8px; }
-    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
-    .support {
-      margin-top: 24px; background: var(--card); border: 1px solid var(--border);
-      border-radius: 20px; padding: 28px;
-    }
-    .support h2 { color: var(--accent); margin-bottom: 12px; }
-    footer { margin-top: 32px; text-align: center; color: var(--muted); font-size: 0.88rem; }
-    footer a { color: #93C5FD; text-decoration: none; font-weight: 600; margin: 0 10px; }
-  </style>
+  <title>Pokepix — Pixel Art Coloring Book, Monsterpedia &amp; Studio</title>
+  <meta name="description" content="Color 1,025+ pixel monsters across 16 elements, conquer 3 giant 3x3 mural worlds, play the 5-mode Monster Quiz, and export HD MP4 time-lapses and GIF stickers — offline on iOS & Android." />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <div class="top-bar">
-      <a href="../" id="backStudioLink" style="color:#93C5FD; font-weight:600; text-decoration:none;">&larr; All Apps by Pokepix Studio</a>
-      <div class="lang-switch" id="langSwitch" aria-label="Language switch">
-        <button class="lang-btn active" data-lang="en">EN</button>
-        <button class="lang-btn" data-lang="vi">VI</button>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img src="icon.png" alt="Pokepix Icon" />
+        <span>Pokepix</span>
+      </a>
+      <nav class="nav-links">
+        <a class="active" href="index.html">Overview</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms (EULA)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="pill emerald">Offline Ready • iOS &amp; Android</span>
+        <h1>Color 1,025+ Pixel Monsters, 3×3 Murals &amp; Animated Time-Lapses</h1>
+        <p class="lead">
+          Crafted for pure creative calm. Unlock a 1,025-species Monsterpedia across 16 elemental types, conquer three interconnected 60×60 mural worlds, remix palettes in Free Recolor Mode, and export smooth HD MP4 videos and looping GIF stickers.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" href="#features">Explore Features</a>
+          <a class="btn" href="support.html">Support &amp; FAQ</a>
+          <a class="btn" href="privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="phone-frame">
+        <img src="assets/explore.png" alt="Pokepix Explore Catalog Screen" />
+      </div>
+    </section>
+
+    <h2 id="features" class="section-title">Why Creators Love Pokepix</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>1,025-Species Monsterpedia</h3>
+        <p>Reveal dark 28×28 pixel silhouettes across 16 elemental types (Fire, Water, Grass, Dragon, Psychic, Steel, and more) and claim Dex milestone chests at 10, 40, and 100 species.</p>
+      </div>
+      <div class="card">
+        <h3>3 Giant 3×3 Grand Mural Worlds</h3>
+        <p>Color 27 independent puzzle tiles across Sunlit Island, Cyber Neon City, and Sakura Shrine to assemble massive 60×60 panoramas and unlock treasure chests.</p>
+      </div>
+      <div class="card">
+        <h3>Precision Loupe &amp; Magic Tools</h3>
+        <p>Drag smoothly at 120 FPS with a floating magnifying crosshair right above your fingertip — plus Paint Bucket flood-fill, Magic Wand, 3×3 Color Bomb, and Auto-Zoom Hints.</p>
+      </div>
+      <div class="card">
+        <h3>5-Mode Monster Pixel Quiz</h3>
+        <p>Challenge yourself with 28×28 Silhouette Guess, Mystery Mosaic, Elemental Trivia, Super-Effective Matchups, and Evolution Chains to earn Coins and XP streaks.</p>
+      </div>
+      <div class="card">
+        <h3>MP4 Time-Lapse &amp; Animated GIF</h3>
+        <p>Every brushstroke is recorded automatically. Export silky H.264 <code>.mp4</code> time-lapses, animated <code>.gif</code> stickers, or framed Collector Cards ready for 1-tap sharing.</p>
+      </div>
+      <div class="card">
+        <h3>Symmetry Maker &amp; Photo Converter</h3>
+        <p>Sketch 16×16 or 24×24 sprites with mirror symmetry and 25-step undo, or turn any photo into a playable grid up to 72×72 HD using Original, Pastel, 4-Bit, or Neon filters.</p>
       </div>
     </div>
 
-    <section class="hero">
-      <img src="../pokepix-icon.png" alt="Pokepix App Icon" class="icon" />
-      <div style="flex:1; min-width:240px;">
-        <span class="badge" id="heroBadge">Creative Coloring &amp; Pixel Studio &bull; iOS &amp; Android</span>
-        <h1>Pokepix: Pixel Art &amp; Studio</h1>
-        <p class="lead" id="heroLead">Relaxing color-by-number pixel art book with Monsterpedia collections, 3x3 Grand Murals, Photo-to-Pixel converter, custom Pixel Studio, and MP4 time-lapse video export.</p>
-        <div class="links-row">
-          <a class="btn btn-primary" href="#support" id="btnSupport">App Support &amp; FAQ</a>
-          <a class="btn" href="https://play.google.com/store/apps/details?id=com.pokepix.coloringbook" target="_blank" rel="noopener">Google Play</a>
-          <a class="btn" href="../pokepix-privacy/" id="btnPrivacy">Privacy Policy</a>
-          <a class="btn" href="./terms.html" id="btnTerms">Terms of Use</a>
-        </div>
+    <h2 class="section-title">Inside the App</h2>
+    <div class="shots">
+      <div class="shot-card">
+        <img src="assets/explore.png" alt="Explore 1,025+ Pixel Monsters" />
+        <span>1,025-Monster Catalog &amp; Daily 2× Art</span>
+      </div>
+      <div class="shot-card">
+        <img src="assets/painting.png" alt="Precision Color-by-Number Canvas" />
+        <span>Precision Canvas &amp; Power-Ups</span>
+      </div>
+      <div class="shot-card">
+        <img src="assets/quiz.png" alt="5-Mode Monster Pixel Quiz" />
+        <span>5-Mode Monster Quiz &amp; Evolutions</span>
+      </div>
+      <div class="shot-card">
+        <img src="assets/studio.png" alt="Pixel Maker & Photo-to-Pixel Studio" />
+        <span>Pixel Maker &amp; Photo Converter</span>
+      </div>
+    </div>
+
+    <section class="support-banner">
+      <div>
+        <h3>Need help with Pokepix or restoring a purchase?</h3>
+        <p>Browse quick answers on backup, time-lapse exports, and VIP passes — or reach our team directly.</p>
+      </div>
+      <div class="cta-row">
+        <a class="btn primary" href="support.html">Open Support &amp; FAQ</a>
+        <a class="btn" href="mailto:phamngoch474@gmail.com?subject=Pokepix%20Support">Email Support</a>
       </div>
     </section>
+  </main>
 
-    <section class="grid">
-      <article class="card">
-        <h3 id="f1Title">Monsterpedia &amp; 3x3 Murals</h3>
-        <p id="f1Desc">Explore hundreds of curated pixel illustrations alongside multi-tile 3x3 Grand Murals with smooth flood-fill, bomb &amp; color-finder boosters.</p>
-      </article>
-      <article class="card">
-        <h3 id="f2Title">Custom Pixel Studio</h3>
-        <p id="f2Desc">Draw original pixel art from scratch on custom grids or transform your own photos locally into playable color-by-number canvases.</p>
-      </article>
-      <article class="card">
-        <h3 id="f3Title">GIF, PNG &amp; MP4 Export</h3>
-        <p id="f3Desc">Generate animated GIF stickers, collector PNG cards, and H.264 MP4 stroke time-lapse replays completely on your device.</p>
-      </article>
-      <article class="card">
-        <h3 id="f4Title">Widgets &amp; Local Backup</h3>
-        <p id="f4Desc">Pin your daily colored pixel companions to your Home Screen Widget and export/restore full JSON progress backups anytime.</p>
-      </article>
-    </section>
-
-    <section class="support" id="support">
-      <h2 id="supTitle">Support &amp; Store Compliance</h2>
-      <p><strong id="q1">Where is my pixel artwork and progress saved?</strong><br/>
-      <span id="a1">All coloring progress, custom Pixel Studio drawings, and quest streaks live locally on your device. You can export or restore a portable JSON backup anytime from Settings.</span></p>
-      <p><strong id="q2">How do I restore my VIP Pass or Remove Ads purchase?</strong><br/>
-      <span id="a2">Open Pokepix &rarr; Settings / Shop &rarr; tap <em>Restore Purchases</em> using the same Apple ID or Google Play account used at checkout.</span></p>
-      <p><strong id="q3">Contact &amp; Inquiries:</strong><br/>
-      Email: <a href="mailto:phamngoch474@gmail.com" style="color:#93C5FD;">phamngoch474@gmail.com</a> &bull; Bundle ID: <code>com.pokepix.coloringbook</code></p>
-    </section>
-
-    <footer>
-      <a href="../pokepix-privacy/" id="fPrivacy">Privacy Policy</a>
-      <a href="./terms.html" id="fTerms">Terms of Use</a>
-      <a href="../app-ads.txt">app-ads.txt</a>
-      <p style="margin-top:10px;" id="footerCopy">&copy; 2026 Pokepix Studio. Pixel art coloring &amp; creative studio.</p>
-    </footer>
-  </div>
-
-  <script>
-    const COPY = {
-      en: {
-        back: "\u2190 All Apps by Pokepix Studio",
-        badge: "Creative Coloring & Pixel Studio \u2022 iOS & Android",
-        lead: "Relaxing color-by-number pixel art book with Monsterpedia collections, 3x3 Grand Murals, Photo-to-Pixel converter, custom Pixel Studio, and MP4 time-lapse video export.",
-        btnSupport: "App Support & FAQ",
-        btnPrivacy: "Privacy Policy",
-        btnTerms: "Terms of Use",
-        f1Title: "Monsterpedia & 3x3 Murals",
-        f1Desc: "Explore hundreds of curated pixel illustrations alongside multi-tile 3x3 Grand Murals with smooth flood-fill, bomb & color-finder boosters.",
-        f2Title: "Custom Pixel Studio",
-        f2Desc: "Draw original pixel art from scratch on custom grids or transform your own photos locally into playable color-by-number canvases.",
-        f3Title: "GIF, PNG & MP4 Export",
-        f3Desc: "Generate animated GIF stickers, collector PNG cards, and H.264 MP4 stroke time-lapse replays completely on your device.",
-        f4Title: "Widgets & Local Backup",
-        f4Desc: "Pin your daily colored pixel companions to your Home Screen Widget and export/restore full JSON progress backups anytime.",
-        supTitle: "Support & Store Compliance",
-        q1: "Where is my pixel artwork and progress saved?",
-        a1: "All coloring progress, custom Pixel Studio drawings, and quest streaks live locally on your device. You can export or restore a portable JSON backup anytime from Settings.",
-        q2: "How do I restore my VIP Pass or Remove Ads purchase?",
-        a2: "Open Pokepix \u2192 Settings / Shop \u2192 tap Restore Purchases using the same Apple ID or Google Play account used at checkout.",
-        q3: "Contact & Inquiries:",
-        footerCopy: "\u00a9 2026 Pokepix Studio. Pixel art coloring & creative studio."
-      },
-      vi: {
-        back: "\u2190 T\u1ea5t c\u1ea3 \u1ee9ng d\u1ee5ng Pokepix Studio",
-        badge: "T\u00f4 m\u00e0u & S\u00e1ng t\u1ea1o Pixel \u2022 iOS & Android",
-        lead: "S\u00e1ch t\u00f4 m\u00e0u Pixel Art theo s\u1ed1 th\u01b0 gi\u00e3n v\u1edbi b\u1ed9 s\u01b0u t\u1eadp Monsterpedia, B\u1ee9c h\u1ecda l\u1edbn 3x3, chuy\u1ec3n \u1ea3nh th\u00e0nh tranh pixel, Pixel Studio v\u00e0 xu\u1ea5t video time-lapse MP4.",
-        btnSupport: "H\u1ed7 tr\u1ee3 & H\u1ecfi \u0111\u00e1p",
-        btnPrivacy: "Ch\u00ednh s\u00e1ch B\u1ea3o m\u1eadt",
-        btnTerms: "\u0110i\u1ec1u kho\u1ea3n S\u1eed d\u1ee5ng",
-        f1Title: "Monsterpedia & B\u1ee9c H\u1ecda 3x3",
-        f1Desc: "Kh\u00e1m ph\u00e1 h\u00e0ng tr\u0103m b\u1ee9c tranh pixel ch\u1ecdn l\u1ecdc c\u00f9ng ch\u1ebf \u0111\u1ed9 gh\u00e9p 9 m\u1ea3nh 3x3, b\u1ed7 tr\u1ee3 t\u00f4 loang, bom m\u00e0u v\u00e0 k\u00ednh t\u00ecm \u00f4.",
-        f2Title: "Studio T\u1ef1 V\u1ebd & \u1ea2nh Pixel",
-        f2Desc: "T\u1ef1 s\u00e1ng t\u1ea1o tranh pixel tr\u00ean l\u01b0\u1edbi t\u00f9y ch\u1ecdn ho\u1eb7c bi\u1ebfn \u1ea3nh c\u00e1 nh\u00e2n th\u00e0nh tranh t\u00f4 m\u00e0u ngay tr\u00ean thi\u1ebft b\u1ecb.",
-        f3Title: "Xu\u1ea5t Sticker GIF & Video MP4",
-        f3Desc: "T\u1ea1o th\u1ebb \u1ea3nh PNG, sticker \u0111\u1ed9ng GIF v\u00e0 video tua nhanh qu\u00e1 tr\u00ecnh t\u00f4 m\u00e0u MP4 ho\u00e0n to\u00e0n Offline.",
-        f4Title: "Widget & Sao l\u01b0u D\u1eef li\u1ec7u",
-        f4Desc: "Ghim tranh pixel y\u00eau th\u00edch l\u00ean m\u00e0n h\u00ecnh ch\u00ednh iOS/Android v\u00e0 sao l\u01b0u/kh\u00f4i ph\u1ee5c ti\u1ebfn \u0111\u1ed9 b\u1eb1ng file JSON b\u1ea5t c\u1ee9 l\u00fac n\u00e0o.",
-        supTitle: "H\u1ed7 tr\u1ee3 & Th\u00f4ng tin Store",
-        q1: "Tranh v\u00e0 ti\u1ebfn \u0111\u1ed9 t\u00f4 m\u00e0u c\u1ee7a t\u00f4i \u0111\u01b0\u1ee3c l\u01b0u \u1edf \u0111\u00e2u?",
-        a1: "To\u00e0n b\u1ed9 ti\u1ebfn \u0111\u1ed9 t\u00f4 m\u00e0u, tranh t\u1ef1 v\u1ebd Pixel Studio v\u00e0 chu\u1ed7i nhi\u1ec7m v\u1ee5 l\u01b0u tr\u1ef1c ti\u1ebfp tr\u00ean m\u00e1y. B\u1ea1n c\u00f3 th\u1ec3 xu\u1ea5t file sao l\u01b0u JSON trong C\u00e0i \u0111\u1eb7t.",
-        q2: "L\u00e0m sao \u0111\u1ec3 kh\u00f4i ph\u1ee5c VIP Pass ho\u1eb7c g\u00f3i G\u1ee1 Qu\u1ea3ng C\u00e1o?",
-        a2: "M\u1edf Pokepix \u2192 C\u00e0i \u0111\u1eb7t / C\u1eeda h\u00e0ng \u2192 ch\u1ecdn Kh\u00f4i ph\u1ee5c giao d\u1ecbch b\u1eb1ng \u0111\u00fang Apple ID ho\u1eb7c t\u00e0i kho\u1ea3n Google Play \u0111\u00e3 mua.",
-        q3: "Li\u00ean h\u1ec7 & H\u1ed7 tr\u1ee3:",
-        footerCopy: "\u00a9 2026 Pokepix Studio. T\u00f4 m\u00e0u Pixel Art & S\u00e1ng t\u1ea1o."
-      }
-    };
-
-    const urlLang = new URLSearchParams(window.location.search).get("lang");
-    let currentLang = urlLang === "vi" ? "vi" : "en";
-
-    function applyLang(lang) {
-      currentLang = lang === "vi" ? "vi" : "en";
-      document.documentElement.lang = currentLang;
-      const c = COPY[currentLang];
-      document.getElementById("backStudioLink").textContent = c.back;
-      document.getElementById("heroBadge").textContent = c.badge;
-      document.getElementById("heroLead").textContent = c.lead;
-      document.getElementById("btnSupport").textContent = c.btnSupport;
-      document.getElementById("btnPrivacy").textContent = c.btnPrivacy;
-      document.getElementById("btnTerms").textContent = c.btnTerms;
-      document.getElementById("f1Title").textContent = c.f1Title;
-      document.getElementById("f1Desc").textContent = c.f1Desc;
-      document.getElementById("f2Title").textContent = c.f2Title;
-      document.getElementById("f2Desc").textContent = c.f2Desc;
-      document.getElementById("f3Title").textContent = c.f3Title;
-      document.getElementById("f3Desc").textContent = c.f3Desc;
-      document.getElementById("f4Title").textContent = c.f4Title;
-      document.getElementById("f4Desc").textContent = c.f4Desc;
-      document.getElementById("supTitle").textContent = c.supTitle;
-      document.getElementById("q1").textContent = c.q1;
-      document.getElementById("a1").textContent = c.a1;
-      document.getElementById("q2").textContent = c.q2;
-      document.getElementById("a2").textContent = c.a2;
-      document.getElementById("q3").textContent = c.q3;
-      document.getElementById("fPrivacy").textContent = c.btnPrivacy;
-      document.getElementById("fTerms").textContent = c.btnTerms;
-      document.getElementById("footerCopy").textContent = c.footerCopy;
-      document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === currentLang));
-    }
-
-    document.getElementById("langSwitch").addEventListener("click", (e) => {
-      const btn = e.target.closest(".lang-btn");
-      if (btn) applyLang(btn.dataset.lang);
-    });
-    applyLang(currentLang);
-  </script>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 Pokepix Studio. Offline Pixel Art Coloring Book, Monsterpedia &amp; Creative Studio.</div>
+      <div class="footer-links">
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use (EULA)</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
