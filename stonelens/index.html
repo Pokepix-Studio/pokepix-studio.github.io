@@ -5,317 +5,184 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>StoneLens: Rock &amp; Crystal ID — 100% Offline AI Field Lab</title>
   <meta name="description" content="Identify 617+ rocks, crystals, gemstones, meteorites, and fossils 100% offline on iPhone and Android. Includes Mohs & Water Specific Gravity (SG) Lab, 10x Loupe Cut Gauge, and Collector Passport." />
-  <style>
-    :root {
-      --bg: #F6F3EC;
-      --card: #FFFFFF;
-      --ink: #1C1917;
-      --muted: #6B645B;
-      --malachite: #145341;
-      --malachite-wash: #E6F0EC;
-      --terracotta: #B65C3E;
-      --border: #E3DDD2;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-    }
-    .wrap {
-      max-width: 920px;
-      margin: 0 auto;
-      padding: 36px 20px 64px;
-    }
-    .top-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 16px;
-      font-size: 0.9rem;
-    }
-    .lang-switch {
-      display: inline-flex;
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 3px;
-      gap: 3px;
-    }
-    .lang-btn {
-      appearance: none;
-      border: none;
-      background: transparent;
-      color: var(--muted);
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .lang-btn.active {
-      background: var(--malachite);
-      color: #FFFFFF;
-    }
-    .hero {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 26px;
-      padding: 36px 32px;
-      display: flex;
-      gap: 28px;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-    .icon {
-      width: 112px;
-      height: 112px;
-      border-radius: 24px;
-      border: 1px solid var(--border);
-      flex-shrink: 0;
-    }
-    .badge {
-      display: inline-block;
-      background: var(--malachite-wash);
-      color: var(--malachite);
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      padding: 5px 12px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-    }
-    h1, h2, h3 {
-      font-family: Georgia, serif;
-      margin-top: 0;
-    }
-    h1 {
-      font-size: 2rem;
-      line-height: 1.2;
-      margin-bottom: 10px;
-    }
-    .lead {
-      color: var(--muted);
-      margin: 0 0 18px;
-      max-width: 600px;
-    }
-    .links-row {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-    .btn {
-      display: inline-block;
-      padding: 10px 18px;
-      border-radius: 999px;
-      font-weight: 600;
-      font-size: 0.92rem;
-      text-decoration: none;
-      border: 1px solid var(--border);
-      color: var(--ink);
-      background: #FAF8F4;
-    }
-    .btn-primary {
-      background: var(--malachite);
-      border-color: var(--malachite);
-      color: #FFFFFF;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 16px;
-      margin-top: 24px;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 22px 24px;
-    }
-    .card h3 {
-      color: var(--malachite);
-      font-size: 1.12rem;
-      margin-bottom: 8px;
-    }
-    .card p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-    .support {
-      margin-top: 24px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 28px;
-    }
-    .support h2 {
-      color: var(--malachite);
-      margin-bottom: 12px;
-    }
-    footer {
-      margin-top: 32px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.88rem;
-    }
-    footer a {
-      color: var(--malachite);
-      text-decoration: none;
-      font-weight: 600;
-      margin: 0 10px;
-    }
-  </style>
+  <link rel="icon" type="image/png" href="./app-icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <div class="top-bar">
-      <a href="../" id="backStudioLink" style="color:var(--malachite); font-weight:600; text-decoration:none;">&larr; All Apps by Pokepix Studio</a>
-      <div class="lang-switch" id="langSwitch" aria-label="Language switch">
-        <button class="lang-btn active" data-lang="en">EN</button>
-        <button class="lang-btn" data-lang="vi">VI</button>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <a class="studio-back" href="../" id="navBack">&larr; Studio</a>
+        <a class="brand" href="./index.html">
+          <img src="./app-icon.png" alt="StoneLens Icon" />
+          <span>StoneLens</span>
+        </a>
       </div>
-    </div>
-
-    <section class="hero">
-      <img src="./app-icon.png" alt="StoneLens App Icon" class="icon" />
-      <div style="flex:1; min-width: 240px;">
-        <span class="badge" id="heroBadge">100% On-Device AI &bull; iOS &amp; Android</span>
-        <h1>StoneLens: Rock &amp; Crystal ID</h1>
-        <p class="lead" id="heroLead">Pocket geology &amp; gemology field lab for 617+ rocks, crystals, gemstones, meteorites, and fossils. Works 100% offline with zero internet required.</p>
-        <div class="links-row">
-          <a class="btn btn-primary" href="#support" id="btnSupport">App Support &amp; FAQ</a>
-          <a class="btn" href="https://play.google.com/store/apps/details?id=com.vibe.rockid" target="_blank" rel="noopener">Google Play</a>
-          <a class="btn" href="./privacy-policy.html" id="btnPrivacy">Privacy Policy</a>
-          <a class="btn" href="./terms.html" id="btnTerms">Terms of Use</a>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a class="active" href="./index.html" id="navOverview">Overview</a>
+          <a href="./support.html" id="navSupport">Support &amp; FAQ</a>
+          <a href="./privacy-policy.html" id="navPrivacy">Privacy Policy</a>
+          <a href="./terms.html" id="navTerms">Terms (EULA)</a>
+        </nav>
+        <div class="lang-switch" id="langSwitch" aria-label="Language switch">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="vi">VI</button>
         </div>
       </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="pill" id="heroPill">100% Offline • iOS &amp; Android</span>
+        <h1 id="heroTitle">Identify 617+ Rocks, Gems &amp; Fossils Anywhere</h1>
+        <p class="lead" id="heroLead">
+          Built for rockhounds, crystal collectors, and gem buyers. Scan stones with on-device CoreML/TFLite vision AI, verify tricky lookalikes in 2 taps, measure hydrostatic Specific Gravity (SG) with a cup of water, and inspect inclusions with a 10x macro cut gauge.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" href="#features" id="ctaExplore">Explore Features</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.vibe.rockid" target="_blank" rel="noopener">Google Play</a>
+          <a class="btn" href="./support.html" id="ctaSupport">Support &amp; FAQ</a>
+          <a class="btn" href="./privacy-policy.html" id="ctaPrivacy">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="phone-frame">
+        <img src="./shot-result.png" alt="StoneLens AI Identification and Valuation Screen" />
+      </div>
     </section>
 
+    <h2 id="features" class="section-title">Why Collectors Switch to StoneLens</h2>
     <section class="grid">
       <article class="card">
-        <h3 id="f1Title">Offline AI &amp; 1:1 Cropper</h3>
-        <p id="f1Desc">Instant visual recognition powered by on-device CoreML (iOS) and TFLite (Android), plus 2-tap scratch/luster verification and side-by-side lookalike comparison.</p>
+        <h3 id="f1Title">Offline CoreML/TFLite AI &amp; 1:1 Cropper</h3>
+        <p id="f1Desc">Snap in remote canyons or select from your photo library through a sharp 1:1 square cropper. Verify lookalikes (Quartz vs. Calcite, Jadeite vs. Serpentine) with 2-tap scratch, luster &amp; side-by-side comparison.</p>
       </article>
       <article class="card">
-        <h3 id="f2Title">Mohs &amp; Water SG Lab</h3>
-        <p id="f2Desc">Filter 617+ species by household scratch tools or measure hydrostatic Specific Gravity (SG) with a gram scale and cup of water—without damaging your stone.</p>
+        <h3 id="f2Title">Mohs &amp; Water Specific Gravity (SG) Lab</h3>
+        <p id="f2Desc">Filter 617+ curated minerals by fingernail, copper coin, knife, or quartz scratch tests—and compute non-destructive hydrostatic SG using a gram scale and cup of water.</p>
       </article>
       <article class="card">
-        <h3 id="f3Title">10x Loupe &amp; Cut Gauge</h3>
-        <p id="f3Desc">Torchlit 10x macro zoom for spotting glass bubbles and fracture dye, paired with Round, Oval, Emerald, and Cabochon mm/carat size overlays.</p>
+        <h3 id="f3Title">10x Torchlit Loupe &amp; Carat Cut Gauge</h3>
+        <p id="f3Desc">Spot spherical glass bubbles and fracture dye under macro torch zoom, or switch to live Round, Oval, Emerald, and Cabochon millimeter rulers with instant carat estimates.</p>
       </article>
       <article class="card">
-        <h3 id="f4Title">Collector Passport &amp; GPS</h3>
-        <p id="f4Desc">Earn achievement badges, tag specimen locations privately on your device map, export museum share cards, and explore in 7 languages.</p>
+        <h3 id="f4Title">Collector Passport &amp; Private Field GPS</h3>
+        <p id="f4Desc">Earn 5 collector badges, pin discovery sites on your private offline map, export 1080×1350 museum share cards in 3 themes, and explore across 7 full UI languages.</p>
       </article>
     </section>
 
-    <section class="support" id="support">
-      <h2 id="supTitle">Support &amp; Store Compliance</h2>
-      <p><strong id="q1">Does StoneLens work without Wi-Fi or cellular data?</strong><br/>
-      <span id="a1">Yes. Camera scanning, the 617+ species guide, Mohs/SG Lab, Magnetometer, 10x Loupe, Quiz, and your Specimen Cabinet operate 100% locally on your device.</span></p>
-      <p><strong id="q2">How do I restore my Pro subscription or Lifetime Pass?</strong><br/>
-      <span id="a2">Open StoneLens &rarr; tap <em>Pro Pass</em> &rarr; scroll to the footer and tap <em>Restore Purchases</em> using the same Apple ID or Google Play account.</span></p>
-      <p><strong id="q3">Contact &amp; Data Inquiries:</strong><br/>
-      Email: <a href="mailto:phamngoch474@gmail.com">phamngoch474@gmail.com</a> &bull; Bundle ID: <code>com.vibe.rockid</code></p>
+    <h2 class="section-title" id="galleryTitle">Inside the App</h2>
+    <section class="shots">
+      <div class="shot-card">
+        <img src="./shot-home.png" alt="StoneLens Offline Scanner and 617 Species Index" />
+        <span id="s1Cap">617+ Index &amp; AI Scan</span>
+      </div>
+      <div class="shot-card">
+        <img src="./shot-result.png" alt="StoneLens Amethyst Match and Collector Value" />
+        <span id="s2Cap">ID Match &amp; Market Value</span>
+      </div>
+      <div class="shot-card">
+        <img src="./shot-mohs.png" alt="StoneLens Mohs Scratch and Water Density Lab" />
+        <span id="s3Cap">Mohs &amp; Water SG Lab</span>
+      </div>
+      <div class="shot-card">
+        <img src="./shot-loupe.png" alt="StoneLens 10x Macro Loupe and Inclusion Check" />
+        <span id="s4Cap">10x Loupe &amp; Cut Gauge</span>
+      </div>
     </section>
+  </main>
 
-    <footer>
-      <a href="./privacy-policy.html" id="fPrivacy">Privacy Policy</a>
-      <a href="./terms.html" id="fTerms">Terms of Use</a>
-      <a href="../app-ads.txt">app-ads.txt</a>
-      <p style="margin-top:10px;" id="footerCopy">&copy; 2026 StoneLens. Educational &amp; geological field reference.</p>
-    </footer>
-  </div>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div id="footerLeft">&copy; 2026 StoneLens (<code>com.vibe.rockid</code>). 100% Offline Geological &amp; Gemological Field Lab.</div>
+      <div class="footer-links">
+        <a href="./support.html" id="fSupport">Support &amp; FAQ</a>
+        <a href="./privacy-policy.html" id="fPrivacy">Privacy Policy</a>
+        <a href="./terms.html" id="fTerms">Terms of Use (EULA)</a>
+        <a href="../app-ads.txt">app-ads.txt</a>
+      </div>
+    </div>
+  </footer>
 
   <script>
     const COPY = {
       en: {
-        back: "\u2190 All Apps by Pokepix Studio",
-        badge: "100% On-Device AI \u2022 iOS & Android",
-        lead: "Pocket geology & gemology field lab for 617+ rocks, crystals, gemstones, meteorites, and fossils. Works 100% offline with zero internet required.",
-        btnSupport: "App Support & FAQ",
-        btnPrivacy: "Privacy Policy",
-        btnTerms: "Terms of Use",
-        f1Title: "Offline AI & 1:1 Cropper",
-        f1Desc: "Instant visual recognition powered by on-device CoreML (iOS) and TFLite (Android), plus 2-tap scratch/luster verification and side-by-side lookalike comparison.",
-        f2Title: "Mohs & Water SG Lab",
-        f2Desc: "Filter 617+ species by household scratch tools or measure hydrostatic Specific Gravity (SG) with a gram scale and cup of water\u2014without damaging your stone.",
-        f3Title: "10x Loupe & Cut Gauge",
-        f3Desc: "Torchlit 10x macro zoom for spotting glass bubbles and fracture dye, paired with Round, Oval, Emerald, and Cabochon mm/carat size overlays.",
-        f4Title: "Collector Passport & GPS",
-        f4Desc: "Earn achievement badges, tag specimen locations privately on your device map, export museum share cards, and explore in 7 languages.",
-        supTitle: "Support & Store Compliance",
-        q1: "Does StoneLens work without Wi-Fi or cellular data?",
-        a1: "Yes. Camera scanning, the 617+ species guide, Mohs/SG Lab, Magnetometer, 10x Loupe, Quiz, and your Specimen Cabinet operate 100% locally on your device.",
-        q2: "How do I restore my Pro subscription or Lifetime Pass?",
-        a2: "Open StoneLens \u2192 tap Pro Pass \u2192 scroll to the footer and tap Restore Purchases using the same Apple ID or Google Play account.",
-        q3: "Contact & Data Inquiries:",
-        footerCopy: "\u00a9 2026 StoneLens. Educational & geological field reference."
+        navBack: "\u2190 Studio",
+        navOverview: "Overview",
+        navSupport: "Support & FAQ",
+        navPrivacy: "Privacy Policy",
+        navTerms: "Terms (EULA)",
+        heroPill: "100% Offline \u2022 iOS & Android",
+        heroTitle: "Identify 617+ Rocks, Gems & Fossils Anywhere",
+        heroLead: "Built for rockhounds, crystal collectors, and gem buyers. Scan stones with on-device CoreML/TFLite vision AI, verify tricky lookalikes in 2 taps, measure hydrostatic Specific Gravity (SG) with a cup of water, and inspect inclusions with a 10x macro cut gauge.",
+        ctaExplore: "Explore Features",
+        ctaSupport: "Support & FAQ",
+        ctaPrivacy: "Privacy Policy",
+        features: "Why Collectors Switch to StoneLens",
+        f1Title: "Offline CoreML/TFLite AI & 1:1 Cropper",
+        f1Desc: "Snap in remote canyons or select from your photo library through a sharp 1:1 square cropper. Verify lookalikes (Quartz vs. Calcite, Jadeite vs. Serpentine) with 2-tap scratch, luster & side-by-side comparison.",
+        f2Title: "Mohs & Water Specific Gravity (SG) Lab",
+        f2Desc: "Filter 617+ curated minerals by fingernail, copper coin, knife, or quartz scratch tests\u2014and compute non-destructive hydrostatic SG using a gram scale and cup of water.",
+        f3Title: "10x Torchlit Loupe & Carat Cut Gauge",
+        f3Desc: "Spot spherical glass bubbles and fracture dye under macro torch zoom, or switch to live Round, Oval, Emerald, and Cabochon millimeter rulers with instant carat estimates.",
+        f4Title: "Collector Passport & Private Field GPS",
+        f4Desc: "Earn 5 collector badges, pin discovery sites on your private offline map, export 1080\u00d71350 museum share cards in 3 themes, and explore across 7 full UI languages.",
+        galleryTitle: "Inside the App",
+        s1Cap: "617+ Index & AI Scan",
+        s2Cap: "ID Match & Market Value",
+        s3Cap: "Mohs & Water SG Lab",
+        s4Cap: "10x Loupe & Cut Gauge",
+        footerLeft: "\u00a9 2026 StoneLens (com.vibe.rockid). 100% Offline Geological & Gemological Field Lab.",
+        fSupport: "Support & FAQ",
+        fPrivacy: "Privacy Policy",
+        fTerms: "Terms of Use (EULA)"
       },
       vi: {
-        back: "\u2190 T\u1ea5t c\u1ea3 \u1ee9ng d\u1ee5ng Pokepix Studio",
-        badge: "AI Offline 100% Tr\u00ean M\u00e1y \u2022 iOS & Android",
-        lead: "Ph\u00f2ng th\u00ed nghi\u1ec7m \u0111\u1ecba ch\u1ea5t & gi\u00e1m \u0111\u1ecbnh \u0111\u00e1 qu\u00fd b\u1ecf t\u00fai cho 617+ lo\u00e0i \u0111\u00e1, tinh th\u1ec3, thi\u00ean th\u1ea1ch v\u00e0 h\u00f3a th\u1ea1ch. Ho\u1ea1t \u0111\u1ed9ng 100% Offline kh\u00f4ng c\u1ea7n m\u1ea1ng.",
-        btnSupport: "H\u1ed7 tr\u1ee3 & H\u1ecfi \u0111\u00e1p",
-        btnPrivacy: "Ch\u00ednh s\u00e1ch B\u1ea3o m\u1eadt",
-        btnTerms: "\u0110i\u1ec1u kho\u1ea3n S\u1eed d\u1ee5ng",
-        f1Title: "AI Offline & C\u1eaft \u1ea3nh 1:1",
-        f1Desc: "Nh\u1eadn di\u1ec7n b\u1eb1ng CoreML (iOS) v\u00e0 TFLite (Android) ngay tr\u00ean thi\u1ebft b\u1ecb, ki\u1ec3m tra v\u1eadt l\u00fd 2 ch\u1ea1m v\u00e0 so s\u00e1nh \u0111\u1ed1i chi\u1ebfu 2 m\u1eabu song song.",
-        f2Title: "Ph\u00f2ng Lab Mohs & T\u1ef7 tr\u1ecdng SG",
-        f2Desc: "L\u1ecdc 617+ lo\u00e0i theo v\u1eadt th\u1eed c\u00e0o quen thu\u1ed9c ho\u1eb7c \u0111o T\u1ef7 tr\u1ecdng c\u1ed1c n\u01b0\u1edbc (SG) b\u1eb1ng c\u00e2n ti\u1ec3u ly m\u00e0 kh\u00f4ng l\u00e0m h\u1ecfng \u0111\u00e1.",
-        f3Title: "K\u00ednh l\u00fap 10x & Gi\u00e1c c\u1eaft",
-        f3Desc: "Zoom c\u1eadn c\u1ea3nh b\u1eadt Flash soi b\u1ecdt kh\u00ed th\u1ee7y tinh, v\u1ebft nhu\u1ed9m khe n\u1ee9t c\u00f9ng khu\u00f4n \u01b0\u1edbm Round, Oval, Emerald, Cabochon theo mm & carat.",
-        f4Title: "H\u1ed9 chi\u1ebfu S\u01b0u t\u1ea7m & GPS",
-        f4Desc: "M\u1edf kh\u00f3a huy hi\u1ec7u, g\u1eafn ghim t\u1ecda \u0111\u1ed9 n\u01a1i nh\u1eb7t \u0111\u00e1 ri\u00eang t\u01b0 tr\u00ean b\u1ea3n \u0111\u1ed3, xu\u1ea5t Th\u1ebb b\u1ea3o t\u00e0ng 3 phong c\u00e1ch v\u1edbi 7 ng\u00f4n ng\u1eef.",
-        supTitle: "H\u1ed7 tr\u1ee3 & Th\u00f4ng tin Store",
-        q1: "StoneLens c\u00f3 d\u00f9ng \u0111\u01b0\u1ee3c khi kh\u00f4ng c\u00f3 Wi-Fi ho\u1eb7c 4G kh\u00f4ng?",
-        a1: "C\u00f3. Qu\u00e9t AI, t\u1eeb \u0111i\u1ec3n 617+ lo\u00e0i, Lab Mohs/SG, \u0110o t\u1eeb t\u00ednh, K\u00ednh l\u00fap 10x, \u0110\u1ed1 vui v\u00e0 T\u1ee7 \u0111\u00e1 ch\u1ea1y 100% c\u1ee5c b\u1ed9 tr\u00ean thi\u1ebft b\u1ecb.",
-        q2: "L\u00e0m sao \u0111\u1ec3 kh\u00f4i ph\u1ee5c g\u00f3i Pro ho\u1eb7c Tr\u1ecdn \u0111\u1eddi?",
-        a2: "M\u1edf StoneLens \u2192 ch\u1ecdn G\u00f3i Pro \u2192 k\u00e9o xu\u1ed1ng ch\u00e2n trang v\u00e0 b\u1ea5m Kh\u00f4i ph\u1ee5c giao d\u1ecbch b\u1eb1ng \u0111\u00fang t\u00e0i kho\u1ea3n Apple ID ho\u1eb7c Google Play \u0111\u00e3 mua.",
-        q3: "Li\u00ean h\u1ec7 & Y\u00eau c\u1ea7u d\u1eef li\u1ec7u:",
-        footerCopy: "\u00a9 2026 StoneLens. C\u1ea9m nang tham kh\u1ea3o \u0111\u1ecba ch\u1ea5t & s\u01b0u t\u1ea7m."
+        navBack: "\u2190 Studio",
+        navOverview: "T\u1ed5ng quan",
+        navSupport: "H\u1ed7 tr\u1ee3 & FAQ",
+        navPrivacy: "B\u1ea3o m\u1eadt",
+        navTerms: "\u0110i\u1ec1u kho\u1ea3n (EULA)",
+        heroPill: "100% Offline \u2022 iOS & Android",
+        heroTitle: "Nh\u1eadn Di\u1ec7n 617+ Lo\u00e0i \u0110\u00e1 Qu\u00fd & H\u00f3a Th\u1ea1ch M\u1ecdi N\u01a1i",
+        heroLead: "Thi\u1ebft k\u1ebf cho nh\u00e0 s\u01b0u t\u1ea7m, ng\u01b0\u1eddi \u0111i r\u1eebng v\u00e0 ng\u01b0\u1eddi ch\u01a1i \u0111\u00e1 qu\u00fd. Qu\u00e9t \u0111\u00e1 tr\u1ef1c ti\u1ebfp tr\u00ean m\u00e1y b\u1eb1ng CoreML/TFLite, ki\u1ec3m ch\u1ee9ng v\u1eadt l\u00fd 2 ch\u1ea1m, \u0111o T\u1ef7 tr\u1ecdng c\u1ed1c n\u01b0\u1edbc (SG) kh\u00f4ng h\u1ecfng \u0111\u00e1 v\u00e0 soi b\u1ecdt kh\u00ed c\u00f9ng K\u00ednh l\u00fap 10x.",
+        ctaExplore: "Kh\u00e1m ph\u00e1 t\u00ednh n\u0103ng",
+        ctaSupport: "H\u1ed7 tr\u1ee3 & FAQ",
+        ctaPrivacy: "Ch\u00ednh s\u00e1ch B\u1ea3o m\u1eadt",
+        features: "V\u00ec Sao Chuy\u00ean Gia & Nh\u00e0 S\u01b0u T\u1ea7m Ch\u1ecdn StoneLens",
+        f1Title: "AI CoreML/TFLite Offline & C\u1eaft \u1ea2nh 1:1",
+        f1Desc: "Ch\u1ee5p ngay n\u01a1i kh\u00f4ng s\u00f3ng ho\u1eb7c ch\u1ecdn t\u1eeb Th\u01b0 vi\u1ec7n qua khung c\u1eaft vu\u00f4ng 1:1 chu\u1ea9n x\u00e1c. \u0110\u1ed1i chi\u1ebfu \u0111\u00e1 gi\u1ed1ng nhau qua b\u1ea3ng so s\u00e1nh song song & ki\u1ec3m tra v\u1ebft c\u00e0o 2 ch\u1ea1m.",
+        f2Title: "Ph\u00f2ng Lab Mohs & T\u1ef7 Tr\u1ecdng C\u1ed1c N\u01b0\u1edbc (SG)",
+        f2Desc: "Khoanh v\u00f9ng nhanh 617+ lo\u00e0i theo m\u00f3ng tay, xu \u0111\u1ed3ng, dao th\u00e9p v\u00e0 t\u00ednh ch\u00ednh x\u00e1c T\u1ef7 tr\u1ecdng th\u1ee7y t\u0129nh (SG) b\u1eb1ng c\u00e2n ti\u1ec3u ly c\u00f9ng 1 c\u1ed1c n\u01b0\u1edbc.",
+        f3Title: "K\u00ednh L\u00fap 10x & Th\u01b0\u1edbc \u01af\u1edbm Gi\u00e1c C\u1eaft Carat",
+        f3Desc: "B\u1eadt \u0111\u00e8n Flash soi b\u1ecdt kh\u00ed th\u1ee7y tinh v\u00e0 v\u1ebft nhu\u1ed9m m\u00e0u trong khe n\u1ee9t, k\u1ebft h\u1ee3p 4 khu\u00f4n gi\u00e1c c\u1eaft Round, Oval, Emerald, Cabochon \u0111o mm & carat.",
+        f4Title: "H\u1ed9 Chi\u1ebfu S\u01b0u T\u1ea7m & B\u1ea3n \u0110\u1ed3 GPS Ri\u00eang T\u01b0",
+        f4Desc: "S\u0103n 5 huy hi\u1ec7u H\u1ed9 Chi\u1ebfu, ghim t\u1ecda \u0111\u1ed9 n\u01a1i nh\u1eb7t \u0111\u00e1 tr\u00ean b\u1ea3n \u0111\u1ed3 c\u1ee5c b\u1ed9, xu\u1ea5t Th\u1ebb B\u1ea3o T\u00e0ng 1080\u00d71350 theo 3 phong c\u00e1ch v\u1edbi 7 ng\u00f4n ng\u1eef.",
+        galleryTitle: "Tr\u1ea3i Nghi\u1ec7m B\u00ean Trong \u1ee8ng D\u1ee5ng",
+        s1Cap: "C\u1ea9m nang 617+ lo\u00e0i & AI",
+        s2Cap: "Nh\u1eadn di\u1ec7n & \u0110\u1ecbnh gi\u00e1",
+        s3Cap: "Ph\u00f2ng Lab Mohs & SG",
+        s4Cap: "K\u00ednh l\u00fap 10x & Gi\u00e1c c\u1eaft",
+        footerLeft: "\u00a9 2026 StoneLens (com.vibe.rockid). Ph\u00f2ng th\u00ed nghi\u1ec7m \u0111\u1ecba ch\u1ea5t & \u0111\u00e1 qu\u00fd 100% Offline.",
+        fSupport: "H\u1ed7 tr\u1ee3 & FAQ",
+        fPrivacy: "Ch\u00ednh s\u00e1ch B\u1ea3o m\u1eadt",
+        fTerms: "\u0110i\u1ec1u kho\u1ea3n S\u1eed d\u1ee5ng (EULA)"
       }
     };
-
     const urlLang = new URLSearchParams(window.location.search).get("lang");
     let currentLang = urlLang === "vi" ? "vi" : "en";
-
     function applyLang(lang) {
       currentLang = lang === "vi" ? "vi" : "en";
       document.documentElement.lang = currentLang;
       const c = COPY[currentLang];
-      document.getElementById("backStudioLink").textContent = c.back;
-      document.getElementById("heroBadge").textContent = c.badge;
-      document.getElementById("heroLead").textContent = c.lead;
-      document.getElementById("btnSupport").textContent = c.btnSupport;
-      document.getElementById("btnPrivacy").textContent = c.btnPrivacy;
-      document.getElementById("btnTerms").textContent = c.btnTerms;
-      document.getElementById("f1Title").textContent = c.f1Title;
-      document.getElementById("f1Desc").textContent = c.f1Desc;
-      document.getElementById("f2Title").textContent = c.f2Title;
-      document.getElementById("f2Desc").textContent = c.f2Desc;
-      document.getElementById("f3Title").textContent = c.f3Title;
-      document.getElementById("f3Desc").textContent = c.f3Desc;
-      document.getElementById("f4Title").textContent = c.f4Title;
-      document.getElementById("f4Desc").textContent = c.f4Desc;
-      document.getElementById("supTitle").textContent = c.supTitle;
-      document.getElementById("q1").textContent = c.q1;
-      document.getElementById("a1").textContent = c.a1;
-      document.getElementById("q2").textContent = c.q2;
-      document.getElementById("a2").textContent = c.a2;
-      document.getElementById("q3").textContent = c.q3;
-      document.getElementById("fPrivacy").textContent = c.btnPrivacy;
-      document.getElementById("fTerms").textContent = c.btnTerms;
-      document.getElementById("footerCopy").textContent = c.footerCopy;
+      Object.keys(c).forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = c[id];
+      });
       document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === currentLang));
     }
-
     document.getElementById("langSwitch").addEventListener("click", (e) => {
       const btn = e.target.closest(".lang-btn");
       if (btn) applyLang(btn.dataset.lang);

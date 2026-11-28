@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support &amp; FAQ — StoneLens: Rock &amp; Crystal ID</title>
+  <link rel="icon" type="image/png" href="./app-icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <a class="studio-back" href="../">&larr; Studio</a>
+        <a class="brand" href="./index.html">
+          <img src="./app-icon.png" alt="StoneLens Icon" />
+          <span>StoneLens</span>
+        </a>
+      </div>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="./index.html">Overview</a>
+          <a class="active" href="./support.html">Support &amp; FAQ</a>
+          <a href="./privacy-policy.html">Privacy Policy</a>
+          <a href="./terms.html">Terms (EULA)</a>
+        </nav>
+        <div class="lang-switch" id="langSwitch" aria-label="Language switch">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="vi">VI</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-shell" id="docContent">
+      <span class="pill" id="docPill">Support &amp; Field Documentation</span>
+      <h1 id="docTitle">Support &amp; Frequently Asked Questions</h1>
+      <p id="docIntro">Need help identifying a tricky specimen, measuring Specific Gravity (SG), or restoring StoneLens Pro? Contact developer support anytime at <a href="mailto:phamngoch474@gmail.com"><strong>phamngoch474@gmail.com</strong></a>.</p>
+
+      <h2 id="h1">Does StoneLens work 100% offline?</h2>
+      <p id="p1">Yes. CoreML (iOS) and TFLite (Android) rock classification, all 617+ mineral &amp; fossil profiles, the Mohs &amp; Water SG Lab, Live Magnetometer, 10x Gem Loupe, Quiz, and your Specimen Cabinet work locally on your device with zero Wi-Fi or cellular signal.</p>
+
+      <h2 id="h2">How does the 2-Tap Physical Verification work?</h2>
+      <p id="p2">Many minerals look identical visually (such as Clear Quartz vs. Calcite or Gold vs. Pyrite). On the Scan Result screen, tap <strong>Run 2-Tap Physical Check</strong> to answer quick questions about scratch resistance, surface luster, magnetism, or vinegar reaction so StoneLens re-ranks candidates accurately.</p>
+
+      <h2 id="h3">How do I measure Specific Gravity (SG) with a cup of water?</h2>
+      <p id="p3">Open <strong>Tools &rarr; Mohs &amp; Density Lab &rarr; Water Density (SG)</strong>. Weigh the dry rock on a gram scale (<code>W1</code>), then weigh it suspended cleanly in a tared cup of water without touching the sides/bottom (<code>W2</code>). StoneLens computes <code>SG = W1 &divide; W2</code> non-destructively to separate Jadeite (~3.34), Nephrite (~2.95), Serpentine (~2.57), and Amber (~1.08).</p>
+
+      <h2 id="h4">Where are my specimen photos and GPS coordinates stored?</h2>
+      <p id="p4">All scan images, specimen notes, and optional discovery GPS coordinates stay privately on your device inside local storage. Nothing is ever uploaded to external servers. Deleting a specimen or uninstalling the app permanently clears local data.</p>
+
+      <h2 id="h5">How do I restore StoneLens Pro or unlock valuation with a rewarded ad?</h2>
+      <p id="p5">Free users can unlock collector market value and authenticity guides either by watching an optional rewarded video ad per species or by upgrading to <strong>StoneLens Pro</strong>. To restore an active subscription or Lifetime Pass on a new device, open <em>Pro Pass &rarr; Restore Purchases</em> under the same Apple ID or Google Play account.</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 StoneLens (<code>com.vibe.rockid</code>). 100% Offline Geological &amp; Gemological Field Lab.</div>
+      <div class="footer-links">
+        <a href="./support.html">Support &amp; FAQ</a>
+        <a href="./privacy-policy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use (EULA)</a>
+        <a href="../app-ads.txt">app-ads.txt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const SUP_COPY = {
+      en: {
+        docPill: "Support & Field Documentation",
+        docTitle: "Support & Frequently Asked Questions",
+        h1: "Does StoneLens work 100% offline?",
+        p1: "Yes. CoreML (iOS) and TFLite (Android) rock classification, all 617+ mineral & fossil profiles, the Mohs & Water SG Lab, Live Magnetometer, 10x Gem Loupe, Quiz, and your Specimen Cabinet work locally on your device with zero Wi-Fi or cellular signal.",
+        h2: "How does the 2-Tap Physical Verification work?",
+        p2: "Many minerals look identical visually (such as Clear Quartz vs. Calcite or Gold vs. Pyrite). On the Scan Result screen, tap Run 2-Tap Physical Check to answer quick questions about scratch resistance, surface luster, magnetism, or vinegar reaction so StoneLens re-ranks candidates accurately.",
+        h3: "How do I measure Specific Gravity (SG) with a cup of water?",
+        p3: "Open Tools \u2192 Mohs & Density Lab \u2192 Water Density (SG). Weigh the dry rock on a gram scale (W1), then weigh it suspended cleanly in a tared cup of water without touching the sides/bottom (W2). StoneLens computes SG = W1 \u00f7 W2 non-destructively to separate Jadeite (~3.34), Nephrite (~2.95), Serpentine (~2.57), and Amber (~1.08).",
+        h4: "Where are my specimen photos and GPS coordinates stored?",
+        p4: "All scan images, specimen notes, and optional discovery GPS coordinates stay privately on your device inside local storage. Nothing is ever uploaded to external servers. Deleting a specimen or uninstalling the app permanently clears local data.",
+        h5: "How do I restore StoneLens Pro or unlock valuation with a rewarded ad?",
+        p5: "Free users can unlock collector market value and authenticity guides either by watching an optional rewarded video ad per species or by upgrading to StoneLens Pro. To restore an active subscription or Lifetime Pass on a new device, open Pro Pass \u2192 Restore Purchases under the same Apple ID or Google Play account."
+      },
+      vi: {
+        docPill: "H\u1ed7 Tr\u1ee3 & H\u01b0\u1edbng D\u1eabn S\u1eed D\u1ee5ng",
+        docTitle: "H\u1ed7 Tr\u1ee3 & C\u00e2u H\u1ecfi Th\u01b0\u1eddng G\u1eb7p",
+        h1: "StoneLens c\u00f3 ho\u1ea1t \u0111\u1ed9ng 100% Offline kh\u00f4ng?",
+        p1: "C\u00f3. Nh\u1eadn di\u1ec7n AI CoreML/TFLite, 617+ h\u1ed3 s\u01a1 kho\u00e1ng v\u1eadt & h\u00f3a th\u1ea1ch, Lab Mohs & T\u1ef7 tr\u1ecdng SG, C\u1ea3m bi\u1ebfn t\u1eeb t\u00ednh, K\u00ednh l\u00fap 10x, \u0110\u1ed1 vui v\u00e0 T\u1ee7 \u0111\u00e1 c\u00e1 nh\u00e2n ho\u1ea1t \u0111\u1ed9ng ho\u00e0n to\u00e0n tr\u00ean m\u00e1y kh\u00f4ng c\u1ea7n s\u00f3ng.",
+        h2: "Ki\u1ec3m tra V\u1eadt l\u00fd 2 ch\u1ea1m ho\u1ea1t \u0111\u1ed9ng ra sao?",
+        p2: "Nhi\u1ec1u lo\u1ea1i \u0111\u00e1 c\u00f3 ngo\u1ea1i h\u00ecnh g\u1ea7n nh\u01b0 gi\u1ed1ng h\u1ec7t nhau (v\u00ed d\u1ee5 Th\u1ea1ch Anh & Canxit, V\u00e0ng th\u1eadt & V\u00e0ng g\u0103m Pyrite). Tr\u00ean m\u00e0n h\u00ecnh K\u1ebft qu\u1ea3, ch\u1ecdn Ki\u1ec3m tra nhanh \u0110\u1ed9 c\u1ee9ng & \u00c1nh b\u1ec1 m\u1eb7t \u0111\u1ec3 AI x\u1ebfp l\u1ea1i \u1ee9ng vi\u00ean ch\u00ednh x\u00e1c h\u01a1n.",
+        h3: "C\u00e1ch \u0111o T\u1ef7 tr\u1ecdng ri\u00eang (SG) b\u1eb1ng c\u1ed1c n\u01b0\u1edbc nh\u01b0 th\u1ebf n\u00e0o?",
+        p3: "M\u1edf C\u00f4ng c\u1ee5 \u2192 Ph\u00f2ng Lab Mohs & T\u1ef7 tr\u1ecdng \u2192 T\u1ef7 tr\u1ecdng C\u1ed1c n\u01b0\u1edbc (SG). C\u00e2n kh\u1ed1i l\u01b0\u1ee3ng kh\u00f4 (W1), sau \u0111\u00f3 treo vi\u00ean \u0111\u00e1 ng\u1eadp ho\u00e0n to\u00e0n trong c\u1ed1c n\u01b0\u1edbc \u0111\u00e3 tr\u1eeb b\u00ec m\u00e0 kh\u00f4ng ch\u1ea1m th\u00e0nh/d\u01b0\u1edbi \u0111\u00e1y (W2). \u1ee8ng d\u1ee5ng t\u00ednh SG = W1 \u00f7 W2 \u0111\u1ec3 ph\u00e2n bi\u1ec7t Ph\u1ec9 Th\u00fay Jadeite (~3.34), Ng\u1ecdc B\u00edch (~2.95), Serpentine (~2.57) v\u00e0 H\u1ed5 ph\u00e1ch (~1.08).",
+        h4: "\u1ea2nh ch\u1ee5p \u0111\u00e1 v\u00e0 t\u1ecda \u0111\u1ed9 GPS \u0111\u01b0\u1ee3c l\u01b0u \u1edf \u0111\u00e2u?",
+        p4: "To\u00e0n b\u1ed9 \u1ea3nh, ghi ch\u00fa v\u00e0 t\u1ecda \u0111\u1ed9 GPS nh\u1eb7t \u0111\u00e1 ch\u1ec9 l\u01b0u c\u1ee5c b\u1ed9 ngay tr\u00ean thi\u1ebft b\u1ecb c\u1ee7a b\u1ea1n, kh\u00f4ng bao gi\u1edd t\u1ea3i l\u00ean m\u00e1y ch\u1ee7 ngo\u00e0i.",
+        h5: "L\u00e0m sao kh\u00f4i ph\u1ee5c G\u00f3i Pro ho\u1eb7c m\u1edf kh\u00f3a b\u1eb1ng qu\u1ea3ng c\u00e1o?",
+        p5: "B\u1ea1n c\u00f3 th\u1ec3 xem 1 qu\u1ea3ng c\u00e1o th\u01b0\u1edfng \u0111\u1ec3 m\u1edf gi\u00e1 & c\u00e1ch soi th\u1eadt/gi\u1ea3 cho t\u1eebng lo\u00e0i, ho\u1eb7c n\u00e2ng c\u1ea5p StoneLens Pro. Khi \u0111\u1ed5i m\u00e1y, v\u00e0o G\u00f3i Pro \u2192 Kh\u00f4i ph\u1ee5c giao d\u1ecbch b\u1eb1ng \u0111\u00fang Apple ID ho\u1eb7c Google Play \u0111\u00e3 mua."
+      }
+    };
+    const urlLang = new URLSearchParams(window.location.search).get("lang");
+    let currentLang = urlLang === "vi" ? "vi" : "en";
+    function applyLang(lang) {
+      currentLang = lang === "vi" ? "vi" : "en";
+      document.documentElement.lang = currentLang;
+      const c = SUP_COPY[currentLang];
+      Object.keys(c).forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = c[id];
+      });
+      document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === currentLang));
+    }
+    document.getElementById("langSwitch").addEventListener("click", (e) => {
+      const btn = e.target.closest(".lang-btn");
+      if (btn) applyLang(btn.dataset.lang);
+    });
+    applyLang(currentLang);
+  </script>
+</body>
+</html>
