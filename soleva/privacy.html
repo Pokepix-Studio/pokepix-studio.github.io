@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Soleva</title>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img src="icon.png" alt="Soleva Icon" />
+        <span>Soleva</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a class="active" href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms (EULA)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-shell">
+      <span class="pill emerald">On-Device Solar Computation • Transparent Privacy</span>
+      <h1>Privacy Policy</h1>
+      <p><strong>Effective Date:</strong> November 29, 2026 &nbsp;•&nbsp; <strong>Publisher:</strong> Pokepix Studio &nbsp;•&nbsp; <strong>App ID:</strong> <code>com.soleva.tracker</code></p>
+
+      <div class="callout emerald">
+        <strong>Privacy Summary in Plain English:</strong> Soleva requires <strong>zero user accounts and operates zero developer tracking servers</strong>. Solar ephemeris, 3D shadow geometry, and ARKit plane detection run locally on your device. Saved scouting spots sync privately through your own personal Apple iCloud container. The free edition displays ads via Google AdMob under strict Apple ATT and Google UMP (GDPR/CCPA) user consent controls, while <strong>Soleva Pro</strong> disables all advertising requests completely.
+      </div>
+
+      <h2>1. On-Device Solar Data &amp; Private iCloud Sync</h2>
+      <ul>
+        <li><strong>No Account Registration:</strong> You never provide your name, email address, phone number, or password to use Soleva.</li>
+        <li><strong>Saved Scouting Locations:</strong> Bookmarked locations and scouting notes are stored locally on your device (and synced privately across your own Apple devices via Apple's encrypted <code>NSUbiquitousKeyValueStore</code> iCloud service and Apple Watch <code>WatchConnectivity</code>). Pokepix Studio has zero access to your saved spots.</li>
+      </ul>
+
+      <h2>2. Optional Device Permissions &amp; Weather/Elevation Queries</h2>
+      <ul>
+        <li><strong>Location (When In Use — Optional):</strong> Used on-device to calculate accurate Sunrise, Golden Hour, Sunset, and Shadow Angles. Rounded anonymous coordinates are used if online to fetch Open-Meteo cloud cover and SRTM elevation horizon profiles without any user identifier.</li>
+        <li><strong>Camera &amp; ARKit (Optional):</strong> Live camera frames and horizontal surface planes are processed strictly in real time on your device for sky path and 3D ground shadow overlays. Soleva never records, saves, or uploads camera images or room geometry.</li>
+        <li><strong>Local Notifications (Optional):</strong> Golden Hour, Sunrise, and Sunset alerts are scheduled locally by your OS without external push servers.</li>
+      </ul>
+
+      <h2>3. Advertising, Apple ATT &amp; GDPR/CCPA Consent (Google AdMob)</h2>
+      <p>To support free access, the free tier of Soleva integrates the <strong>Google Mobile Ads SDK (Google AdMob)</strong> under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+      <ul>
+        <li><strong>App Tracking Transparency (iOS):</strong> Soleva never accesses your iOS Advertising Identifier (IDFA) unless you explicitly grant permission via Apple's system ATT prompt.</li>
+        <li><strong>Zero Ads in Soleva Pro:</strong> Subscribing to or unlocking Soleva Pro permanently disables all AdMob banner and interstitial ad requests.</li>
+      </ul>
+
+      <h2>4. In-App Purchases &amp; Contact</h2>
+      <p>Optional <strong>Soleva Pro</strong> subscriptions and lifetime unlocks are processed exclusively by <strong>Apple Inc.</strong> (StoreKit 2) and <strong>Google LLC</strong> (Google Play Billing). Pokepix Studio never receives your payment details.</p>
+      <p>Questions? Visit our <a href="support.html">Support &amp; FAQ Page</a> or email Pokepix Studio at <strong><a href="mailto:phamngoch474@gmail.com">phamngoch474@gmail.com</a></strong>.</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 Pokepix Studio · Soleva (<code>com.soleva.tracker</code>). Precision 3D Sun Tracker, Shadow Map &amp; Golden Hour Seeker.</div>
+      <div class="footer-links">
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use (EULA)</a>
+        <a href="https://pokepix-studio.github.io/app-ads.txt">app-ads.txt</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
