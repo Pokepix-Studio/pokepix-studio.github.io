@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CleanLabel: Seed Oil &amp; Food Additive Scanner — 100% On-Device</title>
+  <meta name="description" content="Scan food ingredient labels and barcodes on-device to detect industrial seed oils, synthetic FD&C dyes, INS/E-number additives, hidden sugars, and pet-toxic sweeteners on iOS and Android." />
+  <link rel="icon" type="image/png" href="./app-icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <a class="studio-back" href="../" id="navBack">&larr; Studio</a>
+        <a class="brand" href="./index.html">
+          <img src="./app-icon.png" alt="CleanLabel Icon" />
+          <span>CleanLabel</span>
+        </a>
+      </div>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a class="active" href="./index.html" id="navOverview">Overview</a>
+          <a href="./support.html" id="navSupport">Support &amp; FAQ</a>
+          <a href="./privacy-policy.html" id="navPrivacy">Privacy Policy</a>
+          <a href="./terms-of-use.html" id="navTerms">Terms (EULA)</a>
+        </nav>
+        <div class="lang-switch" id="langSwitch" aria-label="Language switch">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="vi">VI</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="pill" id="heroPill">100% Private On-Device OCR • iOS &amp; Android</span>
+        <h1 id="heroTitle">Expose Hidden Seed Oils, Synthetic Dyes &amp; Additives in 0.3s</h1>
+        <p class="lead" id="heroLead">
+          Built for clean-eating families, ingredient-conscious shoppers, and parents. Point your camera at any printed Ingredients panel or UPC/EAN barcode to get an instant 0–100 Clean Score, bilingual INS/E-number explanations, and practical whole-food aisle swaps—with zero account required and zero tracking.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" href="#features" id="ctaExplore">Explore Features</a>
+          <a class="btn" href="./support.html" id="ctaSupport">Support &amp; FAQ</a>
+          <a class="btn" href="./privacy-policy.html" id="ctaPrivacy">Privacy Policy</a>
+          <a class="btn" href="./terms-of-use.html" id="ctaTerms">Terms of Use</a>
+        </div>
+      </div>
+      <div class="phone-frame">
+        <img src="./shot-avoid.png" alt="CleanLabel Ingredient Audit Verdict Screen" />
+      </div>
+    </section>
+
+    <h2 id="features" class="section-title">Why Families Switch to CleanLabel</h2>
+    <section class="grid">
+      <article class="card">
+        <h3 id="f1Title">Dual-Engine Offline Label OCR &amp; Multi-Registry Barcode</h3>
+        <p id="f1Desc">Works even in basement grocery aisles with zero cell reception. Scan printed English or Vietnamese ingredient lists directly on-device, or scan barcodes across 4 open registries with automatic local barcode memory.</p>
+      </article>
+      <article class="card">
+        <h3 id="f2Title">68 Additive Groups &amp; 670+ Packaging Aliases</h3>
+        <p id="f2Desc">Instantly flags refined Soybean, Canola, Corn &amp; Cottonseed oils, Red 40, Yellow 5/6, Titanium Dioxide (E171), BHA/BHT/TBHQ, HFCS, Maltodextrin, artificial sweeteners, and Codex INS codes.</p>
+      </article>
+      <article class="card">
+        <h3 id="f3Title">Custom Household Watchlists &amp; Allergen Blocklist</h3>
+        <p id="f3Desc">Tailor alerts for Seed-Oil Free living, Kid-Safe Dye-Free snacks, Gut &amp; Low-FODMAP sensitivity, Gout / Low-Purine diets, Pet-Toxic Xylitol warnings, plus your own custom blocked keywords.</p>
+      </article>
+      <article class="card">
+        <h3 id="f4Title">Aisle Battle (A vs B) &amp; Clean Swap Shopping List</h3>
+        <p id="f4Desc">Compare two products side-by-side in the grocery aisle, save trusted items to Safe Staples or your Avoid List, and add whole-food swaps (EVOO, 100% Avocado Oil, Grass-Fed Butter) in one tap.</p>
+      </article>
+    </section>
+
+    <h2 class="section-title" id="galleryTitle">Inside the App</h2>
+    <section class="shots">
+      <div class="shot-card">
+        <img src="./shot-home.png" alt="CleanLabel Home Hub and Household Watchlist" />
+        <span id="s1Cap">Personal Watchlists &amp; Hub</span>
+      </div>
+      <div class="shot-card">
+        <img src="./shot-avoid.png" alt="CleanLabel Red-Flag Seed Oil and Additive Alert" />
+        <span id="s2Cap">Instant Red-Flag Breakdown</span>
+      </div>
+      <div class="shot-card">
+        <img src="./shot-clean.png" alt="CleanLabel 100 Clean Score Verdict" />
+        <span id="s3Cap">Verified Clean Staples</span>
+      </div>
+      <div class="shot-card">
+        <img src="./shot-dictionary.png" alt="CleanLabel Offline Additive Encyclopedia" />
+        <span id="s4Cap">Offline Additive Encyclopedia</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div id="footerLeft">&copy; 2026 CleanLabel (<code>com.vibe.cleanlabel</code>) • Pokepix Studio. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="./support.html">Support &amp; FAQ</a>
+        <a href="./privacy-policy.html">Privacy Policy</a>
+        <a href="./terms-of-use.html">Terms of Use (EULA)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const COPY = {
+      en: {
+        navBack: "\u2190 Studio",
+        navOverview: "Overview",
+        navSupport: "Support & FAQ",
+        navPrivacy: "Privacy Policy",
+        navTerms: "Terms (EULA)",
+        heroPill: "100% Private On-Device OCR \u2022 iOS & Android",
+        heroTitle: "Expose Hidden Seed Oils, Synthetic Dyes & Additives in 0.3s",
+        heroLead: "Built for clean-eating families, ingredient-conscious shoppers, and parents. Point your camera at any printed Ingredients panel or UPC/EAN barcode to get an instant 0\u2013100 Clean Score, bilingual INS/E-number explanations, and practical whole-food aisle swaps\u2014with zero account required and zero tracking.",
+        ctaExplore: "Explore Features",
+        ctaSupport: "Support & FAQ",
+        ctaPrivacy: "Privacy Policy",
+        ctaTerms: "Terms of Use",
+        features: "Why Families Switch to CleanLabel",
+        f1Title: "Dual-Engine Offline Label OCR & Multi-Registry Barcode",
+        f1Desc: "Works even in basement grocery aisles with zero cell reception. Scan printed English or Vietnamese ingredient lists directly on-device, or scan barcodes across 4 open registries with automatic local barcode memory.",
+        f2Title: "68 Additive Groups & 670+ Packaging Aliases",
+        f2Desc: "Instantly flags refined Soybean, Canola, Corn & Cottonseed oils, Red 40, Yellow 5/6, Titanium Dioxide (E171), BHA/BHT/TBHQ, HFCS, Maltodextrin, artificial sweeteners, and Codex INS codes.",
+        f3Title: "Custom Household Watchlists & Allergen Blocklist",
+        f3Desc: "Tailor alerts for Seed-Oil Free living, Kid-Safe Dye-Free snacks, Gut & Low-FODMAP sensitivity, Gout / Low-Purine diets, Pet-Toxic Xylitol warnings, plus your own custom blocked keywords.",
+        f4Title: "Aisle Battle (A vs B) & Clean Swap Shopping List",
+        f4Desc: "Compare two products side-by-side in the grocery aisle, save trusted items to Safe Staples or your Avoid List, and add whole-food swaps (EVOO, 100% Avocado Oil, Grass-Fed Butter) in one tap.",
+        galleryTitle: "Inside the App",
+        s1Cap: "Personal Watchlists & Hub",
+        s2Cap: "Instant Red-Flag Breakdown",
+        s3Cap: "Verified Clean Staples",
+        s4Cap: "Offline Additive Encyclopedia"
+      },
+      vi: {
+        navBack: "\u2190 Studio",
+        navOverview: "T\u1ed5ng quan",
+        navSupport: "H\u1ed7 tr\u1ee3 & FAQ",
+        navPrivacy: "B\u1ea3o m\u1eadt",
+        navTerms: "\u0110i\u1ec1u kho\u1ea3n (EULA)",
+        heroPill: "100% Qu\u00e9t Nh\u00e3n Tr\u00ean Thi\u1ebft B\u1ecb \u2022 iOS & Android",
+        heroTitle: "V\u1ea1ch Tr\u1ea7n D\u1ea7u H\u1ea1t Tinh Luy\u1ec7n, Ph\u1ea9m M\u00e0u & Ph\u1ee5 Gia Trong 0.3 Gi\u00e2y",
+        heroLead: "Thi\u1ebft k\u1ebf cho gia \u0111\u00ecnh \u0103n s\u1ea1ch v\u00e0 ph\u1ee5 huynh. H\u01b0\u1edbng camera v\u00e0o m\u1ee5c 'Th\u00e0nh ph\u1ea7n:' ho\u1eb7c m\u00e3 v\u1ea1ch bao b\u00ec \u0111\u1ec3 nh\u1eadn \u0111i\u1ec3m s\u1ea1ch 0\u2013100, gi\u1ea3i m\u00e3 s\u1ed1 INS/E-number v\u00e0 g\u1ee3i \u00fd \u0111\u1ed5i m\u00f3n l\u00e0nh m\u1ea1nh\u2014kh\u00f4ng c\u1ea7n t\u00e0i kho\u1ea3n, kh\u00f4ng theo d\u00f5i.",
+        ctaExplore: "T\u00ednh n\u0103ng n\u1ed5i b\u1eadt",
+        ctaSupport: "H\u1ed7 tr\u1ee3 & FAQ",
+        ctaPrivacy: "Ch\u00ednh s\u00e1ch b\u1ea3o m\u1eadt",
+        ctaTerms: "\u0110i\u1ec1u kho\u1ea3n s\u1eed d\u1ee5ng",
+        features: "V\u00ec Sao C\u00e1c Gia \u0110\u00ecnh Ch\u1ecdn CleanLabel",
+        f1Title: "Qu\u00e9t Ch\u1eef OCR Offline & 4 Kho M\u00e3 V\u1ea1ch Qu\u1ed1c T\u1ebf",
+        f1Desc: "Ho\u1ea1t \u0111\u1ed9ng ngay c\u1ea3 d\u01b0\u1edbi t\u1ea7ng h\u1ea7m si\u00eau th\u1ecb m\u1ea5t s\u00f3ng. \u0110\u1ecdc tr\u1ef1c ti\u1ebfp nh\u00e3n ti\u1ebfng Vi\u1ec7t & ti\u1ebfng Anh ho\u1eb7c qu\u00e9t m\u00e3 v\u1ea1ch k\u00e8m kh\u1ea3 n\u0103ng t\u1ef1 nh\u1edb m\u00e3 v\u1ea1ch m\u1edbi tr\u00ean m\u00e1y.",
+        f2Title: "68 Nh\u00f3m Ph\u1ee5 Gia & H\u01a1n 670 T\u1eeb Kh\u00f3a Bao B\u00ec",
+        f2Desc: "Ph\u00e1t hi\u1ec7n t\u1ee9c th\u00ec d\u1ea7u \u0111\u1eadu n\u00e0nh, d\u1ea7u h\u1ea1t c\u1ea3i, d\u1ea7u c\u1ecd tinh luy\u1ec7n, ph\u1ea9m m\u00e0u 102/110/124/129, BHA/BHT/TBHQ, \u0111\u01b0\u1eddng HFCS, Maltodextrin v\u00e0 m\u00e3 INS (621, 627, 631...).",
+        f3Title: "B\u1ed9 L\u1ecdc Gia \u0110\u00ecnh & Danh S\u00e1ch Ch\u1eb7n D\u1ecb \u1ee8ng Ri\u00eang",
+        f3Desc: "T\u00f9y ch\u1ec9nh c\u1ea3nh b\u00e1o Kh\u00f4ng D\u1ea7u H\u1ea1t, An To\u00e0n Cho B\u00e9, Low-FODMAP, Ki\u00eang Gout / Purine, Xylitol \u0111\u1ed9c v\u1edbi Ch\u00f3/M\u00e8o v\u00e0 t\u1eeb kh\u00f3a d\u1ecb \u1ee9ng c\u00e1 nh\u00e2n.",
+        f4Title: "So K\u00e8o A vs B & Danh S\u00e1ch \u0110i Ch\u1ee3 S\u1ea1ch",
+        f4Desc: "\u0110\u1eb7t 2 s\u1ea3n ph\u1ea9m c\u1ea1nh nhau ngay t\u1ea1i qu\u1ea7y k\u1ec7, l\u01b0u K\u1ec7 \u0110\u1ed3 S\u1ea1ch ho\u1eb7c Danh S\u00e1ch \u0110en v\u00e0 l\u01b0u g\u1ee3i \u00fd \u0111\u1ed5i m\u00f3n ch\u1ec9 v\u1edbi 1 ch\u1ea1m.",
+        galleryTitle: "Giao Di\u1ec7n \u1ee8ng D\u1ee5ng",
+        s1Cap: "B\u1ed9 L\u1ecdc S\u1ee9c Kh\u1ecfe Gia \u0110\u00ecnh",
+        s2Cap: "C\u1ea3nh B\u00e1o \u0110\u1ecf Chi Ti\u1ebft",
+        s3Cap: "Ch\u1ee9ng Nh\u1eadn S\u1ea3n Ph\u1ea9m S\u1ea1ch",
+        s4Cap: "T\u1eeb \u0110i\u1ec3n Ph\u1ee5 Gia Offline"
+      }
+    };
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll(".lang-btn").forEach((b) => b.classList.toggle("active", b === btn));
+        const dict = COPY[lang] || COPY.en;
+        Object.keys(dict).forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = dict[id];
+        });
+      });
+    });
+  </script>
+</body>
+</html>
