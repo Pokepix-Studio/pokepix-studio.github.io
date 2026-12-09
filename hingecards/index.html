@@ -1,29 +1,684 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HingeCards — Tactile Flashcards &amp; Apple Pencil Scratchpad</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #F4F6F1; color: #1C2421; max-width: 740px; margin: 0 auto; padding: 36px 20px; line-height: 1.65; }
-    h1, h2 { color: #1F6E58; }
-    .card { background: #FDFCF8; border: 1px solid #DCE3DC; border-radius: 14px; padding: 24px; margin-bottom: 18px; }
-    a { color: #1F6E58; font-weight: 600; }
-    nav { margin-bottom: 24px; font-size: 0.95rem; }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HingeCards — Tactile Study Flashcards, Apple Pencil Kyoto Washi Pad &amp; Offline FSRS v4.5</title>
+  <meta name="description" content="Turn physical hinge folding and Apple Pencil handwriting on Kyoto Washi paper into effortless active recall. 10° Peek Hint, 20° Snap Flip, Apple Vision Hanko ink verification, Camera Page OCR, Image Occlusion, and 100% offline FSRS v4.5 across iPhone Duo, iPhone, iPad &amp; Apple Watch." />
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <nav><a href="index.html">HingeCards</a> • <a href="privacy.html">Privacy Policy</a> • <a href="terms.html">Terms of Use</a> • <a href="support.html">Support</a></nav>
-  <div class="card">
-    <h1>HingeCards</h1>
-    <p><strong>Tactile Study Flashcards, Apple Pencil Kyoto Washi Scratchpad &amp; Offline FSRS v4.5</strong> for iPhone Duo, iPhone, iPad, and Apple Watch.</p>
-    <ul>
-      <li>100% Offline FSRS v4.5 &amp; Classic SM-2 spaced repetition</li>
-      <li>On-device Apple Vision handwriting verification &amp; Hanko seal</li>
-      <li>Smart Notes → Cards &amp; Cloze extraction, Image Occlusion &amp; <code>.apkg</code> / CSV / Markdown support</li>
-      <li>Zero login, zero ads, zero third-party tracking</li>
-    </ul>
-    <p><a href="privacy.html">Read Privacy Policy</a> • <a href="terms.html">Terms of Use (EULA)</a> • <a href="support.html">Get Support</a></p>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <a class="studio-back" href="../" id="navBack">&larr; Studio</a>
+        <a class="brand" href="./index.html">
+          <img src="./icon.png" alt="HingeCards App Icon" />
+          <span>HingeCards</span>
+        </a>
+      </div>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a class="active" href="./index.html" id="navOverview">Overview</a>
+          <a href="./support.html" id="navSupport">Support &amp; FAQ</a>
+          <a href="./privacy.html" id="navPrivacy">Privacy Policy</a>
+          <a href="./terms.html" id="navTerms">Terms (EULA)</a>
+        </nav>
+        <div class="lang-switch" id="langSwitch" aria-label="Language switch">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="vi">VI</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 1. Hero Section -->
+    <section class="hero">
+      <div>
+        <span class="pill" id="heroPill">100% Offline FSRS v4.5 • iPhone Duo · iPhone · iPad · Apple Watch</span>
+        <h1 id="heroTitle">Write by Hand. Flex the Hinge. Remember Forever.</h1>
+        <p class="lead" id="heroLead">
+          Crafted as a tactile Kyoto Washi study desk for Jōyō Kanji, Mandarin Hanzi, Calculus derivations, and Clinical Anatomy. Write answers with Apple Pencil on 5 stationery grids, flex the hinge 10° for a crisp <em>“tách”</em> hint peek, snap 20° to verify your handwriting with on-device Apple Vision, and schedule optimal reviews 100% offline.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" href="#hinge-lab" id="ctaDemo">Try Interactive Hinge Lab</a>
+          <a class="btn" href="#features" id="ctaFeatures">Studio Features</a>
+          <a class="btn" href="#screenshots" id="ctaGallery">Inside the App</a>
+          <a class="btn" href="./support.html" id="ctaSupport">Support &amp; FAQ</a>
+        </div>
+        <div class="stats-row">
+          <div class="stat-item">
+            <strong id="stat1Val">10° / 20° Reflex</strong>
+            <span id="stat1Lbl">UIHingeInteraction Peek &amp; 3D Flip</span>
+          </div>
+          <div class="stat-item">
+            <strong id="stat2Val">5 Kyoto Washi Pads</strong>
+            <span id="stat2Lbl">Apple Pencil + Vision Hanko Check</span>
+          </div>
+          <div class="stat-item">
+            <strong id="stat3Val">10 Languages</strong>
+            <span id="stat3Lbl">EN · JA · KO · ZH · DE · FR · ES · PT · VI</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-device-stage">
+        <div class="phone-frame">
+          <img src="./shot-01.png" class="zoomable" alt="HingeCards Kyoto Washi Study Desk with Hinge Peek Hint and Genko Apple Pencil Pad" />
+        </div>
+        <div class="hanko-floating-seal">
+          <strong>合格 • MATCH</strong>
+          <span>VISION OCR • FSRS 4.5</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interactive Tactile Hinge & Genkō Scratchpad Lab -->
+    <div id="hinge-lab" class="section-header">
+      <h2 class="section-title" id="labTitle">Interactive Hinge Reflex &amp; Kyoto Washi Playground</h2>
+      <p class="section-sub" id="labSub">Sketch strokes inside the Genkō Yōshi box below with your mouse, finger, or Apple Pencil — then slide the hinge angle from 0° to 10° and 22° to experience two-stage tactile recall.</p>
+    </div>
+
+    <section class="hinge-lab-shell">
+      <div class="hinge-controls-top">
+        <span class="pill vermilion" id="labStageBadge">0° Resting • Write Answer Below</span>
+        <div class="pose-presets">
+          <button class="pose-btn active" data-angle="0" id="btnPose0">0° Resting</button>
+          <button class="pose-btn" data-angle="12" id="btnPose10">10° Peek Hint (“tách”)</button>
+          <button class="pose-btn" data-angle="24" id="btnPose20">20° Snap Flip + Ghost Trace</button>
+        </div>
+      </div>
+
+      <div class="slider-bar">
+        <label for="hingeSlider" id="sliderLabel">Hinge Flex Angle</label>
+        <input type="range" id="hingeSlider" min="0" max="30" value="0" />
+        <div class="angle-readout" id="angleReadout">0° • RESTING</div>
+      </div>
+
+      <div class="hinge-desk-grid">
+        <!-- Upper Prompt / Answer Washi Card -->
+        <div class="washi-upper-card" id="demoUpperCard">
+          <div>
+            <div class="washi-eyebrow-row">
+              <span class="washi-chip" id="demoCardFaceChip">FRONT • JŌYŌ KANJI</span>
+              <span class="washi-chip detent" id="demoHapticChip">UIHingeInteraction Ready</span>
+            </div>
+
+            <h3 class="washi-prompt-title" id="demoPromptTitle">Write the Kanji for: Language / Word (かたる • ゴ)</h3>
+            <p class="washi-prompt-sub" id="demoPromptSub">Jōyō Foundation • 14 Strokes • Compound: 日本語 (にほんご)</p>
+
+            <div class="washi-hint-box" id="demoHintBox">
+              <strong id="demoHintLabel">10° Hinge Peek Hint (“tách” Detent)</strong>
+              <span id="demoHintBody">Left radical: 言 (speech, 7 strokes) • Top-Right: 五 (five) • Bottom-Right: 口 (mouth)</span>
+            </div>
+
+            <div class="washi-answer-block" id="demoAnswerBlock">
+              <div class="washi-kanji-hero">語</div>
+              <div style="font-size:0.86rem; color:#2C3E38;" id="demoAnswerDetail">
+                Kun: かた(る) • On: ゴ — Combines speech (言) with five mouths (吾) conversing in harmony.
+              </div>
+            </div>
+          </div>
+
+          <div class="fsrs-mini-strip" id="demoFsrsStrip">
+            <div class="fsrs-pill fsrs-again">Again<small>8m</small></div>
+            <div class="fsrs-pill fsrs-hard">Hard<small>20m</small></div>
+            <div class="fsrs-pill fsrs-good">Good<small>4d</small></div>
+            <div class="fsrs-pill fsrs-easy">Easy<small>14d</small></div>
+          </div>
+        </div>
+
+        <!-- Lower Interactive Genkō Yōshi Scratchpad -->
+        <div class="washi-lower-pad">
+          <div class="pad-toolbar">
+            <div class="pad-tool-title" id="padToolbarTitle">田 Genkō 1× Quadrant Pad • Sumi Ink</div>
+            <button class="pad-clear-btn" id="clearCanvasBtn">Clear Ink</button>
+          </div>
+
+          <div class="pad-hanko-stamp" id="demoHankoStamp">合格 • MATCH</div>
+
+          <div class="genko-stage">
+            <div class="genko-ghost-glyph" id="demoGhostGlyph">語</div>
+            <canvas id="genkoCanvas" width="210" height="210"></canvas>
+          </div>
+
+          <div class="pad-caption" id="padCaption">Draw inside the quadrant box above, then slide Hinge Flex to 20°+ to compare with Ghost Trace.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Unfolded iPhone Duo Dual-Screen Spotlight -->
+    <section class="duo-spotlight" id="duo-spotlight">
+      <div>
+        <span class="pill" id="duoPill">Built for Foldable &amp; iPad Pro Hardware</span>
+        <h2 class="section-title" style="margin-top:12px;" id="duoTitle">Four Physical Postures Across iPhone Duo, iPad &amp; Cover Screen</h2>
+        <p class="section-sub" id="duoDesc">
+          HingeCards adapts automatically to physical hinge geometry and Split View size classes — while remaining 100% tactile on flat iPhones with 3D Washi tap-to-flip and swipe card switching.
+        </p>
+
+        <ul class="posture-list">
+          <li>
+            <strong id="p1Title">Tabletop Pose (105°–125° Laptop Fold)</strong>
+            <span id="p1Desc">Upper display presents prompts, Cloze blanks, or occluded anatomy diagrams; lower flat display becomes your resting Apple Pencil scratchpad.</span>
+          </li>
+          <li>
+            <strong id="p2Title">Book 2-Pane Studio &amp; 180° Tabletop Tent Duel</strong>
+            <span id="p2Desc">Study side-by-side like an open Kyoto notebook, or lay the device flat between two classmates for a 180°-rotated face-to-face quiz duel.</span>
+          </li>
+          <li>
+            <strong id="p3Title">Closed 5.4&quot; Cover 60s Sprint &amp; Apple Watch</strong>
+            <span id="p3Desc">One-hand thumb swipe active recall for trains and elevators with live Dynamic Island countdowns and wrist complications.</span>
+          </li>
+        </ul>
+
+        <div class="duo-tab-row">
+          <button class="pose-btn active" id="duoBtnFront" data-src="./shot-duo-01.png">Book 2-Pane • Genkō Pad</button>
+          <button class="pose-btn" id="duoBtnBack" data-src="./shot-duo-02.png">Flipped • Ghost Trace &amp; FSRS</button>
+        </div>
+      </div>
+
+      <div class="duo-frame">
+        <img id="duoPreviewImg" src="./shot-duo-01.png" class="zoomable" alt="HingeCards Unfolded iPhone Duo Dual-Pane Book and Tabletop Workspace" />
+      </div>
+    </section>
+
+    <!-- 4. 6-Card Studio Capabilities Grid -->
+    <div id="features" class="section-header">
+      <h2 class="section-title" id="featHeader">Why Med Students, Polyglots &amp; Engineers Study on HingeCards</h2>
+      <p class="section-sub" id="featSub">100% on-device Apple frameworks (PencilKit, Vision, VisionKit, NaturalLanguage, CoreHaptics, StoreKit 2) — zero login, zero cloud AI data harvesting, zero ads.</p>
+    </div>
+
+    <section class="grid">
+      <article class="card">
+        <span class="card-badge" id="c1Badge">Tactile Hinge Mechanics</span>
+        <h3 id="c1Title">Two-Stage Hinge Reflex (10° Peek &amp; 20° Flip)</h3>
+        <p id="c1Desc">Micro-flex 10° inward to feel a crisp CoreHaptics “tách” detent and frost-peek hints without spoiling the answer; flex to 20° to snap-flip the card in 3D.</p>
+      </article>
+
+      <article class="card">
+        <span class="card-badge vermilion" id="c2Badge">Apple Pencil &amp; Vision OCR</span>
+        <h3 id="c2Title">5 Kyoto Washi Pads &amp; Hanko Ink Verification</h3>
+        <p id="c2Desc">Switch between 1×/2× Genkō Yōshi quadrants, 5mm STEM Dot Grid, Clinical Ruled, and Sketch paper. On-device Apple Vision grades your handwriting and stamps a red Hanko seal.</p>
+      </article>
+
+      <article class="card">
+        <span class="card-badge" id="c3Badge">Offline Memory Science</span>
+        <h3 id="c3Title">FSRS v4.5 &amp; Classic SM-2 + Retention Forecast</h3>
+        <p id="c3Desc">Dial target memory retention from 80% to 95%, inspect 14-day review workload forecasts and 84-day activity heatmaps, and get one gentle daily local FSRS window reminder.</p>
+      </article>
+
+      <article class="card">
+        <span class="card-badge" id="c4Badge">Zero-Cloud Content Capture</span>
+        <h3 id="c4Title">Live Document Camera OCR, Smart Notes &amp; Occlusion</h3>
+        <p id="c4Desc">Photograph textbook pages with automatic perspective flattening, convert pasted lecture notes into Q&amp;A and {{c1::Cloze}} cards offline, or draw Apple Pencil masks over anatomy diagrams.</p>
+      </article>
+
+      <article class="card">
+        <span class="card-badge vermilion" id="c5Badge">Exam &amp; Social Modes</span>
+        <h3 id="c5Title">Timed Written Mock Exam (90点) &amp; Washi Certificates</h3>
+        <p id="c5Desc">Lock hints under an exam countdown clock, write every answer by hand, let Apple Vision batch-grade your paper with a Japanese score seal, and share 3× Retina Washi Hanko certificates.</p>
+      </article>
+
+      <article class="card">
+        <span class="card-badge" id="c6Badge">Universal Ecosystem</span>
+        <h3 id="c6Title">Curated Academic Packs, .apkg Import &amp; iCloud Merge</h3>
+        <p id="c6Desc">Install 6 in-house academic packs in one tap, import standard .apkg / .zip SQLite archives, CSV, or Markdown offline, and merge FSRS progress conflict-free across devices via iCloud.</p>
+      </article>
+    </section>
+
+    <!-- 5. Multi-Device Screenshot Showcase Gallery -->
+    <div id="screenshots" class="section-header">
+      <h2 class="section-title" id="galTitle">Inside the App</h2>
+      <p class="section-sub" id="galSub">Click any screen to inspect full Retina detail — crafted in Kyoto Washi Daylight, Warm Lamp, and Sumi Dark themes.</p>
+    </div>
+
+    <section class="shots">
+      <div class="shot-card">
+        <div class="shot-img-wrap">
+          <img src="./shot-01.png" class="zoomable" alt="Kyoto Washi Study Desk with 10-degree Hinge Peek Hint and Genko Pad" />
+        </div>
+        <div>
+          <strong id="s1Title">Tabletop Desk &amp; 10° Peek Hint</strong>
+          <span id="s1Sub">Upper Flashcard + Lower Apple Pencil Genkō Pad</span>
+        </div>
+      </div>
+
+      <div class="shot-card">
+        <div class="shot-img-wrap">
+          <img src="./shot-02.png" class="zoomable" alt="3D Flipped Answer Face with Ghost Calligraphy Trace and 4 FSRS Buttons" />
+        </div>
+        <div>
+          <strong id="s2Title">Ghost Calligraphy Trace &amp; FSRS 4.5</strong>
+          <span id="s2Sub">Instant Stroke Comparison &amp; Live Interval Preview</span>
+        </div>
+      </div>
+
+      <div class="shot-card">
+        <div class="shot-img-wrap">
+          <img src="./shot-03.png" class="zoomable" alt="Clinical Anatomy Image Occlusion with NIH and WHO Citations" />
+        </div>
+        <div>
+          <strong id="s3Title">Apple Pencil Image Occlusion</strong>
+          <span id="s3Sub">Frost-Peek Diagram Masks &amp; NIH / WHO Citations</span>
+        </div>
+      </div>
+
+      <div class="shot-card">
+        <div class="shot-img-wrap">
+          <img src="./shot-04.png" class="zoomable" alt="60-Second Cover Screen Commute Sprint Mode" />
+        </div>
+        <div>
+          <strong id="s4Title">60-Second Cover Screen Sprint</strong>
+          <span id="s4Sub">One-Thumb Swipe Recall &amp; Dynamic Island Timer</span>
+        </div>
+      </div>
+
+      <div class="shot-card">
+        <div class="shot-img-wrap">
+          <img src="./shot-05.png" class="zoomable" alt="Decks Atelier with Smart Notes, Camera OCR, Academic Packs and Mock Exam" />
+        </div>
+        <div>
+          <strong id="s5Title">Decks, Camera OCR &amp; Mock Exam</strong>
+          <span id="s5Sub">Smart Notes → Cloze, .apkg / CSV &amp; Academic Packs</span>
+        </div>
+      </div>
+
+      <div class="shot-card">
+        <div class="shot-img-wrap">
+          <img src="./shot-watch.png" class="zoomable watch-img" alt="HingeCards Apple Watch Companion Active Recall App" />
+        </div>
+        <div>
+          <strong id="s6Title">Apple Watch Wrist Recall</strong>
+          <span id="s6Sub">Quick Due-Card Flips &amp; Watch Complications</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Support & Purchase Restoration Banner -->
+    <section class="support-banner">
+      <div>
+        <h3 id="supBanTitle">Questions, Feedback, or Studio Pro Purchase Restoration?</h3>
+        <p id="supBanDesc">Read our step-by-step guide for Hinge Reflex calibration, Document Camera page scanning, .apkg/CSV imports, and conflict-free iCloud Vault syncing — or email Pokepix Studio directly.</p>
+      </div>
+      <div class="cta-row">
+        <a class="btn primary" href="./support.html" id="supBanBtn1">Open Support &amp; FAQ</a>
+        <a class="btn" href="mailto:phamngoch474@gmail.com" id="supBanBtn2">Email Support</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div id="footerCopy">&copy; 2026 Pokepix Studio &middot; HingeCards (<code>com.hingecards.app</code>). Tactile Flashcards, Apple Pencil Kyoto Washi Pad &amp; Offline FSRS v4.5.</div>
+      <div class="footer-links">
+        <a href="./support.html" id="fSupport">Support &amp; FAQ</a>
+        <a href="./privacy.html" id="fPrivacy">Privacy Policy</a>
+        <a href="./terms.html" id="fTerms">Terms of Use (EULA)</a>
+        <a href="../">Studio Hub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Res Screenshot Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+    <img id="lightboxImg" src="" alt="Screenshot preview" />
   </div>
+
+  <script>
+    // 1. Interactive Genkō Yōshi Canvas + Hinge Flex Playground
+    const canvas = document.getElementById("genkoCanvas");
+    const ctx = canvas.getContext("2d");
+    let drawing = false;
+    let hasUserStrokes = false;
+
+    function drawDemoSampleStroke() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.strokeStyle = "#1C2421";
+      ctx.lineWidth = 4.2;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      // Subtle sample radical stroke (言 top dot + horizontal bar) so visitors see live ink immediately
+      ctx.beginPath();
+      ctx.moveTo(56, 48); ctx.lineTo(72, 58);
+      ctx.moveTo(40, 74); ctx.lineTo(86, 70);
+      ctx.moveTo(46, 94); ctx.lineTo(80, 91);
+      ctx.moveTo(46, 112); ctx.lineTo(80, 109);
+      ctx.moveTo(48, 134); ctx.lineTo(48, 162); ctx.lineTo(78, 160); ctx.lineTo(76, 134); ctx.lineTo(48, 136);
+      ctx.moveTo(112, 56); ctx.lineTo(164, 53);
+      ctx.moveTo(136, 56); ctx.lineTo(128, 108);
+      ctx.moveTo(114, 82); ctx.lineTo(158, 80); ctx.lineTo(152, 108);
+      ctx.moveTo(104, 110); ctx.lineTo(172, 108);
+      ctx.moveTo(116, 132); ctx.lineTo(118, 164); ctx.lineTo(160, 162); ctx.lineTo(158, 132); ctx.lineTo(116, 134);
+      ctx.stroke();
+    }
+    drawDemoSampleStroke();
+
+    function getCanvasPoint(e) {
+      const rect = canvas.getBoundingClientRect();
+      const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+      const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+      return {
+        x: ((clientX - rect.left) / rect.width) * canvas.width,
+        y: ((clientY - rect.top) / rect.height) * canvas.height
+      };
+    }
+
+    function startStroke(e) {
+      e.preventDefault();
+      if (!hasUserStrokes) {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        hasUserStrokes = true;
+      }
+      drawing = true;
+      const pt = getCanvasPoint(e);
+      ctx.strokeStyle = "#18231F";
+      ctx.lineWidth = 4.4;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      ctx.beginPath();
+      ctx.moveTo(pt.x, pt.y);
+    }
+    function moveStroke(e) {
+      if (!drawing) return;
+      e.preventDefault();
+      const pt = getCanvasPoint(e);
+      ctx.lineTo(pt.x, pt.y);
+      ctx.stroke();
+    }
+    function endStroke() { drawing = false; }
+
+    canvas.addEventListener("mousedown", startStroke);
+    canvas.addEventListener("mousemove", moveStroke);
+    window.addEventListener("mouseup", endStroke);
+    canvas.addEventListener("touchstart", startStroke, { passive: false });
+    canvas.addEventListener("touchmove", moveStroke, { passive: false });
+    window.addEventListener("touchend", endStroke);
+
+    document.getElementById("clearCanvasBtn").addEventListener("click", () => {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      hasUserStrokes = true;
+    });
+
+    const slider = document.getElementById("hingeSlider");
+    const angleReadout = document.getElementById("angleReadout");
+    const stageBadge = document.getElementById("labStageBadge");
+    const upperCard = document.getElementById("demoUpperCard");
+    const hintBox = document.getElementById("demoHintBox");
+    const answerBlock = document.getElementById("demoAnswerBlock");
+    const ghostGlyph = document.getElementById("demoGhostGlyph");
+    const hankoStamp = document.getElementById("demoHankoStamp");
+    const fsrsStrip = document.getElementById("demoFsrsStrip");
+    const faceChip = document.getElementById("demoCardFaceChip");
+    const hapticChip = document.getElementById("demoHapticChip");
+
+    function updateHingeStage(deg) {
+      const angle = Number(deg);
+      slider.value = angle;
+      upperCard.style.transform = `rotateX(${-Math.min(angle * 0.45, 13)}deg)`;
+
+      const isVi = currentLang === "vi";
+      document.querySelectorAll("#hinge-lab .pose-btn").forEach(btn => {
+        const target = Number(btn.dataset.angle);
+        const match = (target === 0 && angle < 10) || (target === 12 && angle >= 10 && angle < 20) || (target === 24 && angle >= 20);
+        btn.classList.toggle("active", match);
+        btn.classList.toggle("vermilion-mode", match && target === 12);
+      });
+
+      if (angle < 10) {
+        angleReadout.textContent = isVi ? `${angle}° • NGHỈ` : `${angle}° • RESTING`;
+        stageBadge.textContent = isVi ? "0° Trạng thái nghỉ • Viết đáp án bên dưới" : "0° Resting • Write Answer Below";
+        faceChip.textContent = isVi ? "MẶT TRƯỚC • KANJI JŌYŌ" : "FRONT • JŌYŌ KANJI";
+        hapticChip.textContent = "UIHingeInteraction Ready";
+        hintBox.classList.remove("visible");
+        answerBlock.classList.remove("visible");
+        ghostGlyph.classList.remove("visible");
+        hankoStamp.classList.remove("visible");
+        fsrsStrip.classList.remove("ready");
+        upperCard.classList.remove("flipped");
+      } else if (angle < 20) {
+        angleReadout.textContent = isVi ? `${angle}° • HÉ GỢI Ý` : `${angle}° • PEEK HINT`;
+        stageBadge.textContent = isVi ? `${angle}° Khép nhẹ (“tách”) • Đang hé gợi ý chiết tự` : `${angle}° Micro-Flex (“tách” Haptic) • Peeking Radical Hint`;
+        faceChip.textContent = isVi ? "HÉ GỢI Ý 10°" : "10° PEEK ACTIVE";
+        hapticChip.textContent = "CoreHaptics: “tách”";
+        hintBox.classList.add("visible");
+        answerBlock.classList.remove("visible");
+        ghostGlyph.classList.remove("visible");
+        hankoStamp.classList.remove("visible");
+        fsrsStrip.classList.remove("ready");
+        upperCard.classList.remove("flipped");
+      } else {
+        angleReadout.textContent = isVi ? `${angle}° • ĐÃ LẬT ĐÁP ÁN` : `${angle}° • SNAP FLIPPED`;
+        stageBadge.textContent = isVi ? `${angle}° Lật đáp án • Hiện bóng mờ Ghost Trace & đóng dấu Hanko` : `${angle}° Snap Flip • Ghost Trace Overlay & Vision Hanko Seal`;
+        faceChip.textContent = isVi ? "MẶT SAU • ĐÁP ÁN" : "ANSWER • FSRS READY";
+        hapticChip.textContent = "Vision OCR: 合格";
+        hintBox.classList.remove("visible");
+        answerBlock.classList.add("visible");
+        ghostGlyph.classList.add("visible");
+        hankoStamp.classList.add("visible");
+        fsrsStrip.classList.add("ready");
+        upperCard.classList.add("flipped");
+      }
+    }
+
+    slider.addEventListener("input", (e) => updateHingeStage(e.target.value));
+    document.querySelectorAll("#hinge-lab .pose-btn").forEach(btn => {
+      btn.addEventListener("click", () => updateHingeStage(btn.dataset.angle));
+    });
+
+    // 2. Unfolded Duo Preview Switcher
+    const duoImg = document.getElementById("duoPreviewImg");
+    const duoBtnFront = document.getElementById("duoBtnFront");
+    const duoBtnBack = document.getElementById("duoBtnBack");
+    [duoBtnFront, duoBtnBack].forEach(btn => {
+      btn.addEventListener("click", () => {
+        duoImg.src = btn.dataset.src;
+        duoBtnFront.classList.toggle("active", btn === duoBtnFront);
+        duoBtnBack.classList.toggle("active", btn === duoBtnBack);
+      });
+    });
+
+    // 3. Click-to-Zoom Lightbox
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    document.querySelectorAll(".zoomable").forEach(img => {
+      img.addEventListener("click", () => {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightbox.classList.add("open");
+      });
+    });
+    document.getElementById("lightboxClose").addEventListener("click", () => lightbox.classList.remove("open"));
+    lightbox.addEventListener("click", (e) => { if (e.target === lightbox) lightbox.classList.remove("open"); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") lightbox.classList.remove("open"); });
+
+    // 4. Bilingual EN (default) / VI Switcher
+    const COPY = {
+      en: {
+        navBack: "\u2190 Studio",
+        navOverview: "Overview",
+        navSupport: "Support & FAQ",
+        navPrivacy: "Privacy Policy",
+        navTerms: "Terms (EULA)",
+        heroPill: "100% Offline FSRS v4.5 \u2022 iPhone Duo \u00b7 iPhone \u00b7 iPad \u00b7 Apple Watch",
+        heroTitle: "Write by Hand. Flex the Hinge. Remember Forever.",
+        heroLead: "Crafted as a tactile Kyoto Washi study desk for J\u014dy\u014d Kanji, Mandarin Hanzi, Calculus derivations, and Clinical Anatomy. Write answers with Apple Pencil on 5 stationery grids, flex the hinge 10\u00b0 for a crisp \u201ct\u00e1ch\u201d hint peek, snap 20\u00b0 to verify your handwriting with on-device Apple Vision, and schedule optimal reviews 100% offline.",
+        ctaDemo: "Try Interactive Hinge Lab",
+        ctaFeatures: "Studio Features",
+        ctaGallery: "Inside the App",
+        ctaSupport: "Support & FAQ",
+        stat1Val: "10\u00b0 / 20\u00b0 Reflex",
+        stat1Lbl: "UIHingeInteraction Peek & 3D Flip",
+        stat2Val: "5 Kyoto Washi Pads",
+        stat2Lbl: "Apple Pencil + Vision Hanko Check",
+        stat3Val: "10 Languages",
+        stat3Lbl: "EN \u00b7 JA \u00b7 KO \u00b7 ZH \u00b7 DE \u00b7 FR \u00b7 ES \u00b7 PT \u00b7 VI",
+        labTitle: "Interactive Hinge Reflex & Kyoto Washi Playground",
+        labSub: "Sketch strokes inside the Genk\u014d Y\u014dshi box below with your mouse, finger, or Apple Pencil \u2014 then slide the hinge angle from 0\u00b0 to 10\u00b0 and 22\u00b0 to experience two-stage tactile recall.",
+        btnPose0: "0\u00b0 Resting",
+        btnPose10: "10\u00b0 Peek Hint (\u201ct\u00e1ch\u201d)",
+        btnPose20: "20\u00b0 Snap Flip + Ghost Trace",
+        sliderLabel: "Hinge Flex Angle",
+        clearCanvasBtn: "Clear Ink",
+        padCaption: "Draw inside the quadrant box above, then slide Hinge Flex to 20\u00b0+ to compare with Ghost Trace.",
+        duoPill: "Built for Foldable & iPad Pro Hardware",
+        duoTitle: "Four Physical Postures Across iPhone Duo, iPad & Cover Screen",
+        duoDesc: "HingeCards adapts automatically to physical hinge geometry and Split View size classes \u2014 while remaining 100% tactile on flat iPhones with 3D Washi tap-to-flip and swipe card switching.",
+        p1Title: "Tabletop Pose (105\u00b0\u2013125\u00b0 Laptop Fold)",
+        p1Desc: "Upper display presents prompts, Cloze blanks, or occluded anatomy diagrams; lower flat display becomes your resting Apple Pencil scratchpad.",
+        p2Title: "Book 2-Pane Studio & 180\u00b0 Tabletop Tent Duel",
+        p2Desc: "Study side-by-side like an open Kyoto notebook, or lay the device flat between two classmates for a 180\u00b0-rotated face-to-face quiz duel.",
+        p3Title: "Closed 5.4\" Cover 60s Sprint & Apple Watch",
+        p3Desc: "One-hand thumb swipe active recall for trains and elevators with live Dynamic Island countdowns and wrist complications.",
+        duoBtnFront: "Book 2-Pane \u2022 Genk\u014d Pad",
+        duoBtnBack: "Flipped \u2022 Ghost Trace & FSRS",
+        featHeader: "Why Med Students, Polyglots & Engineers Study on HingeCards",
+        featSub: "100% on-device Apple frameworks (PencilKit, Vision, VisionKit, NaturalLanguage, CoreHaptics, StoreKit 2) \u2014 zero login, zero cloud AI data harvesting, zero ads.",
+        c1Badge: "Tactile Hinge Mechanics",
+        c1Title: "Two-Stage Hinge Reflex (10\u00b0 Peek & 20\u00b0 Flip)",
+        c1Desc: "Micro-flex 10\u00b0 inward to feel a crisp CoreHaptics \u201ct\u00e1ch\u201d detent and frost-peek hints without spoiling the answer; flex to 20\u00b0 to snap-flip the card in 3D.",
+        c2Badge: "Apple Pencil & Vision OCR",
+        c2Title: "5 Kyoto Washi Pads & Hanko Ink Verification",
+        c2Desc: "Switch between 1\u00d7/2\u00d7 Genk\u014d Y\u014dshi quadrants, 5mm STEM Dot Grid, Clinical Ruled, and Sketch paper. On-device Apple Vision grades your handwriting and stamps a red Hanko seal.",
+        c3Badge: "Offline Memory Science",
+        c3Title: "FSRS v4.5 & Classic SM-2 + Retention Forecast",
+        c3Desc: "Dial target memory retention from 80% to 95%, inspect 14-day review workload forecasts and 84-day activity heatmaps, and get one gentle daily local FSRS window reminder.",
+        c4Badge: "Zero-Cloud Content Capture",
+        c4Title: "Live Document Camera OCR, Smart Notes & Occlusion",
+        c4Desc: "Photograph textbook pages with automatic perspective flattening, convert pasted lecture notes into Q&A and {{c1::Cloze}} cards offline, or draw Apple Pencil masks over anatomy diagrams.",
+        c5Badge: "Exam & Social Modes",
+        c5Title: "Timed Written Mock Exam (90\u70b9) & Washi Certificates",
+        c5Desc: "Lock hints under an exam countdown clock, write every answer by hand, let Apple Vision batch-grade your paper with a Japanese score seal, and share 3\u00d7 Retina Washi Hanko certificates.",
+        c6Badge: "Universal Ecosystem",
+        c6Title: "Curated Academic Packs, .apkg Import & iCloud Merge",
+        c6Desc: "Install 6 in-house academic packs in one tap, import standard .apkg / .zip SQLite archives, CSV, or Markdown offline, and merge FSRS progress conflict-free across devices via iCloud.",
+        galTitle: "Inside the App",
+        galSub: "Click any screen to inspect full Retina detail \u2014 crafted in Kyoto Washi Daylight, Warm Lamp, and Sumi Dark themes.",
+        s1Title: "Tabletop Desk & 10\u00b0 Peek Hint",
+        s1Sub: "Upper Flashcard + Lower Apple Pencil Genk\u014d Pad",
+        s2Title: "Ghost Calligraphy Trace & FSRS 4.5",
+        s2Sub: "Instant Stroke Comparison & Live Interval Preview",
+        s3Title: "Apple Pencil Image Occlusion",
+        s3Sub: "Frost-Peek Diagram Masks & NIH / WHO Citations",
+        s4Title: "60-Second Cover Screen Sprint",
+        s4Sub: "One-Thumb Swipe Recall & Dynamic Island Timer",
+        s5Title: "Decks, Camera OCR & Mock Exam",
+        s5Sub: "Smart Notes \u2192 Cloze, .apkg / CSV & Academic Packs",
+        s6Title: "Apple Watch Wrist Recall",
+        s6Sub: "Quick Due-Card Flips & Watch Complications",
+        supBanTitle: "Questions, Feedback, or Studio Pro Purchase Restoration?",
+        supBanDesc: "Read our step-by-step guide for Hinge Reflex calibration, Document Camera page scanning, .apkg/CSV imports, and conflict-free iCloud Vault syncing \u2014 or email Pokepix Studio directly.",
+        supBanBtn1: "Open Support & FAQ",
+        supBanBtn2: "Email Support",
+        fSupport: "Support & FAQ",
+        fPrivacy: "Privacy Policy",
+        fTerms: "Terms of Use (EULA)"
+      },
+      vi: {
+        navBack: "\u2190 Studio",
+        navOverview: "T\u1ed5ng quan",
+        navSupport: "H\u1ed7 tr\u1ee3 & FAQ",
+        navPrivacy: "B\u1ea3o m\u1eadt",
+        navTerms: "\u0110i\u1ec1u kho\u1ea3n (EULA)",
+        heroPill: "100% FSRS v4.5 Ngo\u1ea1i Tuy\u1ebfn \u2022 iPhone Duo \u00b7 iPhone \u00b7 iPad \u00b7 Apple Watch",
+        heroTitle: "Vi\u1ebft Tay Tr\u00ean Gi\u1ea5y Washi. G\u1eadp Nh\u1eb9 B\u1ea3n L\u1ec1. Nh\u1edb S\u00e2u D\u00e0i H\u1ea1n.",
+        heroLead: "Bi\u1ebfn thao t\u00e1c g\u1eadp b\u1ea3n l\u1ec1 v\u00e0 luy\u1ec7n vi\u1ebft Apple Pencil tr\u00ean gi\u1ea5y Kyoto Washi th\u00e0nh ph\u1ea3n x\u1ea1 h\u1ecdc Kanji, H\u00e1n t\u1eeb, Gi\u1ea3i t\u00edch v\u00e0 Gi\u1ea3i ph\u1eabu Y khoa t\u1ef1 nhi\u00ean. Kh\u00e9p nh\u1eb9 10\u00b0 nghe \u201ct\u00e1ch\u201d \u0111\u1ec3 h\u00e9 g\u1ee3i \u00fd, g\u1eadp 20\u00b0 \u0111\u1ec3 l\u1eadt \u0111\u00e1p \u00e1n, ch\u1ea5m ch\u1eef vi\u1ebft tay b\u1eb1ng Apple Vision v\u00e0 l\u00ean l\u1ecbch FSRS 100% offline.",
+        ctaDemo: "Th\u1eed T\u01b0\u01a1ng T\u00e1c B\u1ea3n L\u1ec1",
+        ctaFeatures: "T\u00ednh n\u0103ng Studio",
+        ctaGallery: "Giao di\u1ec7n App",
+        ctaSupport: "H\u1ed7 tr\u1ee3 & FAQ",
+        stat1Val: "Ph\u1ea3n X\u1ea1 10\u00b0 / 20\u00b0",
+        stat1Lbl: "UIHingeInteraction H\u00e9 G\u1ee3i \u00dd & L\u1eadt 3D",
+        stat2Val: "5 M\u1eabu Gi\u1ea5y Kyoto Washi",
+        stat2Lbl: "Apple Pencil + Ch\u1ea5m Ch\u1eef Hanko Vision",
+        stat3Val: "10 Ng\u00f4n Ng\u1eef",
+        stat3Lbl: "EN \u00b7 JA \u00b7 KO \u00b7 ZH \u00b7 DE \u00b7 FR \u00b7 ES \u00b7 PT \u00b7 VI",
+        labTitle: "Ph\u00f2ng Th\u1eed T\u01b0\u01a1ng T\u00e1c B\u1ea3n L\u1ec1 & B\u1ea3ng Nh\u00e1p Kyoto Washi",
+        labSub: "Vi\u1ebft th\u1eed v\u00e0o \u00f4 l\u01b0\u1edbi Genk\u014d Y\u014dshi b\u00ean d\u01b0\u1edbi b\u1eb1ng chu\u1ed9t, ng\u00f3n tay ho\u1eb7c Apple Pencil \u2014 sau \u0111\u00f3 k\u00e9o thanh g\u00f3c b\u1ea3n l\u1ec1 t\u1eeb 0\u00b0 l\u00ean 10\u00b0 v\u00e0 22\u00b0 \u0111\u1ec3 tr\u1ea3i nghi\u1ec7m.",
+        btnPose0: "0\u00b0 Ngh\u1ec9",
+        btnPose10: "10\u00b0 H\u00e9 G\u1ee3i \u00dd (\u201ct\u00e1ch\u201d)",
+        btnPose20: "20\u00b0 L\u1eadt \u0110\u00e1p \u00c1n + Ghost Trace",
+        sliderLabel: "G\u00f3c G\u1eadp B\u1ea3n L\u1ec1",
+        clearCanvasBtn: "X\u00f3a M\u1ef1c",
+        padCaption: "Vi\u1ebft v\u00e0o \u00f4 ch\u1eef ph\u00eda tr\u00ean, sau \u0111\u00f3 k\u00e9o G\u00f3c B\u1ea3n L\u1ec1 l\u00ean 20\u00b0+ \u0111\u1ec3 \u0111\u1ed1i chi\u1ebfu b\u00f3ng m\u1edd Ghost Trace.",
+        duoPill: "T\u1ed1i \u01afu Cho M\u00e0n H\u00ecnh G\u1eadp & iPad Pro",
+        duoTitle: "4 T\u01b0 Th\u1ebf H\u1ecdc V\u1eadt L\u00fd Tr\u00ean iPhone Duo, iPad & M\u00e0n Ngo\u00e0i",
+        duoDesc: "T\u1ef1 \u0111\u1ed9ng nh\u1eadn di\u1ec7n n\u1ebfp g\u1eadp b\u1ea3n l\u1ec1 v\u00e0 Split View \u2014 \u0111\u1ed3ng th\u1eddi m\u01b0\u1ee3t m\u00e0 100% tr\u00ean iPhone ph\u1eb3ng nh\u1edd ch\u1ea1m l\u1eadt th\u1ebb 3D v\u00e0 vu\u1ed1t ngang \u0111\u1ed5i th\u1ebb.",
+        p1Title: "Tabletop Pose (G\u1eadp B\u00e0n H\u1ecdc 105\u00b0\u2013125\u00b0)",
+        p1Desc: "N\u1eeda m\u00e0n tr\u00ean hi\u1ec7n c\u00e2u h\u1ecfi, Cloze ho\u1eb7c s\u01a1 \u0111\u1ed3 che nh\u00e3n; n\u1eeda m\u00e0n d\u01b0\u1edbi n\u1eb1m ph\u1eb3ng l\u00e0m b\u1ea3ng nh\u00e1p Apple Pencil.",
+        p2Title: "Book 2-Pane & Thi \u0110\u1ea5u \u0110\u1ed1i Kh\u00e1ng 180\u00b0 Qua B\u00e0n",
+        p2Desc: "M\u1edf ngang 2 trang nh\u01b0 s\u1ed5 tay Kyoto, ho\u1eb7c \u0111\u1eb7t m\u00e1y ph\u1eb3ng gi\u1eefa 2 ng\u01b0\u1eddi ng\u1ed3i \u0111\u1ed1i di\u1ec7n \u0111\u1ec3 \u0111\u1ed1 th\u1ebb xoay ng\u01b0\u1ee3c 180\u00b0.",
+        p3Title: "\u00d4n Nhanh 60 Gi\u00e2y M\u00e0n Ngo\u00e0i 5.4\" & Apple Watch",
+        p3Desc: "Ch\u1ebf \u0111\u1ed9 vu\u1ed1t 1 ng\u00f3n khi \u0111i t\u00e0u/ch\u1edd thang m\u00e1y k\u00e8m \u0111\u1ed3ng h\u1ed3 Dynamic Island v\u00e0 Apple Watch tr\u00ean c\u1ed5 tay.",
+        duoBtnFront: "M\u1edf S\u00e1ch 2 Trang \u2022 B\u1ea3ng Genk\u014d",
+        duoBtnBack: "\u0110\u00e3 L\u1eadt \u2022 Ghost Trace & FSRS",
+        featHeader: "V\u00ec Sao Sinh Vi\u00ean Y Khoa, Ng\u01b0\u1eddi H\u1ecdc Ngo\u1ea1i Ng\u1eef & K\u1ef9 S\u01b0 Ch\u1ecdn HingeCards",
+        featSub: "100% c\u00f4ng ngh\u1ec7 Apple x\u1eed l\u00fd tr\u00ean thi\u1ebft b\u1ecb (PencilKit, Vision, VisionKit, NaturalLanguage, CoreHaptics) \u2014 kh\u00f4ng t\u00e0i kho\u1ea3n, kh\u00f4ng thu th\u1eadp d\u1eef li\u1ec7u, kh\u00f4ng qu\u1ea3ng c\u00e1o.",
+        c1Badge: "C\u01a1 H\u1ecdc B\u1ea3n L\u1ec1 X\u00fac Gi\u00e1c",
+        c1Title: "Ph\u1ea3n X\u1ea1 B\u1ea3n L\u1ec1 2 N\u1ea5c (10\u00b0 H\u00e9 & 20\u00b0 L\u1eadt)",
+        c1Desc: "Kh\u00e9p nh\u1eb9 10\u00b0 \u0111\u1ec3 c\u1ea3m nh\u1eadn kh\u1ea5c rung CoreHaptics \u201ct\u00e1ch\u201d v\u00e0 h\u00e9 xem g\u1ee3i \u00fd m\u00e0 kh\u00f4ng l\u1ed9 \u0111\u00e1p \u00e1n; kh\u00e9p t\u1edbi 20\u00b0 \u0111\u1ec3 l\u1eadt th\u1ebb 3D.",
+        c2Badge: "Apple Pencil & Vision OCR",
+        c2Title: "5 B\u1ea3ng Nh\u00e1p Kyoto Washi & D\u1ea5u Hanko Ch\u1ea5m Ch\u1eef",
+        c2Desc: "Chuy\u1ec3n \u0111\u1ed5i \u00f4 l\u01b0\u1edbi Genk\u014d 1\u00d7/2\u00d7, l\u01b0\u1edbi ch\u1ea5m to\u00e1n 5mm, d\u00f2ng k\u1ebb y khoa v\u00e0 gi\u1ea5y tr\u01a1n. Apple Vision t\u1ef1 nh\u1eadn di\u1ec7n ch\u1eef vi\u1ebft tay v\u00e0 \u0111\u00f3ng d\u1ea5u \u0111\u1ecf Hanko.",
+        c3Badge: "Khoa H\u1ecdc Tr\u00ed Nh\u1edb Offline",
+        c3Title: "FSRS v4.5 & SM-2 C\u1ed5 \u0110i\u1ec3n + D\u1ef1 B\u00e1o Ghi Nh\u1edb",
+        c3Desc: "T\u00f9y ch\u1ec9nh m\u1ee5c ti\u00eau ghi nh\u1edb 80%\u201395%, xem d\u1ef1 b\u00e1o l\u1ecbch \u00f4n 14 ng\u00e0y, b\u1ea3n \u0111\u1ed3 nhi\u1ec7t 84 ng\u00e0y v\u00e0 nh\u1eafc h\u1ecdc \u0111\u00fang khung gi\u1edd v\u00e0ng FSRS.",
+        c4Badge: "Qu\u00e9t T\u00e0i Li\u1ec7u Kh\u00f4ng L\u00ean M\u00e2y",
+        c4Title: "Camera Qu\u00e9t Trang S\u00e1ch, Ghi Ch\u00fa \u2192 Cloze & Che Nh\u00e3n",
+        c4Desc: "Ch\u1ee5p tr\u1ef1c ti\u1ebfp trang s\u00e1ch t\u1ef1 c\u0103n ph\u1eb3ng m\u00e9p gi\u1ea5y, t\u00e1ch b\u00e0i gi\u1ea3ng th\u00e0nh th\u1ebb Q&A / {{c1::Cloze}} offline, ho\u1eb7c v\u1ebd khung che nh\u00e3n s\u01a1 \u0111\u1ed3 gi\u1ea3i ph\u1eabu.",
+        c5Badge: "Ph\u00f2ng Thi & Ch\u1ee9ng Nh\u1eadn",
+        c5Title: "Thi Vi\u1ebft Th\u1eed T\u00ednh Gi\u1edd (90\u70b9) & Th\u1ebb Washi Hanko",
+        c5Desc: "Kh\u00f3a g\u1ee3i \u00fd d\u01b0\u1edbi \u0111\u1ed3ng h\u1ed3 \u0111\u1ebfm ng\u01b0\u1ee3c, ch\u1ea5m h\u00e0ng lo\u1ea1t b\u00e0i vi\u1ebft tay b\u1eb1ng Apple Vision v\u00e0 xu\u1ea5t ch\u1ee9ng nh\u1eadn Washi Hanko \u0111\u1ed9 ph\u00e2n gi\u1ea3i 3\u00d7.",
+        c6Badge: "H\u1ec7 Sinh Th\u00e1i \u0110\u1ed3ng B\u1ed9",
+        c6Title: "Kho B\u1ed9 \u0110\u1ec1 Tuy\u1ec3n Ch\u1ecdn, Nh\u1eadp .apkg & G\u1ed9p iCloud",
+        c6Desc: "T\u1ea3i 1 ch\u1ea1m 6 b\u1ed9 \u0111\u1ec1 h\u1ecdc thu\u1eadt bi\u00ean so\u1ea1n ri\u00eang, nh\u1eadp g\u00f3i .apkg / .zip SQLite, CSV, Markdown v\u00e0 t\u1ef1 \u0111\u1ed9ng g\u1ed9p FSRS kh\u00f4ng xung \u0111\u1ed9t qua iCloud.",
+        galTitle: "Tr\u1ea3i Nghi\u1ec7m B\u00ean Trong \u1ee8ng D\u1ee5ng",
+        galSub: "Ch\u1ea1m v\u00e0o b\u1ea5t k\u1ef3 m\u00e0n h\u00ecnh n\u00e0o \u0111\u1ec3 ph\u00f3ng to chi ti\u1ebft Retina \u2014 3 giao di\u1ec7n Gi\u1ea5y Washi S\u00e1ng, \u0110\u00e8n V\u00e0ng v\u00e0 M\u1ef1c Sumi T\u1ed1i.",
+        s1Title: "B\u00e0n H\u1ecdc & H\u00e9 G\u1ee3i \u00dd 10\u00b0",
+        s1Sub: "Th\u1ebb C\u00e2u H\u1ecfi + B\u1ea3ng Nh\u00e1p Genk\u014d Apple Pencil",
+        s2Title: "B\u00f3ng M\u1edd Ghost Trace & FSRS 4.5",
+        s2Sub: "\u0110\u1ed1i Chi\u1ebfu N\u00e9t B\u00fat & L\u1ecbch \u00d4n 4 M\u1ee9c",
+        s3Title: "Che Nh\u00e3n S\u01a1 \u0110\u1ed3 Gi\u1ea3i Ph\u1eabu",
+        s3Sub: "H\u00e9 M\u1edd Nh\u00e3n Che & Ngu\u1ed3n Tr\u00edch D\u1eabn NIH / WHO",
+        s4Title: "\u00d4n Nhanh 60 Gi\u00e2y M\u00e0n Ngo\u00e0i",
+        s4Sub: "Vu\u1ed1t Nhanh 1 Tay & Dynamic Island",
+        s5Title: "Kho Th\u1ebb, Qu\u00e9t S\u00e1ch & Thi Vi\u1ebft Th\u1eed",
+        s5Sub: "Ghi Ch\u00fa \u2192 Cloze, .apkg / CSV & B\u1ed9 H\u1ecdc Thu\u1eadt",
+        s6Title: "\u1ee8ng D\u1ee5ng Apple Watch",
+        s6Sub: "\u00d4n Th\u1ebb T\u1edbi H\u1ea1n Ngay Tr\u00ean C\u1ed5 Tay",
+        supBanTitle: "C\u1ea7n H\u1ed7 Tr\u1ee3, G\u00f3p \u00dd Ho\u1eb7c Kh\u00f4i Ph\u1ee5c G\u00f3i Studio Pro?",
+        supBanDesc: "Xem h\u01b0\u1edbng d\u1eabn chi ti\u1ebft c\u00e1ch hi\u1ec7u ch\u1ec9nh g\u00f3c b\u1ea3n l\u1ec1, ch\u1ee5p qu\u00e9t trang s\u00e1ch, nh\u1eadp .apkg / CSV v\u00e0 \u0111\u1ed3ng b\u1ed9 g\u1ed9p iCloud \u2014 ho\u1eb7c li\u00ean h\u1ec7 tr\u1ef1c ti\u1ebfp Pokepix Studio.",
+        supBanBtn1: "M\u1edf H\u1ed7 tr\u1ee3 & FAQ",
+        supBanBtn2: "G\u1eedi Email H\u1ed7 tr\u1ee3",
+        fSupport: "H\u1ed7 tr\u1ee3 & FAQ",
+        fPrivacy: "Ch\u00ednh s\u00e1ch B\u1ea3o m\u1eadt",
+        fTerms: "\u0110i\u1ec1u kho\u1ea3n S\u1eed d\u1ee5ng (EULA)"
+      }
+    };
+
+    const urlLang = new URLSearchParams(window.location.search).get("lang");
+    let currentLang = urlLang === "vi" ? "vi" : "en";
+
+    function applyLang(lang) {
+      currentLang = lang === "vi" ? "vi" : "en";
+      document.documentElement.lang = currentLang;
+      const dict = COPY[currentLang];
+      Object.keys(dict).forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = dict[id];
+      });
+      document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === currentLang));
+      updateHingeStage(slider.value);
+    }
+
+    document.getElementById("langSwitch").addEventListener("click", (e) => {
+      const btn = e.target.closest(".lang-btn");
+      if (btn) applyLang(btn.dataset.lang);
+    });
+
+    applyLang(currentLang);
+  </script>
 </body>
 </html>

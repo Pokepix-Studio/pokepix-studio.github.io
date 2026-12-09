@@ -1,33 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HingeCards — Privacy Policy</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #F4F6F1; color: #1C2421; max-width: 740px; margin: 0 auto; padding: 36px 20px; line-height: 1.65; }
-    h1, h2 { color: #1F6E58; }
-    .card { background: #FDFCF8; border: 1px solid #DCE3DC; border-radius: 14px; padding: 24px; margin-bottom: 18px; }
-    a { color: #1F6E58; font-weight: 600; }
-    nav { margin-bottom: 24px; font-size: 0.95rem; }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — HingeCards</title>
+  <meta name="description" content="Official Privacy Policy for HingeCards. 100% on-device FSRS v4.5, Apple Pencil Vision OCR, zero user accounts, zero third-party analytics, and zero advertising SDKs." />
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <nav><a href="index.html">HingeCards</a> • <a href="privacy.html">Privacy Policy</a> • <a href="terms.html">Terms of Use</a> • <a href="support.html">Support</a></nav>
-  <div class="card">
-    <h1>Privacy Policy</h1>
-    <p><strong>Effective Date:</strong> December 2026</p>
-    <p>HingeCards is built on a <strong>100% offline-first, zero-account, zero-tracking</strong> architecture.</p>
-    <h2>1. Zero Personal Data Collection</h2>
-    <p>We do not require user registration, and we do not collect, transmit, rent, or sell any personal data, flashcard decks, handwritten Apple Pencil strokes, photos, or voice recordings. Zero third-party analytics or advertising SDKs are embedded in HingeCards.</p>
-    <h2>2. On-Device Apple Vision, Speech &amp; NaturalLanguage Processing</h2>
-    <p>Handwriting checks, textbook worksheet OCR, lecture note card extraction, and voice recall run locally on your device using Apple frameworks (<code>Vision</code>, <code>Speech</code>, and <code>NaturalLanguage</code>). Audio and images never leave your device to any developer server.</p>
-    <h2>3. Optional Private iCloud Sync</h2>
-    <p>If you enable iCloud Vault Sync, your study progress and flashcards are stored privately in your own personal Apple iCloud account. The developer has zero access to your iCloud files.</p>
-    <h2>4. In-App Purchases</h2>
-    <p>HingeCards Studio memberships and Lifetime unlocks are processed securely by Apple via StoreKit 2. We never receive your payment card details.</p>
-    <h2>5. Contact</h2>
-    <p>Questions about privacy? Contact us at <a href="mailto:huypham8899@icloud.com">huypham8899@icloud.com</a>.</p>
-  </div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <a class="studio-back" href="../">&larr; Studio</a>
+        <a class="brand" href="./index.html">
+          <img src="./icon.png" alt="HingeCards App Icon" />
+          <span>HingeCards</span>
+        </a>
+      </div>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="./index.html">Overview</a>
+          <a href="./support.html">Support &amp; FAQ</a>
+          <a class="active" href="./privacy.html">Privacy Policy</a>
+          <a href="./terms.html">Terms (EULA)</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-shell">
+      <span class="pill">100% On-Device Study Architecture • Zero Tracking</span>
+      <h1>Privacy Policy</h1>
+      <p><strong>Effective Date:</strong> December 9, 2026 &nbsp;&bull;&nbsp; <strong>Publisher:</strong> Pokepix Studio &nbsp;&bull;&nbsp; <strong>Bundle ID:</strong> <code>com.hingecards.app</code></p>
+
+      <div class="callout">
+        <strong>Privacy Summary in Plain English:</strong> HingeCards requires <strong>zero user accounts, links zero advertising or analytics SDKs, and operates zero developer servers</strong>. All flashcards, FSRS v4.5 memory schedules, Apple Pencil scratchpad strokes, camera page scans, and spoken pronunciation checks run <strong>100% locally on your Apple device</strong>.
+      </div>
+
+      <h2>1. Zero Data Collection &amp; No User Accounts</h2>
+      <ul>
+        <li><strong>No Registration Required:</strong> You never provide your name, email address, phone number, or password to access any feature of HingeCards.</li>
+        <li><strong>Zero Third-Party SDKs or Cloud AI:</strong> HingeCards contains zero third-party analytics, zero crash-harvesting trackers, zero advertising identifiers (IDFA), and never transmits your notes, photos, voice, or handwriting to external AI servers.</li>
+      </ul>
+
+      <h2>2. On-Device Processing &amp; Optional Permissions</h2>
+      <ul>
+        <li><strong>Apple Pencil &amp; Handwriting Verification:</strong> Strokes drawn on Kyoto Washi scratchpads (<code>PencilKit</code>) are evaluated locally on your device via Apple's built-in <code>Vision</code> framework (<code>VNRecognizeTextRequest</code>).</li>
+        <li><strong>Camera &amp; Photo Scanning (Optional):</strong> When you choose <em>Scan with Camera</em> (<code>VNDocumentCameraViewController</code>) or select an image via Apple's system <code>PhotosPicker</code> for Worksheet OCR or Image Occlusion, images are processed strictly on-device and saved only inside your local app sandbox.</li>
+        <li><strong>Microphone &amp; Speech Recognition (Optional):</strong> When you explicitly activate hands-free <em>Voice Recall</em>, spoken audio is transcribed on-device using Apple's <code>Speech</code> framework solely to compare your spoken answer against the active flashcard. Audio is never recorded to disk or uploaded.</li>
+        <li><strong>Smart Notes Extraction &amp; Local Notifications (Optional):</strong> Lecture notes pasted into <em>Smart Notes &rarr; Cards</em> are parsed locally via Apple's <code>NaturalLanguage</code> framework. Optional daily FSRS memory window reminders are scheduled locally via <code>UNUserNotificationCenter</code> without external push servers.</li>
+      </ul>
+
+      <h2>3. Private Personal iCloud Sync</h2>
+      <p>If you enable <strong>iCloud Sync</strong> or create/link a vault file inside your personal <strong>Apple iCloud Drive</strong>, your encrypted flashcard snapshot syncs directly between your own Apple devices (iPhone Duo, iPhone, iPad, and Apple Watch via <code>WatchConnectivity</code>) through Apple's iCloud infrastructure. Pokepix Studio cannot view, access, or decrypt your iCloud data.</p>
+
+      <h2>4. In-App Purchases &amp; Data Deletion</h2>
+      <ul>
+        <li><strong>Apple StoreKit 2 Billing:</strong> Optional <strong>HingeCards Studio</strong> Monthly, Annual, and Lifetime purchases are processed exclusively by <strong>Apple Inc.</strong> Pokepix Studio never receives your credit card or billing details.</li>
+        <li><strong>Complete Local Control:</strong> Because no developer server stores your data, deleting decks inside the app or uninstalling HingeCards permanently removes all local data from your device (and you may delete any linked <code>.json</code> vault file from your iCloud Drive at any time).</li>
+      </ul>
+
+      <h2>5. Contact Us</h2>
+      <p>If you have any questions regarding privacy or data handling, visit our <a href="./support.html">Support &amp; FAQ Page</a> or email Pokepix Studio at <strong><a href="mailto:phamngoch474@gmail.com">phamngoch474@gmail.com</a></strong>.</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Pokepix Studio &middot; HingeCards (<code>com.hingecards.app</code>). Tactile Flashcards, Apple Pencil Kyoto Washi Pad &amp; Offline FSRS v4.5.</div>
+      <div class="footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="./support.html">Support &amp; FAQ</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use (EULA)</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

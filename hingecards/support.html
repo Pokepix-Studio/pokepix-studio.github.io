@@ -1,29 +1,167 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HingeCards — Support &amp; Terms</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #F4F6F1; color: #1C2421; max-width: 740px; margin: 0 auto; padding: 36px 20px; line-height: 1.65; }
-    h1, h2 { color: #1F6E58; }
-    .card { background: #FDFCF8; border: 1px solid #DCE3DC; border-radius: 14px; padding: 24px; margin-bottom: 18px; }
-    a { color: #1F6E58; font-weight: 600; }
-    nav { margin-bottom: 24px; font-size: 0.95rem; }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support &amp; FAQ — HingeCards</title>
+  <meta name="description" content="Official customer support, Hinge Reflex calibration guide, Document Camera OCR tips, .apkg & CSV import instructions, iCloud Vault Sync, and Studio Pro purchase restoration for HingeCards." />
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <nav><a href="index.html">HingeCards</a> • <a href="privacy.html">Privacy Policy</a> • <a href="terms.html">Terms of Use</a> • <a href="support.html">Support</a></nav>
-  <div class="card">
-    <h1>HingeCards Support</h1>
-    <p>Need help with flashcards, Apple Pencil scratchpads, FSRS scheduling, <code>.apkg</code> / CSV / Markdown imports, or HingeCards Studio purchases?</p>
-    <ul>
-      <li><strong>Email Support:</strong> <a href="mailto:huypham8899@icloud.com">huypham8899@icloud.com</a> (response within 24–48 hours)</li>
-      <li><strong>Restore Purchases:</strong> Open <em>HingeCards → Settings → Restore Purchases</em> using the same Apple Account.</li>
-      <li><strong>Manage or Cancel Subscriptions:</strong> Open iOS <em>Settings → Apple Account → Subscriptions</em>.</li>
-    </ul>
-    <h2>Educational Non-Medical Notice</h2>
-    <p>Anatomy and physiology decks in HingeCards are provided strictly for academic classroom study with citations to <a href="https://www.ncbi.nlm.nih.gov/books/">NIH / NCBI Bookshelf</a> and <a href="https://www.who.int/publications">WHO</a>, and do not constitute clinical diagnosis or medical advice.</p>
-  </div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <a class="studio-back" href="../" id="navBack">&larr; Studio</a>
+        <a class="brand" href="./index.html">
+          <img src="./icon.png" alt="HingeCards App Icon" />
+          <span>HingeCards</span>
+        </a>
+      </div>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="./index.html" id="navOverview">Overview</a>
+          <a class="active" href="./support.html" id="navSupport">Support &amp; FAQ</a>
+          <a href="./privacy.html" id="navPrivacy">Privacy Policy</a>
+          <a href="./terms.html" id="navTerms">Terms (EULA)</a>
+        </nav>
+        <div class="lang-switch" id="langSwitch" aria-label="Language switch">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="vi">VI</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-shell">
+      <span class="pill" id="docPill">Support &amp; Documentation</span>
+      <h1 id="docTitle">Customer Support &amp; Frequently Asked Questions</h1>
+      <p id="docIntro">Need assistance with Hinge Reflex angles, Apple Pencil Washi scratchpads, Document Camera page scanning, <code>.apkg</code> / CSV / Markdown deck imports, iCloud Vault merging, or HingeCards Studio purchase restoration? Contact Pokepix Studio directly — we reply personally to every inquiry.</p>
+
+      <div class="support-grid">
+        <div class="support-box">
+          <span id="box1Lbl">Direct Support Email</span>
+          <strong><a href="mailto:phamngoch474@gmail.com">phamngoch474@gmail.com</a></strong>
+        </div>
+        <div class="support-box">
+          <span id="box2Lbl">Response Time</span>
+          <strong id="box2Val">Within 24 Hours (Mon–Sun)</strong>
+        </div>
+        <div class="support-box">
+          <span id="box3Lbl">Supported Platforms</span>
+          <strong>iPhone Duo · iPhone · iPad · Apple Watch</strong>
+        </div>
+        <div class="support-box">
+          <span id="box4Lbl">Current Release</span>
+          <strong>Version 1.0.0 (<code>com.hingecards.app</code>)</strong>
+        </div>
+      </div>
+
+      <div class="callout" id="tipCallout">
+        <strong>Quick Tip for Faster Assistance:</strong> When emailing about a subscription, Lifetime purchase, or deck import question, please include your device model (e.g., iPhone Duo, iPad Pro, iPhone) and iOS/iPadOS version so we can assist immediately.
+      </div>
+
+      <div class="faq-item">
+        <h2 id="q1">1. How do I restore my HingeCards Studio subscription or Lifetime unlock on a new device?</h2>
+        <p id="a1">Open HingeCards, go to the <strong>Settings</strong> tab (or open the <strong>HingeCards Studio</strong> sheet), and tap <strong>Restore Purchases</strong>. Make sure your device is signed into the same Apple ID used for the original App Store purchase.</p>
+      </div>
+
+      <div class="faq-item">
+        <h2 id="q2">2. How do I flip cards and switch cards on a flat iPhone or iPad without a physical hinge?</h2>
+        <p id="a2">On any flat iPhone or iPad, tap directly on the flashcard face (or slide the tactile <strong>Hinge Spine Gauge</strong> bar) to trigger the 3D Washi flip and reveal the Ghost Calligraphy Trace. Swipe horizontally left/right across the card or tap the <code>&lt; 1/N &gt;</code> stepper pill to browse between cards freely without grading.</p>
+      </div>
+
+      <div class="faq-item">
+        <h2 id="q3">3. How does the Document Camera Page Scanner &amp; Smart Notes Extractor work?</h2>
+        <p id="a3">Open the <strong>Decks</strong> tab and tap <strong>Scan Worksheet</strong> &rarr; <strong>Scan with Camera</strong> to photograph one or multiple textbook pages with automatic perspective flattening, or choose a photo from your library. To convert typed lecture notes into Q&amp;A and <code>{{c1::Cloze}}</code> blanks, tap <strong>Smart Notes &rarr; Cards</strong> and paste any bulleted definitions, Kanji readings, or lecture paragraphs — 100% offline.</p>
+      </div>
+
+      <div class="faq-item">
+        <h2 id="q4">4. Which flashcard file formats can I import and export offline?</h2>
+        <p id="a4">HingeCards natively imports standard SQLite flashcard archives (<code>.apkg</code>, <code>.colpkg</code>, <code>.zip</code>), comma/tab-separated tables (<code>.csv</code>, <code>.tsv</code>), and Markdown notes (<code>.md</code> with <code>## Heading</code> / <code>Hint:</code> / <code>Answer:</code> blocks or <code>{{c1::answer::hint}}</code> Cloze syntax). Long-press any deck in the <strong>Decks</strong> tab to export offline CSV or Markdown backups, or print a high-resolution Genkō Study Worksheet PDF.</p>
+      </div>
+
+      <div class="faq-item">
+        <h2 id="q5">5. How does conflict-free iCloud Sync merge FSRS progress across iPhone Duo and iPad?</h2>
+        <p id="a5">Go to <strong>Settings &rarr; iCloud Sync</strong> and tap <strong>Create Sync File in iCloud Drive</strong> on your first device, then select that file via <strong>Link iCloud Drive Vault File</strong> on your second device. HingeCards automatically pushes changes in the background and merges decks, newest FSRS v4.5 intervals, review streak logs, and Apple Pencil scratchpad drawings by UUID without overwriting either device.</p>
+      </div>
+
+      <div class="faq-item">
+        <h2 id="q6">6. Can I customize the 10° Peek Hint and 20° Snap Flip hinge thresholds?</h2>
+        <p id="a6">Yes! Open <strong>Settings &rarr; iPhone Duo Hinge Reflex</strong> (or tap the <code>•••</code> Studio menu on the Desk tab &rarr; <strong>Hinge Reflex &amp; FSRS Calibration</strong>) to fine-tune the Peek angle (<code>6°–18°</code>), Snap Flip angle (<code>14°–35°</code>), and your target FSRS retention rate (<code>80%–95%</code>).</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Pokepix Studio &middot; HingeCards (<code>com.hingecards.app</code>). Tactile Flashcards, Apple Pencil Kyoto Washi Pad &amp; Offline FSRS v4.5.</div>
+      <div class="footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="./support.html">Support &amp; FAQ</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use (EULA)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const COPY = {
+      en: {
+        navBack: "\u2190 Studio", navOverview: "Overview", navSupport: "Support & FAQ", navPrivacy: "Privacy Policy", navTerms: "Terms (EULA)",
+        docPill: "Support & Documentation",
+        docTitle: "Customer Support & Frequently Asked Questions",
+        box1Lbl: "Direct Support Email", box2Lbl: "Response Time", box2Val: "Within 24 Hours (Mon\u2013Sun)", box3Lbl: "Supported Platforms", box4Lbl: "Current Release",
+        q1: "1. How do I restore my HingeCards Studio subscription or Lifetime unlock on a new device?",
+        a1: "Open HingeCards, go to the Settings tab (or open the HingeCards Studio sheet), and tap Restore Purchases. Make sure your device is signed into the same Apple ID used for the original App Store purchase.",
+        q2: "2. How do I flip cards and switch cards on a flat iPhone or iPad without a physical hinge?",
+        a2: "On any flat iPhone or iPad, tap directly on the flashcard face (or slide the tactile Hinge Spine Gauge bar) to trigger the 3D Washi flip and reveal the Ghost Calligraphy Trace. Swipe horizontally left/right across the card or tap the < 1/N > stepper pill to browse between cards freely without grading.",
+        q3: "3. How does the Document Camera Page Scanner & Smart Notes Extractor work?",
+        a3: "Open the Decks tab and tap Scan Worksheet \u2192 Scan with Camera to photograph one or multiple textbook pages with automatic perspective flattening, or choose a photo from your library. To convert typed lecture notes into Q&A and {{c1::Cloze}} blanks, tap Smart Notes \u2192 Cards and paste any bulleted definitions, Kanji readings, or lecture paragraphs \u2014 100% offline.",
+        q4: "4. Which flashcard file formats can I import and export offline?",
+        a4: "HingeCards natively imports standard SQLite flashcard archives (.apkg, .colpkg, .zip), comma/tab-separated tables (.csv, .tsv), and Markdown notes (.md). Long-press any deck in the Decks tab to export offline CSV or Markdown backups, or print a Genk\u014d Study Worksheet PDF.",
+        q5: "5. How does conflict-free iCloud Sync merge FSRS progress across iPhone Duo and iPad?",
+        a5: "Go to Settings \u2192 iCloud Sync and tap Create Sync File in iCloud Drive on your first device, then select that file via Link iCloud Drive Vault File on your second device. HingeCards automatically pushes changes in the background and merges decks, newest FSRS v4.5 intervals, review streak logs, and Apple Pencil drawings by UUID without overwriting either device.",
+        q6: "6. Can I customize the 10\u00b0 Peek Hint and 20\u00b0 Snap Flip hinge thresholds?",
+        a6: "Yes! Open Settings \u2192 iPhone Duo Hinge Reflex (or tap the \u2022\u2022\u2022 menu on the Desk tab) to fine-tune the Peek angle (6\u00b0\u201318\u00b0), Snap Flip angle (14\u00b0\u201335\u00b0), and your target FSRS retention rate (80%\u201395%)."
+      },
+      vi: {
+        navBack: "\u2190 Studio", navOverview: "T\u1ed5ng quan", navSupport: "H\u1ed7 tr\u1ee3 & FAQ", navPrivacy: "B\u1ea3o m\u1eadt", navTerms: "\u0110i\u1ec1u kho\u1ea3n (EULA)",
+        docPill: "H\u1ed7 Tr\u1ee3 & H\u01b0\u1edbng D\u1eabn",
+        docTitle: "H\u1ed7 Tr\u1ee3 Kh\u00e1ch H\u00e0ng & C\u00e2u H\u1ecfi Th\u01b0\u1eddng G\u1eb7p (FAQ)",
+        box1Lbl: "Email H\u1ed7 Tr\u1ee3 Tr\u1ef1c Ti\u1ebfp", box2Lbl: "Th\u1eddi Gian Ph\u1ea3n H\u1ed3i", box2Val: "Trong v\u00f2ng 24 Gi\u1edd (Th\u1ee9 2 \u2013 CN)", box3Lbl: "N\u1ec1n T\u1ea3ng H\u1ed7 Tr\u1ee3", box4Lbl: "Phi\u00ean B\u1ea3n Hi\u1ec7n T\u1ea1i",
+        q1: "1. L\u00e0m sao kh\u00f4i ph\u1ee5c g\u00f3i HingeCards Studio ho\u1eb7c Tr\u1ecdn \u0111\u1eddi tr\u00ean m\u00e1y m\u1edbi?",
+        a1: "M\u1edf HingeCards \u2192 v\u00e0o tab C\u00e0i \u0111\u1eb7t (ho\u1eb7c m\u1edf b\u1ea3ng HingeCards Studio) v\u00e0 ch\u1ea1m Kh\u00f4i ph\u1ee5c giao d\u1ecbch mua (Restore Purchases). H\u00e3y \u0111\u1ea3m b\u1ea3o m\u00e1y \u0111ang \u0111\u0103ng nh\u1eadp \u0111\u00fang Apple ID \u0111\u00e3 thanh to\u00e1n tr\u00ean App Store.",
+        q2: "2. L\u00e0m sao l\u1eadt th\u1ebb v\u00e0 \u0111\u1ed5i th\u1ebb kh\u00e1c tr\u00ean iPhone ho\u1eb7c iPad m\u00e0n ph\u1eb3ng?",
+        a2: "Ch\u1ea1m tr\u1ef1c ti\u1ebfp v\u00e0o m\u1eb7t th\u1ebb flashcard (ho\u1eb7c k\u00e9o thanh tr\u01b0\u1ee3t B\u1ea3n l\u1ec1 \u1edf gi\u1eefa) \u0111\u1ec3 l\u1eadt th\u1ebb 3D v\u00e0 hi\u1ec7n b\u00f3ng m\u1edd Ghost Trace. Vu\u1ed1t ngang tr\u00e1i/ph\u1ea3i tr\u00ean th\u1ebb ho\u1eb7c b\u1ea5m n\u00fat < 1/N > \u0111\u1ec3 chuy\u1ec3n qua l\u1ea1i c\u00e1c th\u1ebb t\u1ef1 do m\u00e0 kh\u00f4ng c\u1ea7n ch\u1ea5m FSRS.",
+        q3: "3. Ch\u1ee5p qu\u00e9t trang s\u00e1ch b\u1eb1ng Camera v\u00e0 T\u00e1ch ghi ch\u00fa th\u00f4ng minh ho\u1ea1t \u0111\u1ed9ng th\u1ebf n\u00e0o?",
+        a3: "V\u00e0o tab B\u1ed9 th\u1ebb \u2192 Qu\u00e9t trang s\u00e1ch \u2192 Ch\u1ee5p trang s\u00e1ch \u0111\u1ec3 ch\u1ee5p 1 ho\u1eb7c nhi\u1ec1u trang s\u00e1ch k\u00e8m t\u1ef1 c\u0103n ph\u1eb3ng m\u00e9p gi\u1ea5y. V\u1edbi b\u00e0i gi\u1ea3ng v\u0103n b\u1ea3n, ch\u1ecdn Ghi ch\u00fa \u2192 Th\u1ebb h\u1ecdc v\u00e0 d\u00e1n \u0111o\u1ea1n ghi ch\u00fa \u0111\u1ec3 app t\u1ef1 t\u00e1ch th\u1ebb Q&A v\u00e0 {{c1::Cloze}} 100% offline.",
+        q4: "4. App h\u1ed7 tr\u1ee3 nh\u1eadp v\u00e0 xu\u1ea5t nh\u1eefng \u0111\u1ecbnh d\u1ea1ng t\u1ec7p n\u00e0o?",
+        a4: "H\u1ed7 tr\u1ee3 nh\u1eadp tr\u1ef1c ti\u1ebfp g\u00f3i SQLite (.apkg, .colpkg, .zip), b\u1ea3ng .csv / .tsv v\u00e0 ghi ch\u00fa Markdown (.md). Nh\u1ea5n gi\u1eef b\u1ea5t k\u1ef3 b\u1ed9 th\u1ebb n\u00e0o trong tab B\u1ed9 th\u1ebb \u0111\u1ec3 xu\u1ea5t t\u1ec7p CSV / Markdown ho\u1eb7c in t\u1edd b\u00e0i t\u1eadp PDF l\u01b0\u1edbi Genk\u014d.",
+        q5: "5. \u0110\u1ed3ng b\u1ed9 g\u1ed9p iCloud kh\u00f4ng xung \u0111\u1ed9t ho\u1ea1t \u0111\u1ed9ng nh\u01b0 th\u1ebf n\u00e0o?",
+        a5: "V\u00e0o C\u00e0i \u0111\u1eb7t \u2192 \u0110\u1ed3ng b\u1ed9 iCloud v\u00e0 ch\u1ea1m T\u1ea1o t\u1ec7p \u0111\u1ed3ng b\u1ed9 m\u1edbi tr\u00ean iCloud Drive tr\u00ean m\u00e1y \u0111\u1ea7u ti\u00ean, sau \u0111\u00f3 ch\u1ecdn t\u1ec7p \u0111\u00f3 qua Li\u00ean k\u1ebft t\u1ec7p iCloud Drive tr\u00ean m\u00e1y th\u1ee9 hai. App t\u1ef1 \u0111\u1ed9ng \u0111\u1ea9y ng\u1ea7m v\u00e0 h\u1ee3p nh\u1ea5t l\u1ecbch FSRS m\u1edbi nh\u1ea5t c\u00f9ng n\u00e9t v\u1ebd Apple Pencil theo UUID.",
+        q6: "6. T\u00f4i c\u00f3 th\u1ec3 ch\u1ec9nh \u0111\u1ed9 nh\u1ea1y g\u00f3c b\u1ea3n l\u1ec1 10\u00b0 v\u00e0 20\u00b0 kh\u00f4ng?",
+        a6: "C\u00f3! V\u00e0o C\u00e0i \u0111\u1eb7t \u2192 Ph\u1ea3n x\u1ea1 b\u1ea3n l\u1ec1 iPhone Duo (ho\u1eb7c n\u00fat \u2022\u2022\u2022 tr\u00ean B\u00e0n h\u1ecdc) \u0111\u1ec3 ch\u1ec9nh g\u00f3c H\u00e9 g\u1ee3i \u00fd (6\u00b0\u201318\u00b0), g\u00f3c L\u1eadt \u0111\u00e1p \u00e1n (14\u00b0\u201335\u00b0) v\u00e0 m\u1ee5c ti\u00eau ghi nh\u1edb FSRS (80%\u201395%)."
+      }
+    };
+    const urlLang = new URLSearchParams(window.location.search).get("lang");
+    let currentLang = urlLang === "vi" ? "vi" : "en";
+    function applyLang(lang) {
+      currentLang = lang === "vi" ? "vi" : "en";
+      document.documentElement.lang = currentLang;
+      const dict = COPY[currentLang];
+      Object.keys(dict).forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = dict[id];
+      });
+      document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === currentLang));
+    }
+    document.getElementById("langSwitch").addEventListener("click", (e) => {
+      const btn = e.target.closest(".lang-btn");
+      if (btn) applyLang(btn.dataset.lang);
+    });
+    applyLang(currentLang);
+  </script>
 </body>
 </html>
