@@ -3,50 +3,295 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sheet Music Stand & ChordPro Deck — StageFold</title>
-  <style>
-:root {
-  --bg: #191512; --card: #27201B; --border: #3D3229;
-  --ivory: #F6EFE5; --muted: #BFB2A3; --brass: #E28E32;
-}
-* { box-sizing: border-box; }
-body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif; background: var(--bg); color: var(--ivory); line-height: 1.65; }
-header, main, footer { max-width: 820px; margin: 0 auto; padding: 24px 20px; }
-nav a { color: var(--brass); text-decoration: none; margin-right: 18px; font-weight: 600; font-size: 0.95rem; }
-nav a:hover { text-decoration: underline; }
-.card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-bottom: 20px; }
-h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: var(--ivory); margin-top: 0; }
-.badge { display: inline-block; background: rgba(226, 142, 50, 0.16); color: var(--brass); border: 1px solid rgba(226, 142, 50, 0.4); border-radius: 999px; padding: 4px 12px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 12px; }
-p, li { color: var(--muted); }
-strong { color: var(--ivory); }
-a { color: var(--brass); }
-footer { border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); }
-</style>
+  <title>StageFold: Sheet Music &amp; Tabs — 2-Page PDF Folio, ChordPro &amp; Strobe Tuner</title>
+  <meta name="description" content="Turn your foldable phone, iPad, Android tablet, or iPhone into a concert-ready 2-page PDF sheet music stand, 12-key ChordPro transposer, offline Paper Chart OCR scanner, Chromatic Strobe Tuner, and Woodblock Metronome." />
+  <link rel="icon" type="image/png" href="./app-icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="index.html">StageFold</a>
-      <a href="support.html">Support</a>
-      <a href="privacy-policy.html">Privacy Policy</a>
-      <a href="terms-of-use.html">Terms of Use</a>
-    </nav>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <a class="studio-back" href="../" id="navBack">&larr; Studio</a>
+        <a class="brand" href="./index.html">
+          <img src="./app-icon.png" alt="StageFold App Icon" />
+          <span>StageFold</span>
+        </a>
+      </div>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a class="active" href="./index.html" id="navOverview">Overview</a>
+          <a href="./support.html" id="navSupport">Support &amp; FAQ</a>
+          <a href="./privacy-policy.html" id="navPrivacy">Privacy Policy</a>
+          <a href="./terms-of-use.html" id="navTerms">Terms (EULA)</a>
+        </nav>
+        <div class="lang-switch" id="langSwitch" aria-label="Language switch">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="vi">VI</button>
+        </div>
+      </div>
+    </div>
   </header>
-  <main>
-<div class="card">
-  <span class="badge">IOS • IPADOS • ANDROID FOLDABLES &amp; TABLETS</span>
-  <h1>StageFold: Sheet Music &amp; Tabs</h1>
-  <p>Turn your foldable device, tablet, or smartphone into a concert-ready two-page PDF score folio, transposable ChordPro stage stand, on-device paper chart OCR scanner, Chromatic Strobe Tuner, and Woodblock Metronome.</p>
-  <ul>
-    <li><strong>Book &amp; Tabletop Postures:</strong> Read two facing pages across the hinge/crease or fold into an L-stand with tactile tempo, key, capo, and loop controls.</li>
-    <li><strong>Half-Page PDF Turn &amp; Stylus Markup:</strong> Annotate bowings and fingerings with Apple Pencil or S Pen and export flattened Annotated PDFs.</li>
-    <li><strong>ChordPro Transposer &amp; Karplus-Strong Voicings:</strong> Transpose across 12 keys, switch to Nashville/Roman notation, and audition Guitar &amp; Piano chords.</li>
-    <li><strong>100% Local &amp; Private:</strong> Zero accounts, zero cloud tracking, and zero third-party ad SDKs.</li>
-  </ul>
-</div>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="pill" id="heroPill">100% Offline • iOS, iPadOS &amp; Android Foldables</span>
+        <h1 id="heroTitle">Unfold Two Facing Pages of Sheet Music &amp; Chords Onstage</h1>
+        <p class="lead" id="heroLead">
+          Purpose-built for performing guitarists, pianists, vocalists, string players, and bandleaders. Read glare-free two-page PDF spreads across foldable hinges and tablets, transpose ChordPro charts across all 12 keys, scan printed paper sheets offline, and tune with studio-grade precision—zero accounts and zero ads.
+        </p>
+        <div class="spec-tags">
+          <span class="spec-tag" id="tag1">Book 2-Page Spread</span>
+          <span class="spec-tag" id="tag2">Flex / Tabletop L-Stand</span>
+          <span class="spec-tag" id="tag3">Half-Page PDF &amp; Stylus Ink</span>
+          <span class="spec-tag" id="tag4">440 Hz Strobe Tuner</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn primary" href="#features" id="ctaExplore">Explore Features</a>
+          <a class="btn" href="#gallery" id="ctaGallery">Inside the App</a>
+          <a class="btn" href="./support.html" id="ctaSupport">Support &amp; FAQ</a>
+          <a class="btn" href="./privacy-policy.html" id="ctaPrivacy">Privacy Policy</a>
+        </div>
+      </div>
+      <div>
+        <div class="fold-frame">
+          <img src="./shot-fold-chords.png" alt="StageFold Unfolded 2-Page ChordPro Spread and Stage Control Deck" />
+        </div>
+        <div class="frame-caption" id="heroCaption">Unfolded Book 2-Page Spread • Backstage Amber Lighting &amp; Tactile Stage Deck</div>
+      </div>
+    </section>
+
+    <section class="posture-strip" aria-label="Adaptive Hardware Postures">
+      <article class="posture-card">
+        <span class="posture-badge" id="p1Badge">180° FLAT • BOOK POSE</span>
+        <h3 id="p1Title">Two Facing Pages Across the Crease</h3>
+        <p id="p1Desc">Unfold iPhone Duo, Galaxy Z Fold, or Pixel Fold—or rotate iPad &amp; Android tablets—to view two crisp facing pages of PDF scores or paginated ChordPro charts.</p>
+      </article>
+      <article class="posture-card">
+        <span class="posture-badge" id="p2Badge">105°–125° • TABLETOP / FLEX</span>
+        <h3 id="p2Title">Self-Standing Piano &amp; Desk L-Deck</h3>
+        <p id="p2Desc">Rest half-folded on your piano lid or synth: the upper display scrolls your music while the lower half becomes a tactile Tempo, Key, Capo, A–B Loop &amp; Tuner deck.</p>
+      </article>
+      <article class="posture-card">
+        <span class="posture-badge" id="p3Badge">COMPACT • COVER &amp; PEDALS</span>
+        <h3 id="p3Title">One-Hand Stand &amp; Bluetooth Pedals</h3>
+        <p id="p3Desc">Step onstage light with a collapsible Mini Stage Bar, subtle hinge-flex page turns, and plug-and-play support for AirTurn, PageFlip &amp; iRig Bluetooth HID foot pedals.</p>
+      </article>
+    </section>
+
+    <div id="features" class="section-header">
+      <h2 class="section-title" id="featHeading">Engineered for Live Performance &amp; Rehearsal</h2>
+      <p class="section-sub" id="featSub">Every stage tool in one low-latency, local-first musical workspace.</p>
+    </div>
+
+    <section class="grid">
+      <article class="card">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <h3 id="f1Title">Half-Page PDF Turn &amp; Stylus Annotations</h3>
+        <p id="f1Desc">Preview the top half of the next score page while finishing the bottom systems of the current page so you never miss a downbeat. Mark bowings, fingerings, and cues with Apple Pencil or S Pen in 4 stage inks and export flattened Annotated PDFs.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        </div>
+        <h3 id="f2Title">12-Key ChordPro, Capo Math &amp; Voicing Strums</h3>
+        <p id="f2Desc">Transpose instantly (-11 to +11 semitones) with automatic Capo fret conversion and 1-tap Standard, Nashville Number (1–4–5), or Roman Numeral (I–IV–V) notation. Tap any chord badge to inspect Guitar &amp; Piano diagrams with physical-modeling Karplus-Strong acoustic strums.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><line x1="7" y1="12" x2="17" y2="12"/></svg>
+        </div>
+        <h3 id="f3Title">100% On-Device Paper Chart OCR Scanner</h3>
+        <p id="f3Desc">Select a photo of any printed 2-line chord-over-lyric song sheet. On-device Vision / ML Kit OCR spatially aligns every chord token directly over its lyric syllable and converts it into a transposable, auto-scrolling ChordPro song—even in basement venues without Wi-Fi.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <h3 id="f4Title">Chromatic Strobe Tuner, 3-Kit Metronome &amp; BandSync</h3>
+        <p id="f4Desc">Real-time 38–1050 Hz DSP pitch gauge with A4 = 432–444 Hz calibration, ear-tuning tones, Woodblock/Cajon/Brush metronome kits, 1-2-3-4 Count-In, local rehearsal take recording, and serverless peer-to-peer BandSync across nearby bandmates.</p>
+      </article>
+    </section>
+
+    <div id="gallery" class="section-header">
+      <h2 class="section-title" id="galleryTitle">Inside the App</h2>
+      <p class="section-sub" id="gallerySub">Concert Ivory for bright rehearsal studios • Backstage Amber for dimly lit stages.</p>
+    </div>
+
+    <section class="shots-wide">
+      <div class="shot-card">
+        <img src="./shot-fold-chords.png" alt="StageFold 2-Page ChordPro Spread in Backstage Amber" />
+        <span id="w1Cap">Unfolded 2-Page ChordPro Spread &amp; Stage Deck</span>
+      </div>
+      <div class="shot-card">
+        <img src="./shot-fold-pdf.png" alt="StageFold 2-Page Classical PDF Score in Concert Ivory" />
+        <span id="w2Cap">Concert Ivory 2-Page Classical PDF &amp; Stylus Ink</span>
+      </div>
+    </section>
+
+    <section class="shots">
+      <div class="shot-card">
+        <img src="./shot-stage.png" alt="StageFold Compact Stage Chord Reader" />
+        <span id="s1Cap">12-Key Stage Transposer &amp; Capo</span>
+      </div>
+      <div class="shot-card">
+        <img src="./shot-pdf-phone.png" alt="StageFold Half-Page PDF Sheet Music Reader" />
+        <span id="s2Cap">Half-Page PDF Turn &amp; Markup</span>
+      </div>
+      <div class="shot-card">
+        <img src="./shot-tuner.png" alt="StageFold Chromatic Strobe Tuner and Woodblock Metronome" />
+        <span id="s3Cap">Strobe Tuner &amp; 3-Kit Metronome</span>
+      </div>
+      <div class="shot-card">
+        <img src="./shot-library.png" alt="StageFold Repertoire Library, Gig Setlists and Paper OCR" />
+        <span id="s4Cap">Gig Setlists &amp; Offline Paper OCR</span>
+      </div>
+    </section>
+
+    <section class="trust-banner">
+      <div>
+        <h3 id="trustTitle">100% Private On-Device Architecture • 10 Global Languages</h3>
+        <p id="trustDesc">All PDFs, ChordPro charts, stylus drawings, and rehearsal recordings remain strictly inside your device sandbox. Zero sign-ups, zero cloud tracking, and full UI support across English, Tiếng Việt, 日本語, 한국어, 简体中文, 繁體中文, Deutsch, Français, Español &amp; Português.</p>
+      </div>
+      <a class="btn primary" href="./privacy-policy.html" id="trustBtn">Read Privacy Pledge</a>
+    </section>
   </main>
-  <footer>
-    &copy; 2026 StageFold Studio. Built for foldable phones, tablets, iOS, iPadOS &amp; Android musicians.
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div id="footerLeft">&copy; 2026 StageFold (<code>com.stagefold.app</code>) • Pokepix Studio. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="./support.html" id="fSupport">Support &amp; FAQ</a>
+        <a href="./privacy-policy.html" id="fPrivacy">Privacy Policy</a>
+        <a href="./terms-of-use.html" id="fTerms">Terms of Use (EULA)</a>
+      </div>
+    </div>
   </footer>
+
+  <script>
+    const COPY = {
+      en: {
+        navBack: "\u2190 Studio",
+        navOverview: "Overview",
+        navSupport: "Support & FAQ",
+        navPrivacy: "Privacy Policy",
+        navTerms: "Terms (EULA)",
+        heroPill: "100% Offline \u2022 iOS, iPadOS & Android Foldables",
+        heroTitle: "Unfold Two Facing Pages of Sheet Music & Chords Onstage",
+        heroLead: "Purpose-built for performing guitarists, pianists, vocalists, string players, and bandleaders. Read glare-free two-page PDF spreads across foldable hinges and tablets, transpose ChordPro charts across all 12 keys, scan printed paper sheets offline, and tune with studio-grade precision\u2014zero accounts and zero ads.",
+        tag1: "Book 2-Page Spread",
+        tag2: "Flex / Tabletop L-Stand",
+        tag3: "Half-Page PDF & Stylus Ink",
+        tag4: "440 Hz Strobe Tuner",
+        ctaExplore: "Explore Features",
+        ctaGallery: "Inside the App",
+        ctaSupport: "Support & FAQ",
+        ctaPrivacy: "Privacy Policy",
+        heroCaption: "Unfolded Book 2-Page Spread \u2022 Backstage Amber Lighting & Tactile Stage Deck",
+        p1Badge: "180\u00b0 FLAT \u2022 BOOK POSE",
+        p1Title: "Two Facing Pages Across the Crease",
+        p1Desc: "Unfold iPhone Duo, Galaxy Z Fold, or Pixel Fold\u2014or rotate iPad & Android tablets\u2014to view two crisp facing pages of PDF scores or paginated ChordPro charts.",
+        p2Badge: "105\u00b0\u2013125\u00b0 \u2022 TABLETOP / FLEX",
+        p2Title: "Self-Standing Piano & Desk L-Deck",
+        p2Desc: "Rest half-folded on your piano lid or synth: the upper display scrolls your music while the lower half becomes a tactile Tempo, Key, Capo, A\u2013B Loop & Tuner deck.",
+        p3Badge: "COMPACT \u2022 COVER & PEDALS",
+        p3Title: "One-Hand Stand & Bluetooth Pedals",
+        p3Desc: "Step onstage light with a collapsible Mini Stage Bar, subtle hinge-flex page turns, and plug-and-play support for AirTurn, PageFlip & iRig Bluetooth HID foot pedals.",
+        featHeading: "Engineered for Live Performance & Rehearsal",
+        featSub: "Every stage tool in one low-latency, local-first musical workspace.",
+        f1Title: "Half-Page PDF Turn & Stylus Annotations",
+        f1Desc: "Preview the top half of the next score page while finishing the bottom systems of the current page so you never miss a downbeat. Mark bowings, fingerings, and cues with Apple Pencil or S Pen in 4 stage inks and export flattened Annotated PDFs.",
+        f2Title: "12-Key ChordPro, Capo Math & Voicing Strums",
+        f2Desc: "Transpose instantly (-11 to +11 semitones) with automatic Capo fret conversion and 1-tap Standard, Nashville Number (1\u20134\u20135), or Roman Numeral (I\u2013IV\u2013V) notation. Tap any chord badge to inspect Guitar & Piano diagrams with physical-modeling Karplus-Strong acoustic strums.",
+        f3Title: "100% On-Device Paper Chart OCR Scanner",
+        f3Desc: "Select a photo of any printed 2-line chord-over-lyric song sheet. On-device Vision / ML Kit OCR spatially aligns every chord token directly over its lyric syllable and converts it into a transposable, auto-scrolling ChordPro song\u2014even in basement venues without Wi-Fi.",
+        f4Title: "Chromatic Strobe Tuner, 3-Kit Metronome & BandSync",
+        f4Desc: "Real-time 38\u20131050 Hz DSP pitch gauge with A4 = 432\u2013444 Hz calibration, ear-tuning tones, Woodblock/Cajon/Brush metronome kits, 1-2-3-4 Count-In, local rehearsal take recording, and serverless peer-to-peer BandSync across nearby bandmates.",
+        galleryTitle: "Inside the App",
+        gallerySub: "Concert Ivory for bright rehearsal studios \u2022 Backstage Amber for dimly lit stages.",
+        w1Cap: "Unfolded 2-Page ChordPro Spread & Stage Deck",
+        w2Cap: "Concert Ivory 2-Page Classical PDF & Stylus Ink",
+        s1Cap: "12-Key Stage Transposer & Capo",
+        s2Cap: "Half-Page PDF Turn & Markup",
+        s3Cap: "Strobe Tuner & 3-Kit Metronome",
+        s4Cap: "Gig Setlists & Offline Paper OCR",
+        trustTitle: "100% Private On-Device Architecture \u2022 10 Global Languages",
+        trustDesc: "All PDFs, ChordPro charts, stylus drawings, and rehearsal recordings remain strictly inside your device sandbox. Zero sign-ups, zero cloud tracking, and full UI support across English, Ti\u1ebfng Vi\u1ec7t, \u65e5\u672c\u8a9e, \ud55c\uad6d\uc5b4, \u7b80\u4f53\u4e2d\u6587, \u7e41\u9ad4\u4e2d\u6587, Deutsch, Fran\u00e7ais, Espa\u00f1ol & Portugu\u00eas.",
+        trustBtn: "Read Privacy Pledge",
+        fSupport: "Support & FAQ",
+        fPrivacy: "Privacy Policy",
+        fTerms: "Terms of Use (EULA)"
+      },
+      vi: {
+        navBack: "\u2190 Studio",
+        navOverview: "T\u1ed5ng quan",
+        navSupport: "H\u1ed7 tr\u1ee3 & FAQ",
+        navPrivacy: "B\u1ea3o m\u1eadt",
+        navTerms: "\u0110i\u1ec1u kho\u1ea3n (EULA)",
+        heroPill: "100% Offline \u2022 iOS, iPadOS & M\u00e1y G\u1eadp Android",
+        heroTitle: "M\u1edf \u0110\u00f4i Hai Trang B\u1ea3n Nh\u1ea1c PDF & H\u1ee3p \u00c2m Ngay Tr\u00ean S\u00e2n Kh\u1ea5u",
+        heroLead: "Thi\u1ebft k\u1ebf chuy\u00ean bi\u1ec7t cho ngh\u1ec7 s\u0129 guitar, piano, ca s\u0129, nh\u1ea1c c\u00f4ng d\u00e2y v\u00e0 tr\u01b0\u1edfng ban nh\u1ea1c. \u0110\u1ecdc 2 trang t\u1ed5ng ph\u1ed5 PDF ch\u1ed1ng ch\u00f3i qua b\u1ea3n l\u1ec1 m\u00e1y g\u1eadp & m\u00e1y t\u00ednh b\u1ea3ng, d\u1ecbch gi\u1ecdng ChordPro 12 t\u00f4ng t\u1ee9c th\u00ec, qu\u00e9t OCR b\u1ea3n nh\u1ea1c gi\u1ea5y offline v\u00e0 l\u00ean d\u00e2y chu\u1ea9n ph\u00f2ng thu\u2014kh\u00f4ng c\u1ea7n t\u00e0i kho\u1ea3n, kh\u00f4ng qu\u1ea3ng c\u00e1o.",
+        tag1: "M\u1edf S\u00e1ch 2 Trang",
+        tag2: "\u0110\u1eb7t B\u00e0n Ch\u1eef L (Flex)",
+        tag3: "L\u1eadt N\u1eeda Trang PDF & B\u00fat Stylus",
+        tag4: "Strobe Tuner 440 Hz",
+        ctaExplore: "Kh\u00e1m ph\u00e1 t\u00ednh n\u0103ng",
+        ctaGallery: "Giao di\u1ec7n th\u1ef1c t\u1ebf",
+        ctaSupport: "H\u1ed7 tr\u1ee3 & FAQ",
+        ctaPrivacy: "Ch\u00ednh s\u00e1ch b\u1ea3o m\u1eadt",
+        heroCaption: "Ch\u1ebf \u0111\u1ed9 M\u1edf S\u00e1ch 2 Trang \u2022 N\u1ec1n H\u1ed5 Ph\u00e1ch Backstage Amber & B\u00e0n \u0110i\u1ec1u Khi\u1ec3n S\u00e2n Kh\u1ea5u",
+        p1Badge: "M\u1ede PH\u1eb2NG 180\u00b0 \u2022 BOOK POSE",
+        p1Title: "Hai Trang Nh\u1ea1c \u0110\u1ed1i X\u1ee9ng Qua B\u1ea3n L\u1ec1",
+        p1Desc: "M\u1edf \u0111\u00f4i iPhone Duo, Galaxy Z Fold, Pixel Fold ho\u1eb7c xoay ngang iPad / Tablet Android \u0111\u1ec3 \u0111\u1ecdc song song 2 trang PDF ho\u1eb7c h\u1ee3p \u00e2m ChordPro s\u1eafc n\u00e9t.",
+        p2Badge: "G\u1eacP 105\u00b0\u2013125\u00b0 \u2022 TABLETOP / FLEX",
+        p2Title: "Gi\u00e1 \u0110\u1ec3 Nh\u1ea1c Ch\u1eef L Tr\u00ean N\u1eafp \u0110\u00e0n Piano",
+        p2Desc: "\u0110\u1eb7t m\u00e1y g\u1eadp ch\u1eef L tr\u00ean \u0111\u00e0n Piano ho\u1eb7c m\u1eb7t b\u00e0n: m\u00e0n h\u00ecnh tr\u00ean t\u1ef1 cu\u1ed9n b\u1ea3n nh\u1ea1c, m\u00e0n h\u00ecnh d\u01b0\u1edbi l\u00e0m b\u00e0n \u0111i\u1ec1u khi\u1ec3n Tempo, T\u00f4ng, Capo, L\u1eb7p A\u2013B & L\u00ean d\u00e2y.",
+        p3Badge: "G\u1eccN NH\u1eb8 \u2022 M\u00c0N NGO\u00c0I & PEDAL",
+        p3Title: "C\u1ea7m M\u1ed9t Tay & B\u00e0n \u0110\u1ea1p Bluetooth",
+        p3Desc: "Thu g\u1ecdn thanh Mini Stage Bar ch\u1ec9 1 ch\u1ea1m, g\u1eadt nh\u1eb9 b\u1ea3n l\u1ec1 sang trang v\u00e0 t\u01b0\u01a1ng th\u00edch t\u1ee9c th\u00ec m\u1ecdi b\u00e0n \u0111\u1ea1p Bluetooth HID (AirTurn, PageFlip, iRig).",
+        featHeading: "Ch\u1ebf T\u00e1c Cho Bi\u1ec3u Di\u1ec5n Live & Ph\u00f2ng T\u1eadp",
+        featSub: "Tr\u1ecdn b\u1ed9 c\u00f4ng c\u1ee5 s\u00e2n kh\u1ea5u \u0111\u1ed9 tr\u1ec5 th\u1ea5p, ho\u1ea1t \u0111\u1ed9ng 100% c\u1ee5c b\u1ed9 tr\u00ean thi\u1ebft b\u1ecb.",
+        f1Title: "L\u1eadt N\u1eeda Trang PDF & Vi\u1ebft Tay Apple Pencil / S Pen",
+        f1Desc: "Xem tr\u01b0\u1edbc n\u1eeda tr\u00ean trang k\u1ebf ti\u1ebfp khi \u0111ang \u0111\u00e0n khu\u00f4ng cu\u1ed1i trang hi\u1ec7n t\u1ea1i \u0111\u1ec3 kh\u00f4ng bao gi\u1edd h\u1ee5t ph\u00e1ch \u0111\u1ea7u. Ghi ch\u00fa ng\u00f3n b\u1ea5m b\u1eb1ng 4 m\u00e0u m\u1ef1c s\u00e2n kh\u1ea5u v\u00e0 xu\u1ea5t PDF \u0111\u00e3 g\u1ed9p n\u00e9t v\u1ebd s\u1eafc n\u00e9t.",
+        f2Title: "D\u1ecbch Gi\u1ecdng ChordPro 12 T\u00f4ng, Capo & Nghe Th\u1eed H\u1ee3p \u00c2m",
+        f2Desc: "\u0110\u1ed5i t\u00f4ng (-11 \u0111\u1ebfn +11 b\u00e1n cung), t\u1ef1 t\u00ednh ng\u0103n Capo v\u00e0 chuy\u1ec3n 1 ch\u1ea1m gi\u1eefa k\u00fd hi\u1ec7u Chu\u1ea9n, S\u1ed1 Nashville (1\u20134\u20135) ho\u1eb7c La M\u00e3 (I\u2013IV\u2013V). Ch\u1ea1m h\u1ee3p \u00e2m b\u1ea5t k\u1ef3 \u0111\u1ec3 xem th\u1ebf b\u1ea5m v\u00e0 nghe ti\u1ebfng r\u1ea3i d\u00e2y Guitar Karplus-Strong / Piano.",
+        f3Title: "Qu\u00e9t B\u1ea3n Nh\u1ea1c Gi\u1ea5y OCR 100% Tr\u00ean M\u00e1y",
+        f3Desc: "Ch\u1ecdn \u1ea3nh ch\u1ee5p t\u1edd l\u1eddi b\u00e0i h\u00e1t k\u00e8m h\u1ee3p \u00e2m in gi\u1ea5y: Vision / ML Kit OCR t\u1ef1 gi\u00f3ng ch\u00ednh x\u00e1c t\u1eebng h\u1ee3p \u00e2m l\u00ean \u0111\u00fang \u00e2m ti\u1ebft v\u00e0 bi\u1ebfn th\u00e0nh b\u00e0i ChordPro d\u1ecbch gi\u1ecdng \u0111\u01b0\u1ee3c ngay c\u1ea3 khi kh\u00f4ng c\u00f3 m\u1ea1ng.",
+        f4Title: "Chromatic Strobe Tuner, Metronome 3 B\u1ed9 G\u00f5 & BandSync",
+        f4Desc: "\u0110o cao \u0111\u1ed9 38\u20131050 Hz th\u1eddi gian th\u1ef1c (hi\u1ec7u ch\u1ec9nh A4 = 432\u2013444 Hz), \u00e2m m\u1eabu l\u00ean d\u00e2y, 3 b\u1ed9 g\u00f5 m\u1ed9c Woodblock/Cajon/Brush, \u0111\u1ebfm 1-2-3-4, thu nh\u00e1p v\u00e0 \u0111\u1ed3ng b\u1ed9 ban nh\u1ea1c BandSync kh\u00f4ng c\u1ea7n Internet.",
+        galleryTitle: "Giao Di\u1ec7n B\u00ean Trong \u1ee8ng D\u1ee5ng",
+        gallerySub: "Gi\u1ea5y ng\u00e0 Concert Ivory ch\u1ed1ng ch\u00f3i ph\u00f2ng t\u1eadp \u2022 H\u1ed5 ph\u00e1ch Backstage Amber d\u1ecbu m\u1eaft s\u00e2n kh\u1ea5u t\u1ed1i.",
+        w1Cap: "M\u1edf \u0110\u00f4i 2 Trang ChordPro & B\u00e0n \u0110i\u1ec1u Khi\u1ec3n",
+        w2Cap: "T\u1ed5ng Ph\u1ed5 PDF C\u1ed5 \u0110i\u1ec3n 2 Trang & Vi\u1ebft Tay",
+        s1Cap: "D\u1ecbch Gi\u1ecdng 12 T\u00f4ng & T\u00ednh Capo",
+        s2Cap: "L\u1eadt N\u1eeda Trang PDF & M\u1ef1c S\u00e2n Kh\u1ea5u",
+        s3Cap: "Strobe Tuner & Metronome B\u1ed9 G\u00f5",
+        s4Cap: "Setlist \u0110i Di\u1ec5n & Qu\u00e9t OCR Gi\u1ea5y",
+        trustTitle: "Ki\u1ebfn Tr\u00fac Ri\u00eang T\u01b0 100% Tr\u00ean Thi\u1ebft B\u1ecb \u2022 10 Ng\u00f4n Ng\u1eef Qu\u1ed1c T\u1ebf",
+        trustDesc: "To\u00e0n b\u1ed9 PDF, h\u1ee3p \u00e2m ChordPro, n\u00e9t v\u1ebd v\u00e0 b\u1ea3n thu nh\u00e1p \u0111\u01b0\u1ee3c l\u01b0u c\u1ee5c b\u1ed9 tr\u00ean m\u00e1y. Kh\u00f4ng t\u00e0i kho\u1ea3n, kh\u00f4ng SDK theo d\u00f5i, h\u1ed7 tr\u1ee3 \u0111\u1ee7 10 ng\u00f4n ng\u1eef to\u00e0n c\u1ea7u.",
+        trustBtn: "Xem Cam K\u1ebft B\u1ea3o M\u1eadt",
+        fSupport: "H\u1ed7 tr\u1ee3 & FAQ",
+        fPrivacy: "Ch\u00ednh s\u00e1ch b\u1ea3o m\u1eadt",
+        fTerms: "\u0110i\u1ec1u kho\u1ea3n s\u1eed d\u1ee5ng (EULA)"
+      }
+    };
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll(".lang-btn").forEach((b) => b.classList.toggle("active", b === btn));
+        const dict = COPY[lang] || COPY.en;
+        Object.keys(dict).forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = dict[id];
+        });
+      });
+    });
+  </script>
 </body>
 </html>

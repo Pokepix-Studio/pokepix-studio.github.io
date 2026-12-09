@@ -3,51 +3,121 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Support & FAQ — StageFold</title>
-  <style>
-:root {
-  --bg: #191512; --card: #27201B; --border: #3D3229;
-  --ivory: #F6EFE5; --muted: #BFB2A3; --brass: #E28E32;
-}
-* { box-sizing: border-box; }
-body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif; background: var(--bg); color: var(--ivory); line-height: 1.65; }
-header, main, footer { max-width: 820px; margin: 0 auto; padding: 24px 20px; }
-nav a { color: var(--brass); text-decoration: none; margin-right: 18px; font-weight: 600; font-size: 0.95rem; }
-nav a:hover { text-decoration: underline; }
-.card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-bottom: 20px; }
-h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: var(--ivory); margin-top: 0; }
-.badge { display: inline-block; background: rgba(226, 142, 50, 0.16); color: var(--brass); border: 1px solid rgba(226, 142, 50, 0.4); border-radius: 999px; padding: 4px 12px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 12px; }
-p, li { color: var(--muted); }
-strong { color: var(--ivory); }
-a { color: var(--brass); }
-footer { border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); }
-</style>
+  <title>Support &amp; FAQ — StageFold: Sheet Music &amp; Tabs</title>
+  <link rel="icon" type="image/png" href="./app-icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="index.html">StageFold</a>
-      <a href="support.html">Support</a>
-      <a href="privacy-policy.html">Privacy Policy</a>
-      <a href="terms-of-use.html">Terms of Use</a>
-    </nav>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <a class="studio-back" href="../" id="navBack">&larr; Studio</a>
+        <a class="brand" href="./index.html">
+          <img src="./app-icon.png" alt="StageFold Icon" />
+          <span>StageFold</span>
+        </a>
+      </div>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="./index.html" id="navOverview">Overview</a>
+          <a class="active" href="./support.html" id="navSupport">Support &amp; FAQ</a>
+          <a href="./privacy-policy.html" id="navPrivacy">Privacy Policy</a>
+          <a href="./terms-of-use.html" id="navTerms">Terms (EULA)</a>
+        </nav>
+        <div class="lang-switch" id="langSwitch" aria-label="Language switch">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="vi">VI</button>
+        </div>
+      </div>
+    </div>
   </header>
-  <main>
-<div class="card">
-  <span class="badge">MUSICIAN SUPPORT</span>
-  <h1>StageFold Support</h1>
-  <p>Need assistance with foldable postures, Flex/Tabletop mode, Bluetooth foot pedals, stylus PDF markup, or StageFold Pro purchases? Reach us anytime at <a href="mailto:support@pokepixstudio.com">support@pokepixstudio.com</a>.</p>
-  <h2>Frequently Asked Questions</h2>
-  <h3>How do I switch between Book 2-Page, Tabletop/Flex Deck, and Single Page?</h3>
-  <p>Tap the posture selector in the top-right toolbar of the <strong>Stage</strong> tab. In <em>Auto</em> mode, StageFold opens two facing pages on unfolded displays &amp; tablets, enters Tabletop/Flex split layout when half-folded at ~100°–130°, and switches to a clean single-page stand on compact screens.</p>
-  <h3>Which Bluetooth foot pedals work with StageFold?</h3>
-  <p>Any Bluetooth HID foot pedal sending Left/Right Arrow, Up/Down Arrow, Page Up/Page Down, or Spacebar keystrokes (such as AirTurn, PageFlip, or iRig BlueTurn) works automatically on the Stage screen.</p>
-  <h3>How do I restore my StageFold Pro purchase on another device?</h3>
-  <p>Open <strong>Settings &gt; Restore Purchases</strong> while signed into the same Apple Account (iOS/iPadOS) or Google Play account (Android).</p>
-</div>
+
+  <main class="container">
+    <article class="doc-shell">
+      <span class="pill" id="docPill">Musician Support &amp; Stage Help Center</span>
+      <h1 id="docTitle">Support &amp; Frequently Asked Questions</h1>
+      <p id="docIntro">Need assistance with foldable Book / Flex postures, Bluetooth foot pedals, stylus PDF markup, or restoring StageFold Pro? Email us anytime at <a href="mailto:phamngoch474@gmail.com"><strong>phamngoch474@gmail.com</strong></a> — we typically respond within 24 hours.</p>
+
+      <h2 id="h1">1. How do I switch between Book 2-Page Spread, Tabletop / Flex Deck, and Single Page?</h2>
+      <p id="p1">Tap the Stage Posture button in the top-right toolbar of the <strong>Stage</strong> tab. In <em>Auto</em> mode, StageFold automatically opens two facing pages across unfolded screens (iPhone Duo, Galaxy Z Fold, Pixel Fold) and landscape tablets, enters split Tabletop / Flex Deck mode when half-folded at 105°–125°, and switches to a clean single-page stand with a collapsible Mini Stage Bar on compact displays.</p>
+
+      <h2 id="h2">2. Which Bluetooth foot pedals work with StageFold?</h2>
+      <p id="p2">Any standard Bluetooth HID page-turn pedal that sends Left/Right Arrow, Up/Down Arrow, Page Up/Page Down, or Spacebar keystrokes (including AirTurn, PageFlip, Donner, and iRig BlueTurn) works automatically on the Stage screen with zero extra driver configuration.</p>
+
+      <h2 id="h3">3. How does Half-Page PDF Turn work for classical sheet music?</h2>
+      <p id="p3">When viewing a multi-page PDF score, enable <strong>Half-Page Turn</strong> in the Stage menu. Your first tap reveals the top half of the upcoming page while keeping the bottom staves of your current page visible, and your second tap completes the turn—eliminating frantic mid-measure page flips.</p>
+
+      <h2 id="h4">4. Does Paper Chart OCR or BandSync require an internet connection?</h2>
+      <p id="p4">No. Paper Chart OCR runs 100% locally on your device using Apple Vision (iOS/iPadOS) or Google ML Kit Text Recognition (Android). BandSync connects nearby bandmates over local peer-to-peer Wi-Fi / Bluetooth or a phone hotspot with zero cloud servers.</p>
+
+      <h2 id="h5">5. How do I restore StageFold Pro or manage my subscription?</h2>
+      <p id="p5">To restore an active Monthly, Annual, or one-time Lifetime Unlock on a new device, open <strong>Settings &gt; Restore Purchases</strong> while signed into the same Apple Account or Google Play account. Auto-renewable subscriptions can be managed or canceled anytime in your device's Apple Account Subscriptions or Google Play Payments &amp; subscriptions settings at least 24 hours before renewal.</p>
+    </article>
   </main>
-  <footer>
-    &copy; 2026 StageFold Studio. Built for foldable phones, tablets, iOS, iPadOS &amp; Android musicians.
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 StageFold (<code>com.stagefold.app</code>) • Pokepix Studio.</div>
+      <div class="footer-links">
+        <a href="./support.html">Support &amp; FAQ</a>
+        <a href="./privacy-policy.html">Privacy Policy</a>
+        <a href="./terms-of-use.html">Terms of Use (EULA)</a>
+      </div>
+    </div>
   </footer>
+
+  <script>
+    const SUP_COPY = {
+      en: {
+        navBack: "\u2190 Studio",
+        navOverview: "Overview",
+        navSupport: "Support & FAQ",
+        navPrivacy: "Privacy Policy",
+        navTerms: "Terms (EULA)",
+        docPill: "Musician Support & Stage Help Center",
+        docTitle: "Support & Frequently Asked Questions",
+        h1: "1. How do I switch between Book 2-Page Spread, Tabletop / Flex Deck, and Single Page?",
+        p1: "Tap the Stage Posture button in the top-right toolbar of the Stage tab. In Auto mode, StageFold automatically opens two facing pages across unfolded screens (iPhone Duo, Galaxy Z Fold, Pixel Fold) and landscape tablets, enters split Tabletop / Flex Deck mode when half-folded at 105\u00b0\u2013125\u00b0, and switches to a clean single-page stand with a collapsible Mini Stage Bar on compact displays.",
+        h2: "2. Which Bluetooth foot pedals work with StageFold?",
+        p2: "Any standard Bluetooth HID page-turn pedal that sends Left/Right Arrow, Up/Down Arrow, Page Up/Page Down, or Spacebar keystrokes (including AirTurn, PageFlip, Donner, and iRig BlueTurn) works automatically on the Stage screen with zero extra driver configuration.",
+        h3: "3. How does Half-Page PDF Turn work for classical sheet music?",
+        p3: "When viewing a multi-page PDF score, enable Half-Page Turn in the Stage menu. Your first tap reveals the top half of the upcoming page while keeping the bottom staves of your current page visible, and your second tap completes the turn\u2014eliminating frantic mid-measure page flips.",
+        h4: "4. Does Paper Chart OCR or BandSync require an internet connection?",
+        p4: "No. Paper Chart OCR runs 100% locally on your device using Apple Vision (iOS/iPadOS) or Google ML Kit Text Recognition (Android). BandSync connects nearby bandmates over local peer-to-peer Wi-Fi / Bluetooth or a phone hotspot with zero cloud servers.",
+        h5: "5. How do I restore StageFold Pro or manage my subscription?",
+        p5: "To restore an active Monthly, Annual, or one-time Lifetime Unlock on a new device, open Settings > Restore Purchases while signed into the same Apple Account or Google Play account. Auto-renewable subscriptions can be managed or canceled anytime in your device's Apple Account Subscriptions or Google Play Payments & subscriptions settings at least 24 hours before renewal."
+      },
+      vi: {
+        navBack: "\u2190 Studio",
+        navOverview: "T\u1ed5ng quan",
+        navSupport: "H\u1ed7 tr\u1ee3 & FAQ",
+        navPrivacy: "B\u1ea3o m\u1eadt",
+        navTerms: "\u0110i\u1ec1u kho\u1ea3n (EULA)",
+        docPill: "Trung T\u00e2m H\u1ed7 Tr\u1ee3 Nh\u1ea1c C\u00f4ng",
+        docTitle: "H\u1ed7 Tr\u1ee3 & C\u00e2u H\u1ecfi Th\u01b0\u1eddng G\u1eb7p",
+        h1: "1. L\u00e0m sao chuy\u1ec3n gi\u1eefa ch\u1ebf \u0111\u1ed9 M\u1edf S\u00e1ch 2 Trang, \u0110\u1eb7t B\u00e0n Ch\u1eef L (Flex) v\u00e0 1 Trang?",
+        p1: "Ch\u1ea1m n\u00fat T\u01b0 th\u1ebf s\u00e2n kh\u1ea5u \u1edf g\u00f3c tr\u00ean b\u00ean ph\u1ea3i tab S\u00e2n kh\u1ea5u. \u1ede ch\u1ebf \u0111\u1ed9 T\u1ef1 \u0111\u1ed9ng, StageFold t\u1ef1 m\u1edf \u0111\u00f4i 2 trang tr\u00ean m\u00e0n h\u00ecnh g\u1eadp (iPhone Duo, Galaxy Z Fold, Pixel Fold) v\u00e0 Tablet xoay ngang, t\u1ef1 chia \u0111\u00f4i Tabletop / Flex khi g\u1eadp 105\u00b0\u2013125\u00b0, v\u00e0 thu v\u1ec1 1 trang k\u00e8m Mini Stage Bar tr\u00ean m\u00e0n h\u00ecnh nh\u1ecf.",
+        h2: "2. Nh\u1eefng lo\u1ea1i b\u00e0n \u0111\u1ea1p l\u1eadt trang Bluetooth n\u00e0o t\u01b0\u01a1ng th\u00edch v\u1edbi StageFold?",
+        p2: "M\u1ecdi b\u00e0n \u0111\u1ea1p Bluetooth chu\u1ea9n HID g\u1eedi ph\u00edm M\u0169i t\u00ean Tr\u00e1i/Ph\u1ea3i, L\u00ean/Xu\u1ed1ng, Page Up/Down ho\u1eb7c Space (nh\u01b0 AirTurn, PageFlip, Donner, iRig BlueTurn) \u0111\u1ec1u ho\u1ea1t \u0111\u1ed9ng ngay l\u1eadp t\u1ee9c kh\u00f4ng c\u1ea7n c\u00e0i th\u00eam tr\u00ecnh \u0111i\u1ec1u khi\u1ec3n.",
+        h3: "3. T\u00ednh n\u0103ng L\u1eadt N\u1eeda Trang PDF (Half-Page Turn) ho\u1ea1t \u0111\u1ed9ng th\u1ebf n\u00e0o?",
+        p3: "Khi m\u1edf sheet nh\u1ea1c PDF nhi\u1ec1u trang, b\u1eadt L\u1eadt n\u1eeda trang trong menu S\u00e2n kh\u1ea5u: l\u1ea7n ch\u1ea1m \u0111\u1ea7u s\u1ebd h\u00e9 m\u1edf n\u1eeda tr\u00ean c\u1ee7a trang ti\u1ebfp theo trong khi v\u1eabn gi\u1eef c\u00e1c khu\u00f4ng cu\u1ed1i trang hi\u1ec7n t\u1ea1i, l\u1ea7n ch\u1ea1m th\u1ee9 hai m\u1edbi l\u1eadt n\u1ed1t n\u1eeda d\u01b0\u1edbi\u2014gi\u00fap b\u1ea1n kh\u00f4ng bao gi\u1edd b\u1ecb \u0111\u1ee9t m\u1ea1ch nh\u1ecbp.",
+        h4: "4. Qu\u00e9t OCR b\u1ea3n gi\u1ea5y v\u00e0 \u0111\u1ed3ng b\u1ed9 BandSync c\u00f3 c\u1ea7n Internet kh\u00f4ng?",
+        p4: "Kh\u00f4ng. Qu\u00e9t OCR ch\u1ea1y 100% c\u1ee5c b\u1ed9 tr\u00ean chip thi\u1ebft b\u1ecb b\u1eb1ng Apple Vision (iOS/iPadOS) ho\u1eb7c ML Kit (Android). BandSync k\u1ebft n\u1ed1i c\u00e1c m\u00e1y g\u1ea7n nhau qua Wi-Fi / Bluetooth n\u1ed9i b\u1ed9 ho\u1eb7c Hotspot \u0111i\u1ec7n tho\u1ea1i m\u00e0 kh\u00f4ng qua m\u00e1y ch\u1ee7 \u0111\u00e1m m\u00e2y.",
+        h5: "5. L\u00e0m sao kh\u00f4i ph\u1ee5c g\u00f3i StageFold Pro khi \u0111\u1ed5i m\u00e1y ho\u1eb7c h\u1ee7y gia h\u1ea1n?",
+        p5: "M\u1edf C\u00e0i \u0111\u1eb7t > Kh\u00f4i ph\u1ee5c giao d\u1ecbch mua v\u1edbi c\u00f9ng T\u00e0i kho\u1ea3n Apple ho\u1eb7c Google Play. B\u1ea1n c\u00f3 th\u1ec3 qu\u1ea3n l\u00fd ho\u1eb7c h\u1ee7y g\u00f3i thu\u00ea bao t\u1ef1 gia h\u1ea1n b\u1ea5t k\u1ef3 l\u00fac n\u00e0o trong ph\u1ea7n \u0110\u0103ng k\u00fd T\u00e0i kho\u1ea3n Apple / Thanh to\u00e1n & g\u00f3i thu\u00ea bao Google Play tr\u01b0\u1edbc khi gia h\u1ea1n \u00edt nh\u1ea5t 24 gi\u1edd."
+      }
+    };
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll(".lang-btn").forEach((b) => b.classList.toggle("active", b === btn));
+        const dict = SUP_COPY[lang] || SUP_COPY.en;
+        Object.keys(dict).forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = dict[id];
+        });
+      });
+    });
+  </script>
 </body>
 </html>
