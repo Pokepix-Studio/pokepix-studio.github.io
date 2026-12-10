@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CodePack: Barcode Backpack RPG — Offline Roguelike Auto-Battler</title>
+  <meta name="description" content="Scan real-world barcodes offline to summon grid relics, arrange backpack synergies, and conquer a 10-floor roguelike dungeon on iOS and Android." />
+  <style>
+    :root { --bg:#0D1017; --card:#161C28; --ink:#F4F7FC; --muted:#9BA7BC; --accent:#F59E0B; --border:rgba(245,158,11,0.28); }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; padding:40px 20px; }
+    .wrap { max-width:800px; margin:0 auto; background:var(--card); border:1px solid var(--border); border-radius:22px; padding:34px 30px; }
+    .head { display:flex; align-items:center; gap:16px; margin-bottom:18px; }
+    .head img { width:64px; height:64px; border-radius:16px; }
+    .badge { display:inline-block; background:rgba(245,158,11,0.16); color:var(--accent); padding:4px 12px; border-radius:999px; font-size:12px; font-weight:700; margin-bottom:6px; }
+    h1 { margin:0; font-size:1.75rem; color:#FFF; }
+    h2 { color:var(--accent); font-size:1.15rem; margin-top:24px; }
+    p, li { color:#D7DFEC; }
+    a { color:var(--accent); text-decoration:none; font-weight:600; }
+    a:hover { text-decoration:underline; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin:22px 0; }
+    .tile { background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:14px; padding:16px; }
+    .tile h3 { margin:0 0 6px; font-size:1rem; color:var(--accent); }
+    .nav { display:flex; gap:18px; flex-wrap:wrap; margin-top:26px; padding-top:18px; border-top:1px solid rgba(255,255,255,0.1); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="head">
+      <img src="./icon.png" alt="CodePack icon" />
+      <div>
+        <span class="badge">100% OFFLINE • BARCODE BACKPACK ROGUELIKE</span>
+        <h1>CodePack: Barcode Backpack RPG</h1>
+      </div>
+    </div>
+    <p><strong>CodePack</strong> turns everyday barcodes and ISBNs into deterministic dungeon relics, spell tomes, shields, and potions — 100% offline with zero network calls. Pack your grid inventory strategically to trigger adjacency synergies and defeat 10 floors of tactical auto-battles.</p>
+    <div class="grid">
+      <div class="tile">
+        <h3>Deterministic Barcode Relics</h3>
+        <p>Every EAN-13, UPC-A, or book ISBN hashes locally on-device into balanced weapons, armor, potions, or arcane tomes.</p>
+      </div>
+      <div class="tile">
+        <h3>Tactical Grid Synergies</h3>
+        <p>Rotate, merge, and position relics inside your backpack grid to multiply damage, block, and elemental combos.</p>
+      </div>
+      <div class="tile">
+        <h3>100% Local Privacy</h3>
+        <p>Camera barcode scanning runs strictly in volatile memory on your device — zero photos or barcode histories are ever uploaded.</p>
+      </div>
+    </div>
+    <div class="nav">
+      <a href="../">← Studio Hub</a>
+      <a href="./support.html">Support &amp; FAQ</a>
+      <a href="./privacy-policy.html">Privacy Policy</a>
+      <a href="./terms-of-use.html">Terms of Use (EULA)</a>
+    </div>
+  </div>
+</body>
+</html>
