@@ -12,7 +12,7 @@ const files = [
  ['The Dry Bell','Chuông cạn','A diver drowns, but his suit holds no seawater.','Một thợ lặn chết đuối nhưng bộ đồ không có nước biển.'],
  ['Second Curtain','Sau màn nhung','The same actor bows on two different stages.','Một diễn viên cúi chào trên hai sân khấu khác nhau.']
 ];
-let vi = /^vi/i.test(navigator.language);
+let vi = false;
 const tr = (a,b) => vi ? b : a;
 const panel = $('dialog');
 const content = $('#content');
