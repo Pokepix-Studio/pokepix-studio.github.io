@@ -4,82 +4,73 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — iLock</title>
-  <link rel="icon" href="app-icon.png" />
+  <link rel="icon" type="image/png" href="icon.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="container">
-    <nav class="nav">
+  <header class="topbar">
+    <div class="topbar-inner">
       <a class="brand" href="index.html">
-        <img src="app-icon.png" alt="iLock icon" />
+        <img src="icon.png" alt="iLock Icon" />
         <span>iLock</span>
       </a>
-      <div class="nav-links">
+      <nav class="nav-links">
         <a href="index.html">Overview</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-      </div>
-    </nav>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a class="active" href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms (EULA)</a>
+      </nav>
+    </div>
+  </header>
 
-    <main class="doc-card">
+  <main class="container">
+    <article class="doc-shell">
+      <span class="pill mint">100% On-Device Privacy &bull; Zero Mandatory Sign-In</span>
       <h1>Privacy Policy</h1>
-      <div class="meta">Effective Date: December 21, 2026 &bull; App: iLock (<code>com.ilock.lockscreen</code>) &bull; Developer: Pokepix Studio</div>
+      <p><strong>Effective Date:</strong> December 21, 2026 &nbsp;&bull;&nbsp; <strong>Publisher:</strong> Pokepix Studio &nbsp;&bull;&nbsp; <strong>App ID:</strong> <code>com.ilock.lockscreen</code></p>
 
-      <p>
-        Pokepix Studio respects your privacy. iLock is engineered with a <strong>100% on-device security architecture</strong>:
-        your passcode, Face ID data, notifications, wallpapers, and intruder alerts stay strictly on your Android device
-        and are never uploaded to our servers.
-      </p>
+      <div class="callout mint">
+        <strong>Summary in Plain English:</strong> iLock processes your Face ID embeddings, PBKDF2 passcodes, notifications, wallpapers, and optional Intruder Selfie photos <strong>100% privately on your Android device</strong>. We never require an account, never use Android Accessibility Services, and operate zero developer tracking servers. Optional free-tier ads are served by Google AdMob, and <strong>iLock Pro</strong> disables all ads completely.
+      </div>
 
-      <h2>1. On-Device Biometric &amp; Passcode Data</h2>
+      <h2>1. On-Device Biometric, Passcode &amp; Camera Data</h2>
       <ul>
-        <li><strong>Offline Face ID:</strong> When you opt in to enroll your face, ML Kit face detection runs entirely offline on your device. Extracted numeric face embeddings are encrypted locally using Android Keystore AES-256-GCM. No face images or biometric templates ever leave your device.</li>
-        <li><strong>Passcode:</strong> Passcodes are stored exclusively as salted PBKDF2 hashes inside encrypted local storage.</li>
-        <li><strong>Intruder Selfie Alert:</strong> Optional photos captured after 3 consecutive wrong passcode attempts are saved solely inside your app's private internal storage directory. You can view or permanently delete them anytime in <em>Face ID &amp; Passcode</em>.</li>
+        <li><strong>Offline Face ID:</strong> When you opt in to enroll your face, ML Kit face detection runs entirely offline on your device. Extracted numeric embeddings are encrypted locally using <strong>Android Keystore AES-256-GCM</strong>. No face images or biometric templates ever leave your device.</li>
+        <li><strong>Passcode Security:</strong> Passcodes are stored exclusively as salted PBKDF2 hashes in encrypted local storage.</li>
+        <li><strong>Intruder Selfie Alert:</strong> Optional photos captured after 3 consecutive wrong passcode attempts remain strictly inside your app's private internal storage directory and can be deleted anytime inside <em>Face ID &amp; Passcode</em>.</li>
       </ul>
 
       <h2>2. Permissions &amp; Why iLock Requests Them</h2>
       <ul>
-        <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Required to display the customizable lock screen overlay. iLock does <em>not</em> use Android Accessibility Services.</li>
-        <li><strong>Notification Access (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>):</strong> Used locally to display your notifications, group them by app, control active media playback, and execute inline quick replies. Notification contents are kept in memory only and never transmitted off-device.</li>
+        <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Required to render the customizable lock screen overlay. iLock does <em>not</em> request or use Accessibility Services.</li>
+        <li><strong>Notification Access (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>):</strong> Used strictly on-device to group notifications, display media controls, and send inline quick replies. Notification contents are never transmitted off-device.</li>
         <li><strong>Camera (<code>CAMERA</code>):</strong> Used strictly when you opt into Face ID, Intruder Selfie Alert, or toggle the flashlight/camera shortcut.</li>
-        <li><strong>Phone State (<code>READ_PHONE_STATE</code>):</strong> Used solely to detect incoming phone calls so the lock screen overlay immediately yields to your system dialer.</li>
-        <li><strong>Post Notifications &amp; Boot Completed:</strong> Maintains the foreground lock screen readiness service and restores readiness after device restarts.</li>
+        <li><strong>Phone State (<code>READ_PHONE_STATE</code>):</strong> Used solely to detect incoming phone calls so the lock screen immediately yields to your system dialer.</li>
       </ul>
 
-      <h2>3. Advertising &amp; In-App Purchases</h2>
+      <h2>3. Advertising &amp; Consent (Google AdMob)</h2>
+      <p>The free tier may display optional Rewarded Ads (to unlock themes) and frequency-capped Interstitial Ads served by <strong>Google Mobile Ads (AdMob)</strong> subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
       <ul>
-        <li><strong>Google AdMob:</strong> The free version of iLock displays optional Rewarded Ads (to unlock themes) and frequency-capped Interstitial Ads served by Google AdMob. AdMob may collect device advertising identifiers (AAID) and diagnostic signals in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Upgrading to iLock Pro disables all ads.</li>
-        <li><strong>Google Play Billing:</strong> Subscriptions and lifetime purchases are processed directly by Google Play. Pokepix Studio does not receive or store your credit card or payment details.</li>
+        <li><strong>Advertising ID &amp; Consent:</strong> Advertising identifiers (AAID) are handled in accordance with Google Play policies and user consent controls.</li>
+        <li><strong>Ad-Free Pro Experience:</strong> Unlocking iLock Pro disables all ad requests across the entire app.</li>
       </ul>
 
-      <h2>4. Data Retention &amp; Deletion</h2>
-      <p>
-        Because iLock does not create cloud accounts or store personal data on external servers, you remain in full control of your data.
-        You can delete enrolled Face ID profiles or Intruder Selfie logs individually inside the app, or clear all local app data at any time by uninstalling iLock.
-      </p>
+      <h2>4. In-App Purchases, Data Deletion &amp; Contact</h2>
+      <p>iLock Pro subscriptions and Lifetime purchases are processed securely by <strong>Google LLC (Google Play Billing)</strong>. Pokepix Studio never accesses your payment details. You can erase all local iLock data at any time inside the app or by uninstalling iLock.</p>
+      <p>Questions? Visit our <a href="support.html">Support &amp; FAQ Page</a> or contact Pokepix Studio at <strong><a href="mailto:phamngoch474@gmail.com">phamngoch474@gmail.com</a></strong>.</p>
+    </article>
+  </main>
 
-      <h2>5. Children's Privacy</h2>
-      <p>
-        iLock is a general-audience personalization utility and is not directed to children under 13. We do not knowingly collect personal information from children.
-      </p>
-
-      <h2>6. Contact Us</h2>
-      <p>
-        If you have any questions regarding this Privacy Policy, please contact us at
-        <a href="mailto:phamngoch474@gmail.com"><strong>phamngoch474@gmail.com</strong></a>.
-      </p>
-    </main>
-
-    <footer class="footer">
-      <div>&copy; 2026 iLock (<code>com.ilock.lockscreen</code>) &bull; Pokepix Studio.</div>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Pokepix Studio &middot; iLock (<code>com.ilock.lockscreen</code>). Spatial Liquid Glass Lock Screen for Android.</div>
       <div class="footer-links">
+        <a href="support.html">Support &amp; FAQ</a>
         <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Use</a>
-        <a href="support.html">Support</a>
+        <a href="terms.html">Terms of Use (EULA)</a>
+        <a href="https://pokepix-studio.github.io/app-ads.txt">app-ads.txt</a>
       </div>
-    </footer>
-  </div>
+    </div>
+  </footer>
 </body>
 </html>

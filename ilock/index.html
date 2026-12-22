@@ -3,94 +3,142 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>iLock — Spatial Liquid Glass Lock Screen for Android</title>
-  <meta name="description" content="Transform your Android lock screen with 3D Liquid Glass typography, OpenGL 3D worlds, 3-page Control Center, offline Face ID, live widgets, and grouped notifications." />
-  <link rel="icon" href="app-icon.png" />
+  <title>iLock — Spatial Liquid Glass Lock Screen &amp; Control Center for Android</title>
+  <meta name="description" content="Transform your Android lock screen with refractive AGSL Liquid Glass typography, 60 FPS OpenGL 3D Astronomy worlds, a 3-page Spatial Control Center, 100% offline Face ID, and live widgets." />
+  <link rel="icon" type="image/png" href="icon.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="container">
-    <nav class="nav">
+  <header class="topbar">
+    <div class="topbar-inner">
       <a class="brand" href="index.html">
-        <img src="app-icon.png" alt="iLock icon" />
+        <img src="icon.png" alt="iLock App Icon" />
         <span>iLock</span>
       </a>
-      <div class="nav-links">
-        <a href="index.html">Overview</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-      </div>
-    </nav>
-
-    <section class="hero">
-      <img class="hero-icon" src="app-icon.png" alt="iLock App Icon" />
-      <div class="pill">Spatial Liquid Glass • OpenGL ES 3.0 • Android</div>
-      <h1>Sculpted 3D Liquid Glass Lock Screen</h1>
-      <p class="subtitle">
-        Refractive AGSL glass typography, interactive 3D Earth &amp; Moon shaders, a 3-page spatial Control Center,
-        100% on-device offline Face ID, and privacy-first grouped notifications.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="support.html">Setup &amp; Support</a>
-        <a class="btn btn-glass" href="privacy.html">Privacy Policy</a>
-      </div>
-    </section>
-
-    <section class="shots">
-      <div class="shot-card">
-        <img src="shot-lockscreen.png" alt="iLock Spatial Liquid Glass Lock Screen" />
-        <span>Liquid Glass Clock &amp; Live Widgets</span>
-      </div>
-      <div class="shot-card">
-        <img src="shot-control-center.png" alt="iLock 3-Page Liquid Glass Control Center" />
-        <span>3-Page Spatial Control Center</span>
-      </div>
-      <div class="shot-card">
-        <img src="shot-dynamic.png" alt="iLock Live 3D OpenGL Dynamic Wallpapers" />
-        <span>60 FPS 3D Astronomy &amp; Morph Themes</span>
-      </div>
-      <div class="shot-card">
-        <img src="shot-paywall.png" alt="iLock Pro Glass Interface" />
-        <span>Clean Ad-Free iLock Pro</span>
-      </div>
-    </section>
-
-    <section class="grid">
-      <div class="card">
-        <h3>Refractive Liquid Glass Clock</h3>
-        <p>Hardware AGSL optical refraction with tall stretched numerals, live font weight, dual-tone gradients, and ML Kit Depth Effect subject layering.</p>
-      </div>
-      <div class="card">
-        <h3>100% Offline Face ID &amp; 3D Passcode</h3>
-        <p>Unlock with your face or a 3D gyro-lit glass keypad — works seamlessly with a single passcode and encrypts embeddings locally using Android Keystore AES-256-GCM.</p>
-      </div>
-      <div class="card">
-        <h3>3-Page Spatial Control Center</h3>
-        <p>Swipe down from the top-right corner for vertical liquid brightness and volume capsules, live diffusion presets, connectivity toggles, and an expanded Media Studio.</p>
-      </div>
-      <div class="card">
-        <h3>Dynamic Glass Island &amp; Live Widgets</h3>
-        <p>Glanceable Battery ring, Calendar, Next Alarm, Step Counter, and Notifications widgets plus a live music waveform island right at the top of your lock screen.</p>
-      </div>
-      <div class="card">
-        <h3>Smart Notifications &amp; Quick Reply</h3>
-        <p>Choose Count, Stacked, or List notification layouts, hide sensitive message previews per app, swipe to dismiss, or send inline quick replies.</p>
-      </div>
-      <div class="card">
-        <h3>AMOLED AOD, Pocket Mode &amp; Intruder Alert</h3>
-        <p>Pure-black anti-burn-in Always-On Display, proximity pocket protection, and optional on-device Intruder Selfie capture after 3 wrong passcodes.</p>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <div>&copy; 2026 iLock (<code>com.ilock.lockscreen</code>) &bull; Pokepix Studio.</div>
-      <div class="footer-links">
+      <nav class="nav-links">
+        <a class="active" href="index.html">Overview</a>
+        <a href="support.html">Support &amp; FAQ</a>
         <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Use</a>
-        <a href="support.html">Support</a>
+        <a href="terms.html">Terms (EULA)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="pill">Spatial Liquid Glass &bull; OpenGL ES 3.0 &middot; Android</span>
+        <h1>Sculpted 3D Liquid Glass Lock Screen</h1>
+        <p class="lead">
+          <strong>iLock</strong> brings optical AGSL glass typography, interactive 60 FPS 3D Earth &amp; Moon shaders, a 3-page <strong>Spatial Control Center</strong>, <strong>100% on-device offline Face ID</strong>, and privacy-first grouped notifications to your Android device—without Accessibility Service risks or double passcodes.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" href="#features">Explore Features</a>
+          <a class="btn" href="#screenshots">Inside iLock</a>
+          <a class="btn" href="support.html">Support &amp; FAQ</a>
+        </div>
+        <div class="stats-row">
+          <div class="stat-item">
+            <strong>18 Lock Themes</strong>
+            <span>3D Earth, Moon, Morph &amp; Glass</span>
+          </div>
+          <div class="stat-item">
+            <strong>100% On-Device</strong>
+            <span>Offline Face ID &amp; AES-256-GCM</span>
+          </div>
+          <div class="stat-item">
+            <strong>11 Languages</strong>
+            <span>EN · VI · ES · FR · JA · KO · ZH+</span>
+          </div>
+        </div>
       </div>
-    </footer>
-  </div>
+      <div class="phone-frame">
+        <img src="shot-01.png" alt="iLock Spatial Liquid Glass Lock Screen" />
+      </div>
+    </section>
+
+    <div id="features" class="section-header">
+      <h2 class="section-title">Engineered for Smooth 60 FPS Spatial Craft</h2>
+      <p class="section-sub">Hardware AGSL shaders, native C++ OpenGL ES 3.0 worlds, and zero cloud tracking.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <span class="card-badge">Liquid Glass Clock</span>
+        <h3>Refractive Tall Clock &amp; Depth Effect</h3>
+        <p>Customize tall stretched numerals, live stroke weight, dual-tone gradients, and on-device ML Kit Depth Effect subject layering that gracefully overlaps your lock screen clock.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge">Control Center</span>
+        <h3>3-Page Spatial Liquid Control Center</h3>
+        <p>Swipe down from the top-right corner for vertical liquid brightness and volume capsules, live Clear/Liquid/Smoked diffusion presets, connectivity pods, and an expanded Media Studio.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge">Offline Security</span>
+        <h3>Single-Passcode Face ID &amp; Intruder Alert</h3>
+        <p>Unlock with on-device offline Face ID or a gyro-lit 3D crystal keypad—even when Android system lock is disabled. Optional Intruder Selfie captures local photos after 3 wrong codes.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge">Dynamic Worlds</span>
+        <h3>60 FPS 3D Astronomy &amp; Morph Themes</h3>
+        <p>Long-press your lock screen to switch instantly across 18 built-in themes: 3D Earth, 3D Moon, Aurora Borealis, Sakura Breeze, Four Seasons, 3-stage photo morphs, and 10 curated glass backdrops.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge">Notifications &amp; Island</span>
+        <h3>Dynamic Glass Island &amp; Quick Reply</h3>
+        <p>Switch between Count, Stacked, or List notification layouts, hide message previews per app, reply inline, and expand live music controls straight from the top Dynamic Glass Island.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge">Smart Utility</span>
+        <h3>Live Widgets, AMOLED AOD &amp; Pocket Mode</h3>
+        <p>Pin up to 4 real system widgets (Battery ring, Calendar, Next Alarm, Steps, Notifications), customize bottom action orbs, and protect your screen with anti-burn-in AOD &amp; proximity Pocket Mode.</p>
+      </div>
+    </div>
+
+    <div id="screenshots" class="section-header">
+      <h2 class="section-title">Inside iLock</h2>
+      <p class="section-sub">Captured directly on Android hardware—real AGSL glass refraction, 3-page Control Center, and live 3D shaders.</p>
+    </div>
+
+    <div class="shots">
+      <div class="shot-card">
+        <img src="shot-01.png" alt="iLock Spatial Liquid Glass Lock Screen" />
+        <strong>Liquid Glass Lock Screen</strong>
+        <span>Tall Glass Clock &amp; Smoked Widgets</span>
+      </div>
+      <div class="shot-card">
+        <img src="shot-02.png" alt="iLock 3-Page Liquid Glass Control Center" />
+        <strong>3-Page Control Center</strong>
+        <span>Vertical Capsules &amp; Live Diffusion</span>
+      </div>
+      <div class="shot-card">
+        <img src="shot-03.png" alt="iLock Live 60 FPS Dynamic Wallpapers" />
+        <strong>60 FPS Dynamic Worlds</strong>
+        <span>3D Earth, Moon &amp; Multi-Stage Morphs</span>
+      </div>
+      <div class="shot-card">
+        <img src="shot-04.png" alt="iLock Clean Grouped Settings" />
+        <strong>iOS-Style Studio Settings</strong>
+        <span>11 Languages &amp; Light/Dark Mode</span>
+      </div>
+      <div class="shot-card">
+        <img src="shot-05.png" alt="iLock Pro Glass Experience" />
+        <strong>iLock Pro</strong>
+        <span>100% Ad-Free &amp; All 3D Shaders</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Pokepix Studio &middot; iLock (<code>com.ilock.lockscreen</code>). Spatial Liquid Glass Lock Screen for Android.</div>
+      <div class="footer-links">
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use (EULA)</a>
+        <a href="https://pokepix-studio.github.io/app-ads.txt">app-ads.txt</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
