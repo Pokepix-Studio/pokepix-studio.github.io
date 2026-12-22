@@ -20,6 +20,10 @@ function localize(){
  document.documentElement.lang=tr('en','vi');
 
  $('#lang').textContent=tr('VI','EN');
+ document.querySelectorAll('footer a[data-page],footer a[href$=".html"]').forEach(a=>{
+   a.dataset.page ??= a.getAttribute('href');
+   a.href=a.dataset.page+tr('','?lang=vi');
+ });
  document.querySelectorAll('[data-vi]').forEach(el=>{
    el.dataset.en ??= el.textContent;
    el.textContent=tr(el.dataset.en,el.dataset.vi);

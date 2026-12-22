@@ -117,3 +117,27 @@ dialog .box{background:#22282a;padding:15px;border-radius:7px}
 
 .brand span{margin-left:.16em}
 @media(max-width:380px){.brand{font-size:20px}.brand img{width:26px;height:26px;margin-right:5px}nav.wrap{gap:8px}}
+.end{flex-wrap:wrap;gap:18px;border-top:1px solid var(--line);padding:28px 0 44px}
+.end div{display:flex;gap:8px 22px;flex-wrap:wrap}
+.end a{padding:9px 0}
+.info header{position:relative}
+.info .mast{padding:clamp(30px,5vw,65px) 0;border-bottom:1px solid var(--line);background:radial-gradient(circle at 87% 50%,#ff493e14,transparent 31%)}
+.info .mast h1{font-size:clamp(50px,7vw,102px);line-height:1.08;margin:12px 0}
+.info .mast p{font-size:clamp(18px,2.2vw,26px);margin:0;color:#c5c4bf}
+.info .reading{display:grid;grid-template-columns:28% minmax(0,700px);gap:8%;padding:46px 0 70px}
+.info aside{position:sticky;top:25px;align-self:start}
+.info aside a{display:block;padding:12px 0;border-bottom:1px solid var(--line);color:#dddcd5}
+.info aside .email,.info aside a:hover,.info article a{color:#ff8278}
+.info article section{padding:0 0 30px;margin-bottom:32px;border-bottom:1px solid var(--line);scroll-margin-top:20px}
+.info article h2{font-size:clamp(29px,3.3vw,42px);line-height:1.12;margin:0}
+.info article p{font:17px/1.72 Arial,sans-serif;margin:15px 0 0;color:#d2d1cb}
+.info article a{display:inline-block;margin:13px 21px 0 0;text-decoration:underline;text-underline-offset:4px}
+.info .reach a{overflow-wrap:anywhere}
+@media(max-width:760px){
+ .info .reading{display:block;padding:12px 0 46px}
+ .info aside{position:static;margin-bottom:35px}
+ .info .minor{display:inline-flex;font-size:12px}
+ .info .mast h1{font-size:clamp(40px,11vw,72px)}
+ .end{display:grid;gap:12px}
+ .end div{display:grid;gap:0}
+}
