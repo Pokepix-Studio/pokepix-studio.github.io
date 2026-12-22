@@ -18,16 +18,16 @@ const panel = $('dialog');
 const content = $('#content');
 function localize(){
  document.documentElement.lang=tr('en','vi');
- document.title=tr('CaseZero — A found-phone detective game for iPhone','CaseZero — Game điều tra trên điện thoại giả lập');
+
  $('#lang').textContent=tr('VI','EN');
  document.querySelectorAll('[data-vi]').forEach(el=>{
    el.dataset.en ??= el.textContent;
    el.textContent=tr(el.dataset.en,el.dataset.vi);
  });
- $('.tape').textContent=tr('  ◆   CASEZERO   //   EVIDENCE   ◆   DO NOT CROSS  ','  ◆   CASEZERO   //   VẬT CHỨNG   ◆   KHÔNG PHẬN SỰ MIỄN VÀO  ').repeat(12);
+ $('.tape').textContent=tr('  ◆   SILENT CALL   //   EVIDENCE   ◆   DO NOT CROSS  ','  ◆   SILENT CALL   //   VẬT CHỨNG   ◆   KHÔNG PHẬN SỰ MIỄN VÀO  ').repeat(12);
  $('#files').innerHTML=files.map(([en,vn,desc,moTa],index)=>{
    const id=String(index+1).padStart(2,'0');
-   return '<article class="file"><img loading="lazy" alt="" src="assets/case'+id+'_hero.jpg"><small>CZ—'+id+(index?'':' / '+tr('FREE','MIỄN PHÍ'))+'</small><h3>'+tr(en,vn)+'</h3><p>'+tr(desc,moTa)+'</p></article>';
+   return '<article class="file"><img loading="lazy" alt="" src="assets/case'+id+'_hero.jpg"><small>SC—'+id+(index?'':' / '+tr('FREE','MIỄN PHÍ'))+'</small><h3>'+tr(en,vn)+'</h3><p>'+tr(desc,moTa)+'</p></article>';
  }).join('');
 }
 $('#lang').onclick=()=>{vi=!vi;localize()};
@@ -42,7 +42,7 @@ $('#next').onclick=()=>slide(1);
 $('#prev').onclick=()=>slide(-1);
 let stage=0;
 function show(){
- const tag='<div class="kicker">CZ—01 / '+tr('DEMO','CHƠI THỬ')+' / '+(stage+1)+' — 3</div>';
+ const tag='<div class="kicker">SC—01 / '+tr('DEMO','CHƠI THỬ')+' / '+(stage+1)+' — 3</div>';
  const heading=(en,vn)=>'<h2 id="dialogtitle" tabindex="-1">'+tr(en,vn)+'</h2>';
  const note=(en,vn)=>'<p class="box">'+tr(en,vn)+'</p>';
  const entry=(en,vn,submit,go)=>'<form><label for="answer">'+tr(en,vn)+'</label><input id="answer" type="text" maxlength="5" inputmode="numeric" autocomplete="off" placeholder="'+(stage?'HH:MM':'0 0 0 0')+'" required><div role="status"></div><button class="primary">'+tr(submit,go)+' →</button></form>';

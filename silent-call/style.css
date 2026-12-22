@@ -114,3 +114,6 @@ dialog .box{background:#22282a;padding:15px;border-radius:7px}
  dialog{padding:24px 19px}.kicker{font-size:11px}.close{top:7px!important}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.brand span{margin-left:.16em}
+@media(max-width:380px){.brand{font-size:20px}.brand img{width:26px;height:26px;margin-right:5px}nav.wrap{gap:8px}}
