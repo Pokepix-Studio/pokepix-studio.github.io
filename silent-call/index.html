@@ -12,25 +12,26 @@
 <meta property="og:description" content="Investigate a missing 14 minutes of security footage. 22 fictional phone mysteries across 2 seasons, 20 logic puzzles, 12 sketch dossiers, and an original reactive noir score.">
 <meta property="og:image" content="https://pokepix-studio.github.io/silent-call/assets/case01_hero.jpg">
 <link rel="icon" href="assets/icon.png">
-<link rel="stylesheet" href="style.css?v=3">
-<script defer src="main.js?v=3"></script>
+<link rel="stylesheet" href="style.css?v=4">
+<script defer src="i18n-home.js?v=4"></script>
+<script defer src="main.js?v=4"></script>
 </head>
 <body>
 <header><nav class="wrap">
 <a class="brand" href="#home"><img src="assets/icon.png" width="40" height="40" alt="">SILENT <span>CALL</span></a>
-<div class="links"><a href="#how" data-vi="Cách chơi">How to play</a><a href="#cases" data-vi="22 Vụ án">22 Case files</a><a href="#faq" data-vi="Hỏi đáp">FAQ</a></div>
-<button id="lang" aria-label="Switch language / Đổi ngôn ngữ">VI</button>
-<button class="minor" data-play><b data-vi="Chơi thử">Play demo</b> ↗</button>
+<div class="links"><a href="#how" data-i18n="navHow">How to play</a><a href="#cases" data-i18n="navCases">22 Case files</a><a href="#faq" data-i18n="navFaq">FAQ</a></div>
+<label class="lang-box" aria-label="Language"><span aria-hidden="true">🌐</span><select id="lang" aria-label="Language"></select></label>
+<button class="minor" data-play><b data-i18n="navDemo">Play demo</b> ↗</button>
 </nav></header>
 <main id="home">
 <section class="hero">
 <div class="wrap composition">
 <div class="copy">
-<div class="kicker"><i></i><span data-vi="HỒ SƠ 01  /  LONDON">CASE FILE 01  /  LONDON</span></div>
-<h1><span data-vi="Ai đã xóa">WHO ERASED</span><br><em data-vi="14 PHÚT">14 MINUTES</em><br><span data-vi="GHI HÌNH?">OF FOOTAGE?</span></h1>
-<p data-vi="Clara chết trong nhà kính khóa kín. Camera mất hình đúng lúc cô gọi cầu cứu. Điện thoại của cô đang ở trong tay bạn.">Clara died in a locked greenhouse. The cameras went dark just as she called for help. You have her phone.</p>
-<button class="primary" data-play><span class="triangle"></span><span data-vi="Vào vụ án">Start investigating</span><span>→</span></button>
-<small data-vi="Chơi thử miễn phí · Không cần tải · 22 vụ án trên iOS & Android">Free browser demo · No download · 22 cases on iOS &amp; Android</small>
+<div class="kicker"><i></i><span data-i18n="heroKicker">CASE FILE 01  /  LONDON</span></div>
+<h1><span data-i18n="heroH1a">WHO ERASED</span><br><em data-i18n="heroH1b">14 MINUTES</em><br><span data-i18n="heroH1c">OF FOOTAGE?</span></h1>
+<p data-i18n="heroLead">Clara died in a locked greenhouse. The cameras went dark just as she called for help. You have her phone.</p>
+<button class="primary" data-play><span class="triangle"></span><span data-i18n="heroCta">Start investigating</span><span>→</span></button>
+<small data-i18n="heroNote">Free browser demo · No download · 22 cases on iOS &amp; Android</small>
 </div>
 <div class="scene">
 <div class="polaroid"><img src="assets/case01_victim.jpg" alt="Clara Vance"><b>Clara Vance</b></div>
@@ -39,53 +40,53 @@
 <div class="screen">
 <div class="status">◉◉◉ <span>▮▮▮ ▰</span></div>
 <div class="lock"></div>
-<div class="date" data-vi="Thứ Sáu, 24 tháng 10">Friday, October 24</div>
+<div class="date" data-i18n="lockDate">Friday, October 24</div>
 <div class="clock">23:48</div>
 <div class="alerts">
-<div class="alert"><b>● &nbsp; GateCam <time>23:19</time></b><strong data-vi="Cửa nhà kính">Greenhouse door</strong><span data-vi="Mất 14 phút ghi hình.">14 minutes of footage missing.</span></div>
-<div class="alert"><b>✆ &nbsp; 999 <time>23:12</time></b><strong data-vi="Cuộc gọi khẩn cấp">Emergency call</strong><span data-vi="Bị ngắt sau 4 giây">Call ended after 4 seconds</span></div>
+<div class="alert"><b>● &nbsp; GateCam <time>23:19</time></b><strong data-i18n="alert1Title">Greenhouse door</strong><span data-i18n="alert1Body">14 minutes of footage missing.</span></div>
+<div class="alert"><b>✆ &nbsp; 999 <time>23:12</time></b><strong data-i18n="alert2Title">Emergency call</strong><span data-i18n="alert2Body">Call ended after 4 seconds</span></div>
 </div>
 <div class="bar"></div>
 </div></div>
-<button data-play class="pulse" aria-label="Open Radar / Mở Radar"><span></span></button>
+<button data-play class="pulse" aria-label="Open Radar"><span></span></button>
 </div></div>
 <div class="tape" aria-hidden="true"></div>
 </section>
 <section class="wrap block" id="how">
-<div class="kicker" data-vi="01  /  CÁCH CHƠI">01  /  HOW TO PLAY</div>
-<h2 data-vi="Đọc giữa những dòng tin.">Read between the texts.</h2>
+<div class="kicker" data-i18n="howKicker">01  /  HOW TO PLAY</div>
+<h2 data-i18n="howTitle">Read between the texts.</h2>
 <div class="steps">
-<article><div>01 &nbsp; // &nbsp; PIN</div><h3 data-vi="Mở điện thoại">Unlock the phone</h3><p data-vi="Một ngày đặc biệt, một con số quen thuộc. Dùng chi tiết trên màn hình khóa để tìm mật mã.">A date, a familiar number. Piece together a passcode from what’s still visible on the lock screen.</p></article>
-<article><div>02 &nbsp; // &nbsp; RADAR</div><h3 data-vi="Lần theo dấu vết">Trace the timeline</h3><p data-vi="Đối chiếu tin nhắn, ảnh ẩn, thư thoại và lịch sử cuộc gọi cùng nhạc nền tương tác theo từng vụ. Chạm Radar để xem câu hỏi và xin gợi ý.">Cross-check messages, hidden photos, voice memos and call records with an original reactive score. Tap Radar for your next question or a hint.</p></article>
-<article><div>03 &nbsp; // &nbsp; ID</div><h3 data-vi="Vạch trần lời nói dối">Break an alibi</h3><p data-vi="Ghim chứng cứ lên bảng, đối chiếu lời khai rồi đưa ra cáo buộc cuối cùng trước khi sự thật bị xóa dấu vết.">Pin records to your board, compare the suspects’ stories and make the final accusation before the trail goes cold.</p></article>
+<article><div>01 &nbsp; // &nbsp; PIN</div><h3 data-i18n="s1Title">Unlock the phone</h3><p data-i18n="s1Body">A date, a familiar number. Piece together a passcode from what’s still visible on the lock screen.</p></article>
+<article><div>02 &nbsp; // &nbsp; RADAR</div><h3 data-i18n="s2Title">Trace the timeline</h3><p data-i18n="s2Body">Cross-check messages, hidden photos, voice memos and call records with an original reactive score. Tap Radar for your next question or a hint.</p></article>
+<article><div>03 &nbsp; // &nbsp; ID</div><h3 data-i18n="s3Title">Break an alibi</h3><p data-i18n="s3Body">Pin records to your board, compare the suspects’ stories and make the final accusation before the trail goes cold.</p></article>
 </div>
 <div class="stats">
-<div><strong>22</strong><span data-vi="Vụ án qua 2 mùa">Cases across 2 seasons</span></div>
-<div><strong>20 + 12</strong><span data-vi="Giải Đố & Phác Họa miễn phí">Free puzzles &amp; sketch dossiers</span></div>
-<div><strong>12</strong><span data-vi="Ngôn ngữ hỗ trợ">Supported languages</span></div>
-<div><strong>24</strong><span data-vi="Bản nhạc nền noir riêng">Original noir score tracks</span></div>
+<div><strong>22</strong><span data-i18n="stat1">Cases across 2 seasons</span></div>
+<div><strong>20 + 12</strong><span data-i18n="stat2">Free puzzles &amp; sketch dossiers</span></div>
+<div><strong>12</strong><span data-i18n="stat3">Supported languages</span></div>
+<div><strong>24</strong><span data-i18n="stat4">Original noir score tracks</span></div>
 </div>
 </section>
 <section id="cases" class="wrap block">
-<div class="kicker" data-vi="02  /  KHO HỒ SƠ · 2 MÙA">02  /  CASE ARCHIVE · 2 SEASONS</div>
-<div class="row"><h2 data-vi="22 vụ án trên iOS & Android">22 cases for iOS &amp; Android</h2><div><button id="prev" aria-label="Previous / Trước">←</button><button id="next" aria-label="Next / Sau">→</button></div></div>
-<div class="seasons" role="group" aria-label="Filter by season / Lọc theo mùa">
-<button type="button" data-season="all" aria-pressed="true" data-vi="Tất cả 22 hồ sơ">All 22 dossiers</button>
-<button type="button" data-season="1" aria-pressed="false" data-vi="Mùa 01 · Những cuộc gọi đầu tiên (10)">Season 01 · First Calls (10)</button>
-<button type="button" data-season="2" aria-pressed="false" data-vi="Mùa 02 · Sự thật ẩn giấu (12)">Season 02 · Hidden Truths (12)</button>
+<div class="kicker" data-i18n="casesKicker">02  /  CASE ARCHIVE · 2 SEASONS</div>
+<div class="row"><h2 data-i18n="casesTitle">22 cases for iOS &amp; Android</h2><div><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></div></div>
+<div class="seasons" role="group" aria-label="Filter by season">
+<button type="button" data-season="all" aria-pressed="true" data-i18n="seasonAll">All 22 dossiers</button>
+<button type="button" data-season="1" aria-pressed="false" data-i18n="season1">Season 01 · First Calls (10)</button>
+<button type="button" data-season="2" aria-pressed="false" data-i18n="season2">Season 02 · Hidden Truths (12)</button>
 </div>
 <div id="files"></div>
 </section>
 <section class="wrap block" id="faq">
-<div class="kicker" data-vi="03  /  HỎI ĐÁP">03  /  FAQ</div>
-<h2 data-vi="Trước khi điều tra">Before you investigate</h2>
-<details><summary data-vi="Tôi chơi được gì trên web?">What can I play here?</summary><p data-vi="Bạn có thể mở khóa điện thoại của Clara và giải một câu hỏi dựa vào hai chứng cứ ngay trên trình duyệt. Bản đầy đủ gồm 22 vụ án, 20 câu đố logic, 12 hồ sơ phác họa và nhạc nền noir tương tác cho iPhone, iPad và Android hiện chưa mở liên kết tải công khai.">Unlock Clara’s phone and solve a short puzzle using two pieces of evidence right in your browser. The full game — with 22 investigations, 20 logic puzzles, 12 sketch cases and an original reactive noir score for iPhone, iPad and Android — does not have public store links yet.</p></details>
-<details><summary data-vi="Nội dung nào miễn phí?">What is free?</summary><p data-vi="Bản thử trên web miễn phí. Trong ứng dụng, vụ đầu tiên (SC-01), 20 màn Giải Đố và 12 hồ sơ Phác Họa đều miễn phí. Bạn có thể mua lẻ bất kỳ vụ nào trong 21 vụ còn lại (SC-02 đến SC-22) hoặc đăng ký Silent Call Pro để mở toàn bộ cùng gợi ý không giới hạn.">The browser demo is free. In the app, the first investigation (SC-01), 20 logic puzzles and 12 sketch cases are free. Any of the other 21 investigations (SC-02 through SC-22) can be bought individually, or unlocked together with unlimited hints via Silent Call Pro.</p></details>
-<details><summary data-vi="Silent Call có đọc tin nhắn thật của tôi không?">Does Silent Call read my real messages?</summary><p data-vi="Không. Tất cả nhân vật, điện thoại và chứng cứ đều hư cấu. Game không yêu cầu đăng nhập, không đọc tin nhắn, cuộc gọi hay ảnh thật trên máy và không tích hợp SDK quảng cáo hay theo dõi.">No. Every person, device and clue is fictional. The game requires no account, never reads your real messages, calls or photos, and includes no advertising or tracking SDKs.</p></details>
-<details><summary data-vi="Có những ngôn ngữ nào?">Which languages are available?</summary><p data-vi="Bản thử trên web có tiếng Anh và tiếng Việt. Ứng dụng hỗ trợ đầy đủ 12 ngôn ngữ: tiếng Anh, tiếng Việt, Tây Ban Nha, Pháp, Đức, Trung giản thể, Nhật, Hàn, Bồ Đào Nha (Brazil), Nga, Indonesia và Hindi.">The web demo is available in English and Vietnamese. The full app supports 12 languages: English, Vietnamese, Spanish, French, German, Simplified Chinese, Japanese, Korean, Portuguese (Brazil), Russian, Indonesian and Hindi.</p></details>
-<button class="primary" data-play><span data-vi="Mở điện thoại của Clara">Open Clara’s phone</span> →</button>
+<div class="kicker" data-i18n="faqKicker">03  /  FAQ</div>
+<h2 data-i18n="faqTitle">Before you investigate</h2>
+<details><summary data-i18n="q1">What can I play here?</summary><p data-i18n="a1">Unlock Clara’s phone and solve a short puzzle using two pieces of evidence right in your browser. The full game — with 22 investigations, 20 logic puzzles, 12 sketch cases and an original reactive noir score for iPhone, iPad and Android — does not have public store links yet.</p></details>
+<details><summary data-i18n="q2">What is free?</summary><p data-i18n="a2">The browser demo is free. In the app, the first investigation (SC-01), 20 logic puzzles and 12 sketch cases are free. Any of the other 21 investigations (SC-02 through SC-22) can be bought individually, or unlocked together with unlimited hints via Silent Call Pro.</p></details>
+<details><summary data-i18n="q3">Does Silent Call read my real messages?</summary><p data-i18n="a3">No. Every person, device and clue is fictional. The game requires no account, never reads your real messages, calls or photos, and includes no advertising or tracking SDKs.</p></details>
+<details><summary data-i18n="q4">Which languages are available?</summary><p data-i18n="a4">Both this website and the full app support 12 languages: English, Vietnamese, Spanish, French, German, Simplified Chinese, Japanese, Korean, Portuguese (Brazil), Russian, Indonesian and Hindi.</p></details>
+<button class="primary" data-play><span data-i18n="faqCta">Open Clara’s phone</span> →</button>
 </section>
 </main>
-<footer class="wrap end"><span>Silent Call: Phone Detective<br>© 2026 Pokepix Studio</span><div><a href="support.html"><span data-vi="Hỗ trợ">Support</span></a><a href="privacy.html"><span data-vi="Chính sách quyền riêng tư">Privacy Policy</span></a><a href="terms.html"><span data-vi="Điều khoản sử dụng">Terms of Use</span></a></div><a href="#home"><span data-vi="Đầu trang ↑">Back to top ↑</span></a></footer>
-<dialog aria-labelledby="dialogtitle"><button class="close" aria-label="Close / Đóng">×</button><div id="content"></div></dialog>
+<footer class="wrap end"><span>Silent Call: Phone Detective<br>© 2026 Pokepix Studio</span><div><a href="support.html"><span data-i18n="footSupport">Support</span></a><a href="privacy.html"><span data-i18n="footPrivacy">Privacy Policy</span></a><a href="terms.html"><span data-i18n="footTerms">Terms of Use</span></a></div><a href="#home"><span data-i18n="footTop">Back to top ↑</span></a></footer>
+<dialog aria-labelledby="dialogtitle"><button class="close" aria-label="Close">×</button><div id="content"></div></dialog>
 </body></html>
