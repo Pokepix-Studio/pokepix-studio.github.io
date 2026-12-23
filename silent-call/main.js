@@ -1,24 +1,44 @@
 'use strict';
 const $ = selector => document.querySelector(selector);
 const files = [
- ['The Glass Conservatory','Nhà kính thủy tinh','A perfume launch ends in a locked greenhouse.','Một buổi ra mắt nước hoa kết thúc trong nhà kính khóa kín.'],
- ['Midnight Manifest','Vận đơn lúc nửa đêm','A reporter boards a sleeper train. Only his phone arrives.','Một nhà báo lên tàu đêm. Chỉ chiếc điện thoại đến đích.'],
- ['The Silent Auction','Phiên đấu giá im lặng','A disputed painting and a fatal cup of tea.','Một bức tranh bị nghi làm giả và một tách trà chết người.'],
- ['Dead Drop at Pier 9','Điểm hẹn cầu cảng số 9','A broken railing hides a second crime.','Lan can bị cắt đứt che giấu một tội ác khác.'],
- ['Dead Air','Sóng im lặng','A radio host answers a call after her death.','Một phát thanh viên trả lời cuộc gọi sau khi qua đời.'],
- ['The White Line','Vệt trắng','The beacon moves uphill. Her phone stays behind.','Tín hiệu cứu hộ di chuyển lên núi. Điện thoại cô vẫn ở trạm.'],
- ['Paper Lanterns','Đèn giấy','One portrait, two insurance policies and a fire.','Một bức chân dung, hai hợp đồng bảo hiểm và một vụ cháy.'],
- ['False Orbit','Quỹ đạo giả','A prize-winning photo shows an impossible sky.','Bầu trời trong bức ảnh đoạt giải có điểm vô lý.'],
- ['The Dry Bell','Chuông cạn','A diver drowns, but his suit holds no seawater.','Một thợ lặn chết đuối nhưng bộ đồ không có nước biển.'],
- ['Second Curtain','Sau màn nhung','The same actor bows on two different stages.','Một diễn viên cúi chào trên hai sân khấu khác nhau.']
+ [1,'The Glass Conservatory','Nhà Kính Thủy Tinh','A rooftop launch gala. A locked greenhouse. One fatal scent.','Đêm tiệc ra mắt trên sân thượng. Nhà kính khóa trái. Một mùi hương chết người.'],
+ [1,'Midnight Manifest','Chuyến Tàu Nửa Đêm','A journalist boards an overnight sleeper. Only his phone arrives.','Một nhà báo lên chuyến tàu đêm. Chỉ chiếc điện thoại về tới ga.'],
+ [1,'The Silent Auction','Phiên Đấu Giá Im Lặng','A $4.2M painting. A forged pigment. A fatal cup of tea.','Bức họa 4,2 triệu đô. Lớp sơn giả mạo. Tách trà định mệnh.'],
+ [1,'Dead Drop at Pier 9','Điểm Hẹn Bến Số 9','Ghost shipping ledgers. A severed catwalk rail. Two conspirators.','Sổ vận đơn ma. Lan can bị cắt. Hai kẻ đồng mưu.'],
+ [1,'Dead Air','Sóng Im Lặng','A dead host takes a live request.','Người dẫn đã chết vẫn nhận yêu cầu trực tiếp.'],
+ [1,'The White Line','Vệt Trắng','A climber vanishes on a closed route.','Nhà leo núi biến mất trên tuyến đã đóng.'],
+ [1,'Paper Lanterns','Đèn Giấy','A portrait goes up in flames. Its owner is missing.','Bức chân dung cháy rụi. Chủ nhân mất tích.'],
+ [1,'False Orbit','Quỹ Đạo Giả','A star appears beneath the horizon.','Một ngôi sao xuất hiện dưới đường chân trời.'],
+ [1,'The Dry Bell','Chuông Cạn','A drowned diver’s suit holds no seawater.','Bộ đồ của thợ lặn chết đuối không có nước biển.'],
+ [1,'Second Curtain','Sau Màn Nhung','The understudy bows twice, on opposite stages.','Diễn viên đóng thế cúi chào ở hai sân khấu.'],
+ [2,'The Last Login','Lần Đăng Nhập Cuối','A missing reporter just logged in from a sealed arcade.','Một phóng viên mất tích vừa đăng nhập từ khu trò chơi bị niêm phong.'],
+ [2,'Someone Else’s Key','Chìa Khóa Của Người Khác','The door opened with a key that was buried yesterday.','Cửa mở bằng chiếc chìa khóa đã được chôn hôm qua.'],
+ [2,'Before Sunrise','Trước Bình Minh','The night ledger balances only until sunrise.','Sổ trực đêm chỉ cân đối đến lúc mặt trời mọc.'],
+ [2,'Still Online','Vẫn Trực Tuyến','A dead woman is still answering her friends.','Người phụ nữ đã chết vẫn trả lời tin nhắn bạn bè.'],
+ [2,'Black Orchid','Lan Đen','Every black orchid arrives one hour before a burglary.','Mỗi bông lan đen đến trước một vụ trộm đúng một giờ.'],
+ [2,'The Final Delivery','Chuyến Giao Cuối','A courier vanished after delivering a parcel to himself.','Một người giao hàng biến mất sau khi giao bưu kiện cho chính mình.'],
+ [2,'Your Voice, My Lie','Giọng Anh, Lời Tôi Nói Dối','A singer approved a payment during surgery.','Ca sĩ xác nhận chuyển tiền ngay trong lúc phẫu thuật.'],
+ [2,'Perfect Alibi','Ngoại Phạm Hoàn Hảo','Five witnesses make the same spelling mistake.','Năm nhân chứng cùng viết sai một từ.'],
+ [2,'Behind the Mask','Sau Lớp Mặt Nạ','Two fox masks enter the parade. Only one leaves.','Hai mặt nạ cáo vào đoàn diễu hành. Chỉ một chiếc rời đi.'],
+ [2,'No Signal','Mất Tín Hiệu','A distress call came from a ridge with no signal.','Tín hiệu cầu cứu phát ra từ sống núi mất sóng.'],
+ [2,'Room 407','Phòng 407','Room 407 orders breakfast. The hotel has three floors.','Phòng 407 gọi bữa sáng. Khách sạn chỉ có ba tầng.'],
+ [2,'The Missing File','Hồ Sơ Biến Mất','An investigator and eleven files vanished together.','Một điều tra viên và mười một hồ sơ cùng biến mất.']
 ];
-let vi = false;
+let vi = new URL(location.href).searchParams.get('lang') === 'vi';
+let activeSeason = 'all';
 const tr = (a,b) => vi ? b : a;
 const panel = $('dialog');
 const content = $('#content');
+function renderFiles(){
+ const list = files.map((entry,idx)=>({entry,idx})).filter(({entry})=>activeSeason==='all' || String(entry[0])===activeSeason);
+ $('#files').innerHTML=list.map(({entry:[season,en,vn,desc,moTa],idx})=>{
+   const id=String(idx+1).padStart(2,'0');
+   const badge='SC—'+id+' / S0'+season+(idx===0?' / '+tr('FREE','MIỄN PHÍ'):'');
+   return '<article class="file"><img loading="lazy" alt="" src="assets/case'+id+'_hero.jpg"><small>'+badge+'</small><h3>'+tr(en,vn)+'</h3><p>'+tr(desc,moTa)+'</p></article>';
+ }).join('');
+}
 function localize(){
  document.documentElement.lang=tr('en','vi');
-
  $('#lang').textContent=tr('VI','EN');
  document.querySelectorAll('footer a[data-page],footer a[href$=".html"]').forEach(a=>{
    a.dataset.page ??= a.getAttribute('href');
@@ -28,17 +48,30 @@ function localize(){
    el.dataset.en ??= el.textContent;
    el.textContent=tr(el.dataset.en,el.dataset.vi);
  });
- $('.tape').textContent=tr('  ◆   SILENT CALL   //   EVIDENCE   ◆   DO NOT CROSS  ','  ◆   SILENT CALL   //   VẬT CHỨNG   ◆   KHÔNG PHẬN SỰ MIỄN VÀO  ').repeat(12);
- $('#files').innerHTML=files.map(([en,vn,desc,moTa],index)=>{
-   const id=String(index+1).padStart(2,'0');
-   return '<article class="file"><img loading="lazy" alt="" src="assets/case'+id+'_hero.jpg"><small>SC—'+id+(index?'':' / '+tr('FREE','MIỄN PHÍ'))+'</small><h3>'+tr(en,vn)+'</h3><p>'+tr(desc,moTa)+'</p></article>';
- }).join('');
+ $('.tape').textContent=tr('  ◆   SILENT CALL   //   22 CASE FILES   ◆   EVIDENCE   //   DO NOT CROSS  ','  ◆   SILENT CALL   //   22 HỒ SƠ VỤ ÁN   ◆   VẬT CHỨNG   //   KHÔNG PHẬN SỰ MIỄN VÀO  ').repeat(10);
+ renderFiles();
 }
-$('#lang').onclick=()=>{vi=!vi;localize()};
+$('#lang').onclick=()=>{
+ vi=!vi;
+ const url=new URL(location.href);
+ if(vi) url.searchParams.set('lang','vi'); else url.searchParams.delete('lang');
+ history.replaceState(null,'',url);
+ localize();
+};
+document.querySelectorAll('.seasons button').forEach(btn=>{
+ btn.onclick=()=>{
+   activeSeason=btn.dataset.season;
+   document.querySelectorAll('.seasons button').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+   renderFiles();
+   $('#files').scrollTo({left:0,behavior:'instant'});
+ };
+});
 localize();
 function slide(dir){
  const rail=$('#files'),max=rail.scrollWidth-rail.clientWidth;
- const step=$('.file').getBoundingClientRect().width+20;
+ const card=$('.file');
+ if(!card || max<=0) return;
+ const step=card.getBoundingClientRect().width+20;
  const next=dir>0 && rail.scrollLeft>=max-2 ? 0 : dir<0 && rail.scrollLeft<2 ? max : rail.scrollLeft+dir*step;
  rail.scrollTo({left:next,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
 }
@@ -62,8 +95,8 @@ function show(){
    entry('Start time · 24-hour clock','Giờ bắt đầu · định dạng 24 giờ','Check time','Kiểm tra');
  }else{
   content.innerHTML=tag+heading('Timeline verified','Đã khớp thời gian')+note('23:05 → 23:12 → 23:19')+
-   '<p>'+tr('Clara called for help halfway through the gap. Someone had access to the camera controls. Whose badge was used? The investigation continues on iPhone.','Clara gọi cầu cứu đúng giữa khoảng trống ghi hình. Ai đó đã truy cập hệ thống camera. Thẻ của ai được sử dụng? Hãy điều tra tiếp trong bản iPhone.')+'</p>'+
-   '<button class="primary" id="again">'+tr('Play again','Chơi lại')+'</button><button class="minor" id="browse">'+tr('Browse cases','Xem các vụ án')+' →</button>';
+   '<p>'+tr('Clara called for help halfway through the gap. Someone had access to the camera controls. Whose badge was used? The investigation continues across 22 cases on iOS and Android.','Clara gọi cầu cứu đúng giữa khoảng trống ghi hình. Ai đó đã truy cập hệ thống camera. Thẻ của ai được sử dụng? Hãy điều tra tiếp qua 22 vụ án trên iOS và Android.')+'</p>'+
+   '<button class="primary" id="again">'+tr('Play again','Chơi lại')+'</button><button class="minor" id="browse">'+tr('Browse 22 cases','Xem 22 vụ án')+' →</button>';
   $('#again').onclick=()=>{stage=0;show()};
   $('#browse').onclick=()=>{panel.close();location.hash='cases'};
  }
