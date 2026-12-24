@@ -112,7 +112,7 @@ function show(){
    '<p>' + t('d2Body') + '</p>' +
    '<div class="demo-stores">' +
    '<a class="primary" href="https://apps.apple.com/us/app/silent-call-phone-detective/id6850634765" target="_blank" rel="noopener noreferrer">' + t('btnAppStore') + ' ↗</a>' +
-   '<a class="primary" href="https://play.google.com/store/apps/details?id=com.casezero.app" target="_blank" rel="noopener noreferrer">' + t('btnGooglePlay') + ' ↗</a>' +
+   '<a class="primary" href="https://play.google.com/store/apps/details?id=com.pokepix.silentcall" target="_blank" rel="noopener noreferrer">' + t('btnGooglePlay') + ' ↗</a>' +
    '</div>' +
    '<div class="demo-actions"><button class="minor" id="again">' + t('d2Again') + '</button><button class="minor" id="browse">' + t('d2Browse') + ' →</button></div>';
   $('#again').onclick = () => { stage = 0; show(); };
